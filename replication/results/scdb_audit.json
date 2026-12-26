@@ -1,0 +1,51 @@
+{
+  "anomaly_summary": {
+    "BELOW_QUORUM": 1,
+    "SINGLE_BLOC_MAJORITY": 9,
+    "VOTE_COUNT_MISMATCH": 4
+  },
+  "exact_duplicate_justice_rows_collapsed": 0,
+  "global_nonunique_reporter_keys": 121,
+  "global_unique_reporter_keys": 18028,
+  "non_participating_justice_rows_excluded": 56,
+  "nonunique_dt7_keys": [
+    {
+      "caseId": "1967-183",
+      "key": "SCT:88:2145",
+      "sctCite": "88 S. Ct. 2145"
+    },
+    {
+      "caseId": "1988-148",
+      "key": "SCT:109:2994",
+      "sctCite": "109 S. Ct. 2994"
+    },
+    {
+      "caseId": "2015-019",
+      "key": "SCT:136:1083",
+      "sctCite": "136 S. Ct. 1083"
+    },
+    {
+      "caseId": "2021-033",
+      "key": "SCT:142:522",
+      "sctCite": "142 S. Ct. 522"
+    }
+  ],
+  "total_decisionType_7": 255,
+  "total_scdb_cases": 9409,
+  "variant_shifts": {
+    "P_merge_silent_dissent": {
+      "only_in_primary": 0,
+      "only_in_variant": 0,
+      "same_regime_on_shared": 239,
+      "same_sub_regime_on_shared": 239,
+      "shared_valid": 241
+    },
+    "P_strict_author": {
+      "only_in_primary": 0,
+      "only_in_variant": 6,
+      "same_regime_on_shared": 235,
+      "same_sub_regime_on_shared": 235,
+      "shared_valid": 241
+    }
+  }
+}

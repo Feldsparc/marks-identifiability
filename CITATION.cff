@@ -1,0 +1,30 @@
+{
+  "authors": [
+    {
+      "affiliation": "Independent Researcher",
+      "family-names": "Tata",
+      "given-names": "Terry",
+      "orcid": "https://orcid.org/0009-0009-8547-7572"
+    }
+  ],
+  "cff-version": "1.2.0",
+  "message": "Please cite the study and record the replication version used.",
+  "preferred-citation": {
+    "authors": [
+      {
+        "affiliation": "Independent Researcher",
+        "family-names": "Tata",
+        "given-names": "Terry",
+        "orcid": "https://orcid.org/0009-0009-8547-7572"
+      }
+    ],
+    "notes": "Working draft v8",
+    "title": "When Do Readings of the Marks Rule Disagree?",
+    "type": "unpublished",
+    "url": "https://github.com/Feldsparc/marks-identifiability/blob/v1.0.0/replication/paper/venue/manuscript.pdf"
+  },
+  "repository-code": "https://github.com/Feldsparc/marks-identifiability",
+  "title": "When Do Readings of the Marks Rule Disagree? (replication materials)",
+  "type": "software",
+  "version": "1.0.0"
+}

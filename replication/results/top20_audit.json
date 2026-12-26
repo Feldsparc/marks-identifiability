@@ -1,0 +1,662 @@
+{
+  "A": 22,
+  "audited_sensitivity_principal_dissent_CAP_W1500": {
+    "regime_shares": {
+      "A": 0.44116310767832795,
+      "B": 0.11676510676965013,
+      "C": 0.4284416174466152,
+      "D": 0.013630168105406631
+    },
+    "share_AB": 0.557928214447978,
+    "total_weight_excl_2_partial_maj": 183.41666666666669
+  },
+  "audited_sensitivity_principal_dissent_SCDB": {
+    "n_excl_2_partial_maj": 239,
+    "regime_counts": {
+      "A": 81,
+      "B": 71,
+      "C": 59,
+      "D": 28
+    },
+    "share_AB": 0.6359832635983264,
+    "share_notA": 0.6610878661087866
+  },
+  "discrepancies": 9,
+  "discrepancy_rate": 0.4090909090909091,
+  "overlapping_dissent_count": 6,
+  "partial_majority_count": 2,
+  "records": [
+    {
+      "P_primary_D": [
+        1,
+        1
+      ],
+      "P_primary_S": [
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "P_primary_regime": "C",
+      "P_primary_sub_regime": "C1",
+      "audit_status": "MATCH",
+      "audited_regime": "C",
+      "audited_sub_regime": "C1",
+      "caseId": "1975-173",
+      "caseName": "Gregg v. Georgia",
+      "discrepancy": false,
+      "note": "Burger and Rehnquist join White. Both links appear in SCDB. The primary rule omits them. Grouping the three keeps C1.",
+      "official_D": [
+        1,
+        1
+      ],
+      "official_S": [
+        3,
+        3,
+        1
+      ],
+      "principal_dissent_regime": "C",
+      "rank": 1,
+      "usCite": "428 U.S. 153"
+    },
+    {
+      "P_primary_D": [
+        2,
+        1,
+        1
+      ],
+      "P_primary_S": [
+        4,
+        1
+      ],
+      "P_primary_regime": "B",
+      "P_primary_sub_regime": "B",
+      "audit_status": "OVERLAPPING_JOINDER",
+      "audited_regime": "UNRESOLVABLE",
+      "audited_sub_regime": "OVERLAPPING_JOINDER",
+      "caseId": "2007-044",
+      "caseName": "United States v. Santos",
+      "discrepancy": true,
+      "note": "Breyer joined Alito's 4-Justice dissent in full AND wrote a separate dissent (also Thomas joined Scalia except Part IV). Disjoint allocations span Regime A (principal dissent D=[4]) vs. Regime B (D=[3,1]).",
+      "official_D": null,
+      "official_S": null,
+      "principal_dissent_regime": "A",
+      "rank": 2,
+      "usCite": "553 U.S. 507"
+    },
+    {
+      "P_primary_D": [
+        4
+      ],
+      "P_primary_S": [
+        4,
+        1
+      ],
+      "P_primary_regime": "A",
+      "P_primary_sub_regime": "A",
+      "audit_status": "MATCH",
+      "audited_regime": "A",
+      "audited_sub_regime": "A",
+      "caseId": "2003-087",
+      "caseName": "Missouri v. Seibert",
+      "discrepancy": false,
+      "note": "Souter plurality (4, Breyer also filed regular concurrence joining in full), Kennedy concurring in judgment (1), O'Connor united dissent (4). Exact match.",
+      "official_D": [
+        4
+      ],
+      "official_S": [
+        4,
+        1
+      ],
+      "principal_dissent_regime": "A",
+      "rank": 3,
+      "usCite": "542 U.S. 600"
+    },
+    {
+      "P_primary_D": [
+        4
+      ],
+      "P_primary_S": [
+        4,
+        1
+      ],
+      "P_primary_regime": "A",
+      "P_primary_sub_regime": "A",
+      "audit_status": "REGIME_MISMATCH",
+      "audited_regime": "B",
+      "audited_sub_regime": "B",
+      "caseId": "2001-044",
+      "caseName": "City of Los Angeles v. Alameda Books, Inc.",
+      "discrepancy": true,
+      "note": "O'Connor plurality (4, Scalia regular concurrence), Kennedy concurring in judgment (1); on dissent, Souter joined in full by Stevens & Ginsburg (3) while Breyer joined ONLY Part II -> strict full-joinder gives D=[3,1] (Regime B vs P_primary A).",
+      "official_D": [
+        3,
+        1
+      ],
+      "official_S": [
+        4,
+        1
+      ],
+      "principal_dissent_regime": "B",
+      "rank": 4,
+      "usCite": "535 U.S. 425"
+    },
+    {
+      "P_primary_D": [
+        1,
+        1,
+        1
+      ],
+      "P_primary_S": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "P_primary_regime": "C",
+      "P_primary_sub_regime": "C1",
+      "audit_status": "MATCH",
+      "audited_regime": "C",
+      "audited_sub_regime": "C1",
+      "caseId": "1965-068",
+      "caseName": "Memoirs v. Massachusetts",
+      "discrepancy": false,
+      "note": "Brennan/Warren/Fortas (3), Douglas (1), Black (1), Stewart (1); separate dissents by Clark, Harlan, White (1,1,1). Exact match.",
+      "official_D": [
+        1,
+        1,
+        1
+      ],
+      "official_S": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "principal_dissent_regime": "C",
+      "rank": 5,
+      "usCite": "383 U.S. 413"
+    },
+    {
+      "P_primary_D": [
+        4
+      ],
+      "P_primary_S": [
+        3,
+        1,
+        1
+      ],
+      "P_primary_regime": "A",
+      "P_primary_sub_regime": "A",
+      "audit_status": "MATCH",
+      "audited_regime": "A",
+      "audited_sub_regime": "A",
+      "caseId": "1990-117",
+      "caseName": "Barnes v. Glen Theatre, Inc.",
+      "discrepancy": false,
+      "note": "Rehnquist plurality (3), Scalia concurring in judgment (1), Souter concurring in judgment (1), White united dissent (4). Exact match. (Tied at exact weight 47/6 with Freeman; precedes Freeman by usCite 501 U.S. 560 < 564 U.S. 522.)",
+      "official_D": [
+        4
+      ],
+      "official_S": [
+        3,
+        1,
+        1
+      ],
+      "principal_dissent_regime": "A",
+      "rank": 6,
+      "usCite": "501 U.S. 560"
+    },
+    {
+      "P_primary_D": [
+        4
+      ],
+      "P_primary_S": [
+        4,
+        1
+      ],
+      "P_primary_regime": "A",
+      "P_primary_sub_regime": "A",
+      "audit_status": "MATCH",
+      "audited_regime": "A",
+      "audited_sub_regime": "A",
+      "caseId": "2010-078",
+      "caseName": "Freeman v. United States",
+      "discrepancy": false,
+      "note": "Kennedy plurality (4), Sotomayor concurring in judgment (1), Roberts united dissent (4). Exact match. (Tied at exact weight 47/6 with Barnes.)",
+      "official_D": [
+        4
+      ],
+      "official_S": [
+        4,
+        1
+      ],
+      "principal_dissent_regime": "A",
+      "rank": 7,
+      "usCite": "564 U.S. 522"
+    },
+    {
+      "P_primary_D": [
+        4
+      ],
+      "P_primary_S": [
+        4,
+        1
+      ],
+      "P_primary_regime": "A",
+      "P_primary_sub_regime": "A",
+      "audit_status": "MATCH",
+      "audited_regime": "A",
+      "audited_sub_regime": "A",
+      "caseId": "2001-058",
+      "caseName": "McKune v. Lile",
+      "discrepancy": false,
+      "note": "Kennedy plurality (4), O'Connor concurring in judgment (1), Stevens united dissent (4). Exact match.",
+      "official_D": [
+        4
+      ],
+      "official_S": [
+        4,
+        1
+      ],
+      "principal_dissent_regime": "A",
+      "rank": 8,
+      "usCite": "536 U.S. 24"
+    },
+    {
+      "P_primary_D": [
+        3
+      ],
+      "P_primary_S": [
+        4,
+        2
+      ],
+      "P_primary_regime": "A",
+      "P_primary_sub_regime": "A",
+      "audit_status": "MATCH",
+      "audited_regime": "A",
+      "audited_sub_regime": "A",
+      "caseId": "1999-087",
+      "caseName": "Mitchell v. Helms",
+      "discrepancy": false,
+      "note": "Thomas plurality (4), O'Connor/Breyer concurring in judgment (2), Souter united dissent (3). Exact match.",
+      "official_D": [
+        3
+      ],
+      "official_S": [
+        4,
+        2
+      ],
+      "principal_dissent_regime": "A",
+      "rank": 9,
+      "usCite": "530 U.S. 793"
+    },
+    {
+      "P_primary_D": [
+        3,
+        1
+      ],
+      "P_primary_S": [
+        4,
+        1
+      ],
+      "P_primary_regime": "B",
+      "P_primary_sub_regime": "B",
+      "audit_status": "OVERLAPPING_JOINDER",
+      "audited_regime": "UNRESOLVABLE",
+      "audited_sub_regime": "OVERLAPPING_JOINDER",
+      "caseId": "1997-096",
+      "caseName": "Eastern Enterprises v. Apfel",
+      "discrepancy": true,
+      "note": "All 4 dissenters (Stevens, Souter, Ginsburg, Breyer) joined BOTH Stevens's dissent AND Breyer's dissent in full -> overlapping dissenting joinders (spans Regime A united dissent vs. B).",
+      "official_D": null,
+      "official_S": null,
+      "principal_dissent_regime": "A",
+      "rank": 10,
+      "usCite": "524 U.S. 498"
+    },
+    {
+      "P_primary_D": [
+        4
+      ],
+      "P_primary_S": [
+        4,
+        1
+      ],
+      "P_primary_regime": "A",
+      "P_primary_sub_regime": "A",
+      "audit_status": "OVERLAPPING_JOINDER",
+      "audited_regime": "UNRESOLVABLE",
+      "audited_sub_regime": "OVERLAPPING_JOINDER",
+      "caseId": "2005-069",
+      "caseName": "Rapanos v. United States",
+      "discrepancy": true,
+      "note": "Breyer joined Stevens's 4-Justice dissent in full AND wrote a separate dissent (also Roberts filed regular concurrence joining Scalia in full). Spans Regime A (principal dissent D=[4]) vs. B.",
+      "official_D": null,
+      "official_S": null,
+      "principal_dissent_regime": "A",
+      "rank": 11,
+      "usCite": "547 U.S. 715"
+    },
+    {
+      "P_primary_D": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "P_primary_S": [
+        4,
+        1
+      ],
+      "P_primary_regime": "B",
+      "P_primary_sub_regime": "B",
+      "audit_status": "PARTIAL_MAJORITY",
+      "audited_regime": "PARTIAL_MAJORITY",
+      "audited_sub_regime": "PARTIAL_MAJORITY",
+      "caseId": "1977-147",
+      "caseName": "Regents of Univ. of Cal. v. Bakke",
+      "discrepancy": true,
+      "note": "Powell and four others agreed on Parts I and V-C. A whole-case partition obscures those majorities.",
+      "official_D": null,
+      "official_S": null,
+      "principal_dissent_regime": "PARTIAL_MAJORITY",
+      "rank": 12,
+      "usCite": "438 U.S. 265"
+    },
+    {
+      "P_primary_D": [
+        2
+      ],
+      "P_primary_S": [
+        4,
+        2,
+        1
+      ],
+      "P_primary_regime": "C",
+      "P_primary_sub_regime": "C1",
+      "audit_status": "MATCH",
+      "audited_regime": "C",
+      "audited_sub_regime": "C1",
+      "caseId": "1993-017",
+      "caseName": "Albright v. Oliver",
+      "discrepancy": false,
+      "note": "Rehnquist plurality (4, Scalia & Ginsburg regular concurrences), Kennedy/Thomas concurring in judgment (2), Souter concurring in judgment (1), Stevens/Blackmun dissent (2). Exact match.",
+      "official_D": [
+        2
+      ],
+      "official_S": [
+        4,
+        2,
+        1
+      ],
+      "principal_dissent_regime": "C",
+      "rank": 13,
+      "usCite": "510 U.S. 266"
+    },
+    {
+      "P_primary_D": [
+        2,
+        1,
+        1
+      ],
+      "P_primary_S": [
+        4,
+        1
+      ],
+      "P_primary_regime": "B",
+      "P_primary_sub_regime": "B",
+      "audit_status": "OVERLAPPING_JOINDER",
+      "audited_regime": "UNRESOLVABLE",
+      "audited_sub_regime": "OVERLAPPING_JOINDER",
+      "caseId": "2004-075",
+      "caseName": "Van Orden v. Perry",
+      "discrepancy": true,
+      "note": "Stevens and Ginsburg joined BOTH Stevens's dissent AND Souter's dissent in full (while O'Connor wrote separately). Regime is invariant (always Regime B since O'Connor did not join Souter/Stevens in full), conservatively counted as discrepancy under \u00a72.5.",
+      "official_D": null,
+      "official_S": null,
+      "principal_dissent_regime": "B",
+      "rank": 14,
+      "usCite": "545 U.S. 677"
+    },
+    {
+      "P_primary_D": [
+        3
+      ],
+      "P_primary_S": [
+        4,
+        2
+      ],
+      "P_primary_regime": "A",
+      "P_primary_sub_regime": "A",
+      "audit_status": "MATCH",
+      "audited_regime": "A",
+      "audited_sub_regime": "A",
+      "caseId": "2010-082",
+      "caseName": "J. McIntyre Machinery, Ltd. v. Nicastro",
+      "discrepancy": false,
+      "note": "Kennedy plurality (4), Breyer/Alito concurring in judgment (2), Ginsburg united dissent (3). Exact match.",
+      "official_D": [
+        3
+      ],
+      "official_S": [
+        4,
+        2
+      ],
+      "principal_dissent_regime": "A",
+      "rank": 15,
+      "usCite": "564 U.S. 873"
+    },
+    {
+      "P_primary_D": [
+        3
+      ],
+      "P_primary_S": [
+        3,
+        3
+      ],
+      "P_primary_regime": "A",
+      "P_primary_sub_regime": "A",
+      "audit_status": "MATCH",
+      "audited_regime": "A",
+      "audited_sub_regime": "A",
+      "caseId": "1971-155",
+      "caseName": "Peters v. Kiff",
+      "discrepancy": false,
+      "note": "Marshall plurality (3), White/Brennan/Powell concurring in judgment (3), Burger united dissent (3). Exact match.",
+      "official_D": [
+        3
+      ],
+      "official_S": [
+        3,
+        3
+      ],
+      "principal_dissent_regime": "A",
+      "rank": 16,
+      "usCite": "407 U.S. 493"
+    },
+    {
+      "P_primary_D": [
+        1
+      ],
+      "P_primary_S": [
+        3,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "P_primary_regime": "C",
+      "P_primary_sub_regime": "C1",
+      "audit_status": "MATCH",
+      "audited_regime": "C",
+      "audited_sub_regime": "C1",
+      "caseId": "1976-071",
+      "caseName": "Gardner v. Florida",
+      "discrepancy": false,
+      "note": "Brennan favored vacatur but opposed part of the remand. SCDB includes both Brennan and Marshall on the judgment side. The header alternative moves Marshall alone, following his dissent label. Both partitions are C1.",
+      "official_D": [
+        1,
+        1
+      ],
+      "official_S": [
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "principal_dissent_regime": "C",
+      "rank": 17,
+      "usCite": "430 U.S. 349"
+    },
+    {
+      "P_primary_D": [
+        3,
+        1
+      ],
+      "P_primary_S": [
+        4,
+        1
+      ],
+      "P_primary_regime": "B",
+      "P_primary_sub_regime": "B",
+      "audit_status": "MATCH",
+      "audited_regime": "B",
+      "audited_sub_regime": "B",
+      "caseId": "2002-080",
+      "caseName": "Green Tree Financial Corp. v. Bazzle",
+      "discrepancy": false,
+      "note": "Breyer plurality (4), Stevens concurring in judgment & dissenting in part (1), Rehnquist/O'Connor/Kennedy dissent (3), Thomas dissent (1). Exact match.",
+      "official_D": [
+        3,
+        1
+      ],
+      "official_S": [
+        4,
+        1
+      ],
+      "principal_dissent_regime": "B",
+      "rank": 18,
+      "usCite": "539 U.S. 444"
+    },
+    {
+      "P_primary_D": [
+        2,
+        1
+      ],
+      "P_primary_S": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "P_primary_regime": "C",
+      "P_primary_sub_regime": "C1",
+      "audit_status": "MATCH",
+      "audited_regime": "C",
+      "audited_sub_regime": "C1",
+      "caseId": "2005-081",
+      "caseName": "Randall v. Sorrell",
+      "discrepancy": false,
+      "note": "Breyer/Roberts (2, Alito partial join except Parts II-B-1/2 -> 1), Thomas/Scalia (2), Kennedy (1); Souter/Ginsburg dissent (2, Stevens partial join Parts II/III + own dissent -> 1). Exact match.",
+      "official_D": [
+        2,
+        1
+      ],
+      "official_S": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "principal_dissent_regime": "C",
+      "rank": 19,
+      "usCite": "548 U.S. 230"
+    },
+    {
+      "P_primary_D": [
+        2,
+        1
+      ],
+      "P_primary_S": [
+        3,
+        2
+      ],
+      "P_primary_regime": "D",
+      "P_primary_sub_regime": "D2",
+      "audit_status": "OVERLAPPING_JOINDER",
+      "audited_regime": "UNRESOLVABLE",
+      "audited_sub_regime": "OVERLAPPING_JOINDER",
+      "caseId": "1975-158",
+      "caseName": "Elrod v. Burns",
+      "discrepancy": true,
+      "note": "N=8 (Stevens recused). S=[3,2]; Burger joined Powell's 3-Justice dissent in full AND wrote a separate dissent. Regime is invariant (always Regime D2 regardless of D partition), conservatively counted as discrepancy under \u00a72.5.",
+      "official_D": null,
+      "official_S": null,
+      "principal_dissent_regime": "D",
+      "rank": 20,
+      "usCite": "427 U.S. 347"
+    },
+    {
+      "P_primary_D": [
+        1
+      ],
+      "P_primary_S": [
+        4,
+        1,
+        1,
+        1
+      ],
+      "P_primary_regime": "C",
+      "P_primary_sub_regime": "C1",
+      "audit_status": "PARTIAL_MAJORITY",
+      "audited_regime": "PARTIAL_MAJORITY",
+      "audited_sub_regime": "PARTIAL_MAJORITY",
+      "caseId": "1977-153",
+      "caseName": "Lockett v. Ohio",
+      "discrepancy": true,
+      "note": "Burger and six others agreed on Parts I and II. The protocol flags the partial majority within a type-7 decision.",
+      "official_D": null,
+      "official_S": null,
+      "principal_dissent_regime": "PARTIAL_MAJORITY",
+      "rank": 21,
+      "usCite": "438 U.S. 586"
+    },
+    {
+      "P_primary_D": [
+        3,
+        1
+      ],
+      "P_primary_S": [
+        4,
+        1
+      ],
+      "P_primary_regime": "B",
+      "P_primary_sub_regime": "B",
+      "audit_status": "OVERLAPPING_JOINDER",
+      "audited_regime": "UNRESOLVABLE",
+      "audited_sub_regime": "OVERLAPPING_JOINDER",
+      "caseId": "1985-136",
+      "caseName": "City of Riverside v. Rivera",
+      "discrepancy": true,
+      "note": "Burger joined Rehnquist's 4-Justice dissent in full AND wrote a separate dissent. Disjoint allocations span Regime A (principal dissent D=[4]) vs. Regime B (D=[3,1]).",
+      "official_D": null,
+      "official_S": null,
+      "principal_dissent_regime": "A",
+      "rank": 22,
+      "usCite": "477 U.S. 561"
+    }
+  ],
+  "regime_mismatch_count": 1,
+  "status_breakdown": {
+    "MATCH": 13,
+    "OVERLAPPING_JOINDER": 6,
+    "PARTIAL_MAJORITY": 2,
+    "REGIME_MISMATCH": 1
+  },
+  "stopping_rule_threshold": 0.2,
+  "stopping_rule_triggered": true
+}

@@ -1,0 +1,44 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\emergencystretch=1.5em
+
+\definecolor{navy}{HTML}{1B365D}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=navy,
+  citecolor=navy,
+  urlcolor=navy,
+  pdftitle={Online Resource: When Do Readings of the Marks Rule Disagree?},
+  pdfauthor={Anonymous},
+  pdfsubject={Fractured precedent and decision support}
+}
+
+\input{../generated_macros}
+
+\title{\textbf{When Do Readings of the \emph{Marks} Rule Disagree?}}
+\author{Technical supplement}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent This supplement records the formal checks, excluded cases, AI-coded header assessments, weighting variants and example inputs. Tables~S10 and S11 report additional exploratory analyses. The accompanying code generates each table from the archived records.
+
+\section*{Verification scope}
+The \LeanModuleCount{} core modules compile with Lean~4.35.0 using the standard library. The audit checks \LeanTheoremCount{} named results among \LeanTotalDeclCount{} core theorem declarations, permitting only \texttt{propext}, \texttt{Quot.sound} and \texttt{Classical.choice}. Table~S1 covers this core inventory. The separate \texttt{Davis.lean} module checks five outputs in \texttt{Davis.crossing} and the rival reading in \texttt{Davis.consideration}. Both proofs use only \texttt{propext} and assume the stated inputs.
+
+The structural screen starts with \SCDBTotalDTSeven{} type-7 decisions in the Supreme Court Database, removes \SCDBNonPartExcluded{} excluded justice records and rejects \SCDBAnomalyCount{} cases (Table~S2). The resulting \VPrimaryN{} records supply the primary weights. Tables~S3 and~S4 summarize the AI-coded audit. Exact source extracts and identifiers are archived. The audit does not provide independent human validation.
+
+\input{../generated_tables_supp}
+
+\end{document}

@@ -1,0 +1,83 @@
+{
+  "elapsed_seconds": 107.05,
+  "key_numbers": {
+    "CAP_W1500_distinct_leads": 55,
+    "CAP_W1500_matched_opinions": 188,
+    "CAP_marks_opinions": 344,
+    "H1_AB": {
+      "hi": 0.693084157547064,
+      "k": 153,
+      "lo": 0.5723937574803978,
+      "n": 241,
+      "p": 0.6348547717842323
+    },
+    "H1_C": {
+      "hi": 0.30720743998941735,
+      "k": 60,
+      "lo": 0.19859521049792317,
+      "n": 241,
+      "p": 0.24896265560165975
+    },
+    "H2_AB_cluster_boot": {
+      "hi": 0.9029917825465321,
+      "lo": 0.29011186135288125,
+      "point": 0.5607269503546101
+    },
+    "H2_C_cluster_boot": {
+      "hi": 0.6996770284122956,
+      "lo": 0.07964553172670856,
+      "point": 0.42597517730496465
+    },
+    "H3_concentration": {
+      "K": 55,
+      "gini": 0.6586557059961313,
+      "gini_boot_ci": [
+        0.46745208507577485,
+        0.7509163041793522
+      ],
+      "top10": 0.7101063829787232,
+      "top10_boot_ci": [
+        0.5222921756391241,
+        0.8133434039593904
+      ],
+      "top20": 0.8364361702127657,
+      "top5": 0.5483156028368792,
+      "total_weight": 188.00000000000006
+    },
+    "H4_notA": {
+      "hi": 0.7283570802881715,
+      "k": 162,
+      "lo": 0.6106377958238182,
+      "n": 241,
+      "p": 0.6721991701244814
+    },
+    "H5_cite": 0.2870686860286297,
+    "H5_half": 0.18693993374363296,
+    "H5_scdb": 0.10836872679281116,
+    "H5_unw": 0.3738798674872659,
+    "H6_part_cluster_boot": {
+      "hi": 0.3702831402021027,
+      "lo": 0.10068209648906877,
+      "point": 0.19820872274143295
+    },
+    "V_primary_n": 241,
+    "exploratory_cap_excl_gm_AB": 0.855072463768116,
+    "exploratory_cap_excl_gm_H5": 0.06241643789573813,
+    "exploratory_gregg_169n15_share": 0.8947368421052632,
+    "h6_fn_audit_count": 0,
+    "h6_precision_audit": "10/10 (100.0%)",
+    "top20_audit_A": 22,
+    "top20_audit_discrepancies": 9,
+    "top20_audit_stopping_triggered": true
+  },
+  "verdicts": {
+    "H1": "Supported",
+    "H2": "NotJudged",
+    "H3": "NotJudged",
+    "H4": "Supported",
+    "H5_cite": "NotJudged",
+    "H5_combined": "NotJudged",
+    "H5_scdb": "Supported",
+    "H6": "Inconclusive"
+  }
+}

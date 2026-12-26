@@ -1,0 +1,414 @@
+{
+  "lean_binary": "lean (Lean 4.35.0)",
+  "modules": {
+    "CombinatoricsExact.lean": {
+      "theorem_count": 12,
+      "theorems": {
+        "MarksIdentifiability.control_C01_majority_rejected": [
+          "propext"
+        ],
+        "MarksIdentifiability.inclusion_exclusion_family": [
+          "propext",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.inclusion_exclusion_pointwise": [
+          "propext",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.witness_D03_Freeman_uncertified": [
+          "propext"
+        ],
+        "MarksIdentifiability.witness_D08_Apodaca_inconsistent": [
+          "propext"
+        ],
+        "MarksIdentifiability.witness_S01": [
+          "propext"
+        ],
+        "MarksIdentifiability.witness_S02": [
+          "propext"
+        ],
+        "MarksIdentifiability.witness_S03": [
+          "propext"
+        ],
+        "MarksIdentifiability.witness_S04": [
+          "propext"
+        ],
+        "MarksIdentifiability.witness_S05": [
+          "propext"
+        ],
+        "MarksIdentifiability.witness_S06": [
+          "propext"
+        ],
+        "MarksIdentifiability.witness_odd_unanimous_4_3_2": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    "EssentialReads.lean": {
+      "theorem_count": 12,
+      "theorems": {
+        "MarksIdentifiability.arbitrary_table_two_row_counterexample": [
+          "propext"
+        ],
+        "MarksIdentifiability.bitAnd_mem_consistentCompletions": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.consistentCompletions_adjacent_path": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.essentialIndices_nil_of_const": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.essentialIndices_subset_of_resolves": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.inclusionMinimalResolvingSubsets_eq_essentialIndices": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.mem_essentialIndices_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.minResolvingSubsetsMarks_eq_essentialIndices": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.minResolvingSubsets_eq_essentialIndices": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.minResolvingSubsets_eq_inclusionMinimal_consistent": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.resolvesB_essentialIndices": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.source_first_clearing_path": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "MarksCore.lean": {
+      "theorem_count": 15,
+      "theorems": {
+        "MarksIdentifiability.even_3_3_2_tie_free": [
+          "propext",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.even_4_1_3_admits_tie": [
+          "propext"
+        ],
+        "MarksIdentifiability.even_bench_tie_iff_yes_eq_q_sub_one": [
+          "propext",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.even_bench_tie_subset_realizable": [
+          "propext",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.needed_iff_noSplitMajority_under_farend": [
+          "propext",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.noSplitMajority_iff_crossover_lt_gap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.noSplitMajority_strictly_weaker_than_farend": [
+          "propext"
+        ],
+        "MarksIdentifiability.odd_unanimous_every_bloc_spare": [
+          "propext",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.odd_unanimous_never_needed": [
+          "propext",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.regime_A_split_follows_dissent": [
+          "propext",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.regimes_A_B_D2_monotone_coincidence": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.regimes_mece": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.subset_conflict_decomp": [
+          "propext",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.subset_grant_never_conflicts": [
+          "propext",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.votes_iff_plain_iff_noSplitMajority": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    "MarksPrototype.lean": {
+      "theorem_count": 12,
+      "theorems": {
+        "MarksIdentifiability.even_3_3_2_tie_free": [
+          "propext",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.even_4_1_3_admits_tie": [
+          "propext"
+        ],
+        "MarksIdentifiability.even_bench_tie_iff_yes_eq_q_sub_one": [
+          "propext",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.needed_iff_noSplitMajority_under_farend": [
+          "propext",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.noSplitMajority_iff_crossover_lt_gap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.noSplitMajority_strictly_weaker_than_farend": [
+          "propext"
+        ],
+        "MarksIdentifiability.odd_unanimous_every_bloc_spare": [
+          "propext",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.odd_unanimous_never_needed": [
+          "propext",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.regimes_mece": [
+          "propext",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.subset_conflict_decomp": [
+          "propext",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.subset_grant_never_conflicts": [
+          "propext",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.votes_iff_plain_iff_noSplitMajority": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    "PartialCertifier.lean": {
+      "theorem_count": 15,
+      "theorems": {
+        "MarksIdentifiability.certOverC_ambiguous_iff": [
+          "propext",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.certOverC_ambiguous_sound": [
+          "propext"
+        ],
+        "MarksIdentifiability.certOverC_certified_iff": [
+          "propext",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.certOverC_inconsistent_iff": [
+          "propext"
+        ],
+        "MarksIdentifiability.certRelSeparation_sound": [
+          "propext",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.checkTableNested_nested_sound": [
+          "propext",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.checkTableNested_noSubset_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.inclusionMinimalResolvingSubsets_sound_and_complete": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.mem_allCompletions_iff": [
+          "propext",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.mem_consistentCompletions_iff": [
+          "propext",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.minResolvingSubsets_certified_empty": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.minResolvingSubsets_complete_and_nonempty": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.minResolvingSubsets_none_iff": [
+          "propext"
+        ],
+        "MarksIdentifiability.resolvesB_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.resolvesB_unknownIndices": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "SpatialSeparation.lean": {
+      "theorem_count": 8,
+      "theorems": {
+        "MarksIdentifiability.cross_cutting_2D_even_tie_witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.cross_cutting_2D_iff_bloc_admitted": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.cross_cutting_2D_non_nesting": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.even_multi_tier_4_1_1_2_witness": [
+          "propext",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.threshold_even_tie_separation_iff": [
+          "propext",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.threshold_farend": [
+          "propext",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.threshold_grant_separation_iff": [
+          "propext",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.threshold_min_tier_nested": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    "TableBoundary.lean": {
+      "theorem_count": 15,
+      "theorems": {
+        "MarksIdentifiability.allSlicesConnected_iff_isIsometricSubgraph": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.allSlicesConnected_iff_oneBitPath": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.consistentCompletions_isIsometricSubgraph": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.hasLeastResolving_iff_resolvesB_essentialIndices": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.inclusionMinimalResolvingSubsets_eq_singleton_essential_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.isLeastResolving_iff_eq_essentialIndices": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.mem_essentialIndices_iff_mem_all_resolving": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.mem_essentialIndices_iff_mem_all_resolving_any": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.nonempty_essential_not_resolving_xor_witness": [
+          "propext"
+        ],
+        "MarksIdentifiability.resolvesB_essentialIndices_of_allSlicesConnected": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.resolvesB_essentialIndices_via_tableBoundary": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.unique_inclusionMinimal_iff_resolvesB_essentialIndices": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.unique_minCard_not_least_witness": [
+          "propext"
+        ],
+        "MarksIdentifiability.universal_essential_resolves_iff_allSlicesConnected": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MarksIdentifiability.universal_essential_resolves_iff_isIsometricSubgraph": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  }
+}

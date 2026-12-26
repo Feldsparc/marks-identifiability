@@ -1,0 +1,238 @@
+{
+  "false_negative_audit": {
+    "false_negative_rate": 0.0,
+    "false_negatives": 0,
+    "n_audited": 20,
+    "records": [
+      {
+        "basis": "Full opinion of the Court (Brennan).",
+        "caseId": "1967-121",
+        "caseName": "Bruton v. United States",
+        "missed_partly_divided": false,
+        "usCite": "391 U.S. 123"
+      },
+      {
+        "basis": "Full 5-Justice opinion of the Court (Kennedy).",
+        "caseId": "2009-049",
+        "caseName": "Graham v. Florida",
+        "missed_partly_divided": false,
+        "usCite": "560 U.S. 48"
+      },
+      {
+        "basis": "Full 5-Justice opinion of the Court (Blackmun).",
+        "caseId": "1980-084",
+        "caseName": "Bullington v. Missouri",
+        "missed_partly_divided": false,
+        "usCite": "451 U.S. 430"
+      },
+      {
+        "basis": "Full 6-Justice opinion of the Court (Stevens).",
+        "caseId": "2001-070",
+        "caseName": "Atkins v. Virginia",
+        "missed_partly_divided": false,
+        "usCite": "536 U.S. 304"
+      },
+      {
+        "basis": "Full 5-Justice opinion of the Court (Kennedy).",
+        "caseId": "1994-091",
+        "caseName": "Rosenberger v. Rector",
+        "missed_partly_divided": false,
+        "usCite": "515 U.S. 819"
+      },
+      {
+        "basis": "Full 6-Justice opinion of the Court (Burger).",
+        "caseId": "1983-154",
+        "caseName": "Hobby v. United States",
+        "missed_partly_divided": false,
+        "usCite": "468 U.S. 339"
+      },
+      {
+        "basis": "Full 5-Justice opinion of the Court (White).",
+        "caseId": "1987-019",
+        "caseName": "Hazelwood School Dist. v. Kuhlmeier",
+        "missed_partly_divided": false,
+        "usCite": "484 U.S. 260"
+      },
+      {
+        "basis": "Unanimous 8-0 opinion of the Court (Burger).",
+        "caseId": "1984-092",
+        "caseName": "Tennessee v. Street",
+        "missed_partly_divided": false,
+        "usCite": "471 U.S. 409"
+      },
+      {
+        "basis": "Marshall wrote for the Court. The set of joining Justices varies by part.",
+        "caseId": "1975-169",
+        "caseName": "Usery v. Turner Elkhorn Mining Co.",
+        "missed_partly_divided": false,
+        "usCite": "428 U.S. 1"
+      },
+      {
+        "basis": "Unanimous 9-0 opinion of the Court (Warren).",
+        "caseId": "1953-069",
+        "caseName": "Brown v. Board of Education",
+        "missed_partly_divided": false,
+        "usCite": "347 U.S. 483"
+      },
+      {
+        "basis": "Full 6-Justice opinion of the Court (Powell).",
+        "caseId": "1976-155",
+        "caseName": "Maher v. Roe",
+        "missed_partly_divided": false,
+        "usCite": "432 U.S. 464"
+      },
+      {
+        "basis": "Full 6-Justice opinion of the Court (Rehnquist).",
+        "caseId": "1990-125",
+        "caseName": "Payne v. Tennessee",
+        "missed_partly_divided": false,
+        "usCite": "501 U.S. 808"
+      },
+      {
+        "basis": "Full 5-Justice opinion of the Court (Scalia).",
+        "caseId": "1993-084",
+        "caseName": "Heck v. Humphrey",
+        "missed_partly_divided": false,
+        "usCite": "512 U.S. 477"
+      },
+      {
+        "basis": "Full 6-Justice opinion of the Court (Marshall).",
+        "caseId": "1970-055",
+        "caseName": "Citizens to Preserve Overton Park v. Volpe",
+        "missed_partly_divided": false,
+        "usCite": "401 U.S. 402"
+      },
+      {
+        "basis": "Full 5-Justice opinion of the Court (Black).",
+        "caseId": "1946-049",
+        "caseName": "Everson v. Board of Education",
+        "missed_partly_divided": false,
+        "usCite": "330 U.S. 1"
+      },
+      {
+        "basis": "Full 6-Justice opinion of the Court (White).",
+        "caseId": "1985-073",
+        "caseName": "Skipper v. South Carolina",
+        "missed_partly_divided": false,
+        "usCite": "476 U.S. 1"
+      },
+      {
+        "basis": "Full 7-Justice opinion of the Court (Breyer).",
+        "caseId": "2002-009",
+        "caseName": "Howsam v. Dean Witter Reynolds, Inc.",
+        "missed_partly_divided": false,
+        "usCite": "537 U.S. 79"
+      },
+      {
+        "basis": "Full 6-Justice opinion of the Court (Rehnquist).",
+        "caseId": "1972-015",
+        "caseName": "California v. LaRue",
+        "missed_partly_divided": false,
+        "usCite": "409 U.S. 109"
+      },
+      {
+        "basis": "Full opinion of the Court (Brennan).",
+        "caseId": "1964-046",
+        "caseName": "Freedman v. Maryland",
+        "missed_partly_divided": false,
+        "usCite": "380 U.S. 51"
+      },
+      {
+        "basis": "Full 5-Justice opinion of the Court (O'Connor).",
+        "caseId": "2002-029",
+        "caseName": "Lockyer v. Andrade",
+        "missed_partly_divided": false,
+        "usCite": "538 U.S. 63"
+      }
+    ]
+  },
+  "precision_audit": {
+    "audited_precision_sensitivity_share": 0.19820872274143295,
+    "n_audited": 10,
+    "precision": 1.0,
+    "precision_str": "10/10 (100.0%)",
+    "records": [
+      {
+        "basis": "Opinion of the Court Parts I,II,III,V-A,V-C,VI; plurality Parts IV,V-B,V-D,V-E.",
+        "caseId": "1991-117",
+        "caseName": "Planned Parenthood v. Casey",
+        "rank": 1,
+        "true_partly_divided": true,
+        "usCite": "505 U.S. 833"
+      },
+      {
+        "basis": "Opinion of the Court Parts I-II (5); plurality Parts III-IV (4).",
+        "caseId": "1999-044",
+        "caseName": "City of Erie v. Pap's A.M.",
+        "rank": 2,
+        "true_partly_divided": true,
+        "usCite": "529 U.S. 277"
+      },
+      {
+        "basis": "Opinion of the Court Part IV (5); Scalia/Rehnquist Parts I-III (2) + Kennedy concurrence in judgment (3).",
+        "caseId": "1990-128",
+        "caseName": "Harmelin v. Michigan",
+        "rank": 3,
+        "true_partly_divided": true,
+        "usCite": "501 U.S. 957"
+      },
+      {
+        "basis": "Split Opinion of the Court (Stevens Parts I,III,IV; O'Connor Part II) + plurality Parts II,V.",
+        "caseId": "1999-048",
+        "caseName": "Williams v. Taylor",
+        "rank": 4,
+        "true_partly_divided": true,
+        "usCite": "529 U.S. 362"
+      },
+      {
+        "basis": "Opinion of the Court Parts I,III,IV; plurality Part II (3).",
+        "caseId": "1989-016",
+        "caseName": "FW/PBS, Inc. v. Dallas",
+        "rank": 5,
+        "true_partly_divided": true,
+        "usCite": "493 U.S. 215"
+      },
+      {
+        "basis": "Opinion of the Court Parts I,III; plurality Part II (4).",
+        "caseId": "1997-046",
+        "caseName": "Ohio Adult Parole Authority v. Woodard",
+        "rank": 6,
+        "true_partly_divided": true,
+        "usCite": "523 U.S. 272"
+      },
+      {
+        "basis": "Opinion of the Court except Part IV-C; solo opinion Part IV-C.",
+        "caseId": "1988-145",
+        "caseName": "Penry v. Lynaugh",
+        "rank": 7,
+        "true_partly_divided": true,
+        "usCite": "492 U.S. 302"
+      },
+      {
+        "basis": "Opinion of the Court Parts I,III-B,IV; plurality Parts II,III-A,V.",
+        "caseId": "1988-026",
+        "caseName": "City of Richmond v. J.A. Croson Co.",
+        "rank": 8,
+        "true_partly_divided": true,
+        "usCite": "488 U.S. 469"
+      },
+      {
+        "basis": "Opinion of the Court Parts I-III; plurality Parts IV-V (4).",
+        "caseId": "1988-041",
+        "caseName": "Teague v. Lane",
+        "rank": 9,
+        "true_partly_divided": true,
+        "usCite": "489 U.S. 288"
+      },
+      {
+        "basis": "Opinion of the Court Parts I,II,VI; plurality Parts III-V (4).",
+        "caseId": "1998-070",
+        "caseName": "Lilly v. Virginia",
+        "rank": 10,
+        "true_partly_divided": true,
+        "usCite": "527 U.S. 116"
+      }
+    ],
+    "true_positives": 10
+  }
+}

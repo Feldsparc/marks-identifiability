@@ -1,0 +1,746 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{calc,patterns,positioning,arrows.meta}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{hyperref}
+\usepackage[round,authoryear]{natbib}
+\bibpunct{(}{)}{;}{a}{}{,}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage{xurl}
+\newcommand{\us}{\_\allowbreak{}}
+\newcommand{\br}{\allowbreak{}}
+\newcommand{\id}[1]{{\small\texttt{\textup{\mdseries #1}}}}
+\emergencystretch=3em
+
+% Colorblind-safe Okabe-Ito-inspired palette
+\definecolor{colA}{HTML}{0072B2}
+\definecolor{colB}{HTML}{009E73}
+\definecolor{colC}{HTML}{D55E00}
+\definecolor{colD}{HTML}{E69F00}
+\definecolor{navy}{HTML}{1B365D}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=navy,
+  citecolor=navy,
+  urlcolor=navy,
+  pdftitle={When Do Readings of the Marks Rule Disagree?},
+  pdfauthor={Anonymous},
+  pdfsubject={Fractured precedent and decision support}
+}
+
+\captionsetup{font=small, labelfont=bf}
+\setlist[itemize]{leftmargin=1.4em, itemsep=2pt, topsep=3pt}
+\setlist[enumerate]{leftmargin=1.6em, itemsep=2pt, topsep=3pt}
+
+% Unified theorem numbering: Theorem 1 = T1, ..., Theorem 10 = T10; independent Definition/Remark counters
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+% Programmatically generated numerical macros synced from verified results
+\input{../generated_macros}
+
+\title{\textbf{When Do Readings of the \emph{Marks} Rule Disagree?}}
+\author{Anonymous manuscript}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A later court can reach the result of a fractured decision under several competing readings of the precedent. We ask when different readings of the \emph{Marks} rule can be distinguished by their outcomes and which unresolved parts of an opinion a reader needs to examine. We formalize voting, refusal and logical inclusion in Lean~4. A verified procedure certifies consequences of a partial reading, exhibits competing completions or identifies inconsistent assumptions. It distinguishes a missing assessment of inclusion from evidence that no opinion qualifies. Under the model's implication constraints, the unknown positions that can individually change an answer form the unique smallest set of readings sufficient to settle it. We then reconstruct coalitions from \VPrimaryN{} Supreme Court Database records for the 1946--2025 Terms. Under monotone dissent, modeled binary conflict between voting and a defined logical-subset rule averages 37.39\% across equally weighted mathematical lineups, 22.27\% across distinct observed lineups and 10.84\% across records. These are comparisons of hypothetical opinion spaces. An appellate screen matched \CAPPrimMatched{} opinions, short of the prespecified 200. In an exploratory check, following two recorded links in \emph{Gregg v.\ Georgia} changes the proximity-weighted estimate from 28.71\% to 11.96\%. This sensitivity limits what citation proximity can establish about judicial practice.
+\end{abstract}
+
+\noindent\textbf{Keywords}\quad Fractured precedent $\cdot$ \emph{Marks} rule $\cdot$ Decision support $\cdot$ Interactive theorem proving $\cdot$ Empirical legal studies
+
+\vspace{4pt}
+
+%======================================================================
+\section{Introduction}
+\label{sec:intro}
+
+In \emph{Freeman v.\ United States}, 564 U.S.\ 522 (2011), five Justices concluded that a defendant who had agreed to a particular sentence could seek a reduction. Four emphasized how the judge used the Sentencing Guidelines. Justice Sotomayor looked principally to the plea agreement. The difference mattered to a later court. Could an agreement expressly use a Guidelines range even though the judge accepted the proposed sentence for an independent reason? If so, the concurrence might support relief where the plurality would withhold it. The Ninth Circuit used a hypothetical of this kind to test whether the concurrence supplied the narrowest grounds.\footnote{\emph{United States v.\ Davis}, 825 F.3d 1014 (9th Cir.\ 2016) (en banc), slip op.\ 18--24. We use this historical dispute to illustrate competing interpretations. In \emph{Hughes v.\ United States}, 584 U.S.\ 675 (2018), the Court resolved the sentencing issue without deciding the general question about fractured opinions.}
+
+\emph{Marks v.\ United States}, 430 U.S.\ 188, 193 (1977), directs attention to a position taken on the narrowest grounds by Justices concurring in the judgment. A court might ask whether one opinion's grounds entail all the others, whether five Justices would support a later disposition, or whether the earlier winners share any position on the new issue. These questions have different objects \citep{bloom2008plurality,williams2017questioning,steinman2018nonmajority,re2019beyond,williams2022plurality}. They can nevertheless yield the same answer across every scenario that an analyst observes.
+
+Consider a four--one--four decision. If the earlier dissenters would all refuse whenever either winning bloc refuses, the two winning blocs must agree to supply a majority for relief. Voting then yields the same binary result as requiring agreement among the winners. If one winning bloc's grant set lies inside the other's, following that bloc gives the same answer again. A later denial alone cannot tell us which calculation a court used. A counterexample to inclusion, by contrast, can disqualify a proposed controlling opinion even if the disposition stays fixed.
+
+We call two rules \emph{observationally equivalent} on a stated domain if their outputs coincide on every scenario there, with the output alphabet and treatment of abstention specified. We study the conditions under which a separating scenario can exist. The unit of analysis is an issue, a proposed grouping of Justices and an interpretation of what each group would do. Identifying a holding from legal language remains a task for the reader.
+
+This perspective connects work on divided courts and spatial voting \citep{kornhauser1993one,stearns2021modeling} with research on reasoning from incomplete cases \citep{odekerken2023justification,odekerken2026precedent}. Sections~\ref{sec:model}--\ref{sec:theory} characterize the effect of votes, dissent and ties. Section~\ref{sec:certifier} shows how to test a proposed reading and ask which uncertainties could change an answer. Section~\ref{sec:essential} proves when those questions have a unique smallest set. The proofs use Lean~4.35.0 and are conditional on the encoded premises.
+
+Sections~\ref{sec:design}--\ref{sec:appellate} ask how often the necessary coalition structures occur. Two results have different degrees of stability. Under the primary model, most retained Supreme Court records preclude binary conflict. A citation-weighted calculation depends heavily on how one groups the Justices in a single case. The difference points to a practical limit on the use of citation counts to choose between legal theories.
+
+%======================================================================
+\section{A model of fractured decisions}
+\label{sec:model}
+
+Fix one legal issue and a domain $X$ of scenarios. A bloc $o$ has an integer seat weight $o.n>0$ and a disposition predicate $o.r:X\to\{\mathsf{true},\mathsf{false}\}$. We use \texttt{Grant} for the direction of the original disposition on that issue and \texttt{Deny} for the opposite direction. On a sentencing issue, for example, the former can mean eligibility for consideration even if the defendant ultimately receives no reduction. The labels describe a coding choice. Reversing the direction can reverse inclusion between grant sets. Distinct legal reasons can also induce identical predicates, so inclusion of outcomes captures only one reading of narrowness. The legal standard and the choice of scenarios both require justification.
+
+\paragraph{Reading the model in \emph{Freeman}.}
+Put the four plurality votes and the concurrence on the winning side. Together they reach five, but neither bloc can do so alone. That makes the decision fractured and each winning bloc pivotal. Now suppose the plea agreement fixes the term using the Guidelines range and the judge expressly rejects that range. The question for the reader is whether the plurality would still grant relief. A yes leaves open the possibility that the concurrence is narrower. A no supplies the missing half of a counterexample in Section~\ref{sec:davis}. The four dissenters' responses matter separately for counting votes.
+
+\begin{definition}[Valid Fractured Precedent and Bench Parity]
+\label{def:valid}
+A fractured precedent $(S, D, q)$ consists of a list $S = [s_1,\dots,s_m]$ of winning opinion blocs (Justices concurring in the original judgment), a list $D = [d_1,\dots,d_k]$ of dissenting opinion blocs (possibly empty), and a strict-majority quorum $q \in \mathbb{N}$. Writing $|S| = m$ for the number of winning blocs, $\mathrm{size}(L) = \sum_{o \in L} o.n$ for seat count, and $N = \mathrm{size}(S) + \mathrm{size}(D)$, we define:
+\begin{align*}
+  \mathsf{ValidFractured}(S, D, q) &\iff 0 < q \;\land\; q \le \mathrm{size}(S) \;\land\; (\forall o \in S,\; 0 < o.n < q) \;\land\; (\forall d \in D,\; 0 < d.n), \\
+  \mathsf{OddBench}(S, D, q) &\iff N + 1 = 2q, \qquad
+  \mathsf{EvenBench}(S, D, q) \iff N + 2 = 2q.
+\end{align*}
+\end{definition}
+
+Validity implies $m\geq 2$. In a legal application we also require that the lists partition the participating Justices and that $q=\lfloor N/2\rfloor+1$. The displayed Lean predicate by itself imposes the weight inequalities. We represent the original judgment by a row $v_0$ on which every winner grants and every dissenter denies whenever the domain includes that judgment. Write $\mathrm{yes}(S,x)=\sum_{o\in S:\,o.r(x)}o.n$, and analogously for $D$. Then $Y(x)=\mathrm{yes}(S,x)+\mathrm{yes}(D,x)$ and $N_{\mathrm{no}}(x)=N-Y(x)$.
+
+\subsection{Five ways to aggregate the readings}
+
+We compare five operational rules motivated by debates over fractured decisions \citep{kornhauser1993one,williams2017questioning,re2019beyond,stearns2021modeling}. Plain refusal serves as a mathematical comparator. We do not assume that a court has adopted it as doctrine. A separate plurality baseline follows the uniquely largest winning bloc when one exists.
+
+\begin{enumerate}
+  \item \textbf{Logical-subset \emph{Marks} (\texttt{MarksSubset}).} A winning bloc $k \in S$ satisfies $\mathsf{Nested}(S, k)$ iff $\forall x \in X,\; k.r(x) = \mathsf{true} \implies \forall o \in S,\; o.r(x) = \mathsf{true}$. Whenever such a $k \in S$ exists (all nested winning blocs are extensionally identical on $X$), $\mathsf{MarksSubset}(x)$ returns \texttt{Grant} if $k.r(x)=\mathsf{true}$ and \texttt{Deny} if $k.r(x)=\mathsf{false}$; otherwise it abstains with \texttt{NoSubset}.
+  \item \textbf{Full-court voting (\texttt{FullVotes3} and binary \texttt{Votes}).} $\mathsf{FullVotes3}(S, D, q, x)$ returns \texttt{Grant} if $Y(x) \ge q$, \texttt{Deny} if $N_{\mathrm{no}}(x) \ge q$, and \texttt{Tie} otherwise (occurring iff $\mathsf{EvenBench}(S, D, q)$ and $Y(x) = q - 1$). The binary predicate $\mathsf{Votes}(S, D, q, x)$ is $Y(x) \ge q$; both binary conflict and 3-valued tie divergence are tracked explicitly throughout.
+  \item \textbf{Shared agreement (\texttt{SharedAgreement}).} Returns \texttt{Grant} if $\forall o \in S, o.r(x)=\mathsf{true}$, \texttt{Deny} if $\forall o \in S, o.r(x)=\mathsf{false}$, and \texttt{Open} whenever winning blocs split \citep{williams2017questioning}.
+  \item \textbf{Asymmetric plain refusal (\texttt{PlainGrant} / \texttt{PlainRefusal}).} Returns \texttt{Grant} iff every winning bloc grants ($\forall o \in S$, $o.r(x)=\mathsf{true}$), and \texttt{Deny} whenever any winning bloc refuses.
+  \item \textbf{One-dimensional thresholds (\texttt{ThresholdVotes}).} On $X = \mathbb{N}$ where each bloc $i \in S \cup D$ has an integer threshold $t_i$ ($r_i(x) \iff x \le t_i$, so higher $t_i$ grants relief on a broader set of scenarios) with $t_o \ge x_0 > t_d$ for original case $x_0$: $\mathsf{ThresholdVotes}(x)$ counts surviving weight $\mathrm{surv}(x) = \sum_{i, t_i \ge x} w_i$, matching $\mathsf{FullVotes3}(x)$ identically and coinciding on odd benches with the unique full-bench median Justice's threshold.
+\end{enumerate}
+
+\subsection{Pivotal blocs, monotone dissent and four coalition types}
+
+Three structural conditions govern identifiability across these rules:
+\begin{align*}
+  \mathsf{Needed}(S, q) &\iff q \le \mathrm{size}(S) \;\land\; (\forall o \in S,\; \mathrm{size}(S) < q + o.n), \\
+  \mathsf{FarEnd}(S, D) &\iff \forall x \in X,\; \forall d \in D,\; d.r(x) = \mathsf{true} \implies \forall o \in S,\; o.r(x) = \mathsf{true}, \\
+  \mathsf{NoSplitMajority}(S, D, q) &\iff \forall x \in X,\; (\exists b \in S,\; b.r(x) = \mathsf{false}) \implies \mathrm{yes}(S, x) + \mathrm{yes}(D, x) < q.
+\end{align*}
+$\mathsf{Needed}(S, q)$ is purely a property of the winning seat partition: every winning bloc is pivotal (dropping any single winning bloc reduces the winning coalition strictly below quorum $q$). $\mathsf{FarEnd}(S, D)$ encodes monotone dissent: no dissenter supports granting relief unless every winning bloc also supports granting relief (which holds automatically on 1D threshold domains, but can fail when dissenters cross over on an independent issue, as illustrated by the hypothetical reading in \texttt{D01} below). $\mathsf{NoSplitMajority}(S, D, q)$ states that no scenario with a winning refusal ever assembles $q$ total grant votes.
+
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.5cm}>{\raggedright\arraybackslash}p{3.5cm}>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{7.8cm}@{}}
+\toprule
+Regime & Structural Definition & Sub-strata & Exact Structural Consequence (Conditional on Assumptions) \\
+\midrule
+\textbf{Regime A} & $\mathsf{Odd}(N) \land \mathsf{Needed}(S,q) \land |D|=1$ & --- & Under \texttt{FarEnd}, every winning refusal yields 4-way coincidence (\texttt{PlainRefusal}, \texttt{FullVotes3}, \texttt{MarksSubset} if nested, and dissent-alignment all return \texttt{Deny}). Even \emph{without} \texttt{FarEnd}, on every genuine winning split (at least one winner grants and one refuses), \texttt{FullVotes3} tracks the lone dissent identically. \\
+\addlinespace[3pt]
+\textbf{Regime B} & $\mathsf{Odd}(N) \land \mathsf{Needed}(S,q) \land |D|\ge 2$ & --- & Under \texttt{FarEnd}, all dissenters refuse on every winning refusal, yielding the same 4-way monotone coincidence (conditional on \texttt{MarksSubset} existing). Separates from Regime~A when \texttt{FarEnd} is relaxed because dissenting blocs can split. \\
+\addlinespace[3pt]
+\textbf{Regime C} & $\neg\mathsf{Needed}(S,q)$ & \textbf{C1:} $|D|\ge 1$\newline \textbf{C2:} $|D|=0$ & Structurally permits monotone separation: even under strict \texttt{FarEnd} (including 1D thresholds), realizable splits exist where \texttt{FullVotes3}=\texttt{Grant} while \texttt{PlainRefusal}/\texttt{MarksSubset}=\texttt{Deny}. \textbf{C2} provably contains 100\% of odd-bench unanimous fractures (Theorem~3). \\
+\addlinespace[3pt]
+\textbf{Regime D} & $\mathsf{Even}(N) \land \mathsf{Needed}(S,q)$ & \textbf{D1:} $\exists T \subsetneq S,\, \mathrm{size}(T)=q{-}1$\newline \textbf{D2:} no such $T$ & Binary \texttt{Votes} matches \texttt{PlainGrant} under \texttt{FarEnd}. In \textbf{D1} (e.g., $S=(4,1), D=(3)$), \texttt{FullVotes3} admits \texttt{Tie}, separating from \texttt{PlainRefusal}/\texttt{MarksSubset}=\texttt{Deny}. In \textbf{D2} (e.g., $S=(3,3), D=(2)$), no tie is attainable and 3-valued monotone coincidence holds. \\
+\bottomrule
+\end{tabular}
+\caption{Coalition types for valid fractured lineups with a strict majority quota. Under monotone dissent, a defined subset rule and three-way voting must agree in A, B and D2. In C and D1 a separating example is possible. The underlying opinions determine whether it occurs.}
+\label{tab:regimes}
+\end{table}
+
+Table~\ref{tab:regimes} describes what the seat counts can rule out. The distinction between A and B matters for the treatment of dissent. C allows a winning bloc to be removed without losing a majority. D requires every winning bloc but permits an even bench. These facts about seats do not establish inclusion or dissent behavior.
+
+%======================================================================
+\section{When can outcomes separate the rules?}
+\label{sec:theory}
+
+The statements of Theorems~1--10 are supported by a Lean~4.35.0 library \citep{lean4}. Its \LeanModuleCount{} core modules compile without external packages. Table~S1 lists \LeanTheoremCount{} audited public results among \LeanTotalDeclCount{} theorem declarations and identifies the standard axioms used. The \emph{Davis} example is checked separately. The legal interpretations, empirical classifications and additional counting argument in Section~\ref{sec:factor} are outside that proof audit.
+
+\subsection{Majorities, pivotal blocs and ties}
+
+Return to the four--one--four split. If the concurrence refuses relief, the plurality has only four votes. A single crossover vote could make five if the dissenters were split into separate blocs. With the four dissenters treated as one bloc, their joint support would make eight. Either possibility distinguishes a vote from agreement among the winners. Monotone dissent rules both out. The weaker condition below allows crossover whenever the total still falls short of five.
+
+\begin{theorem}[Sharp Equivalence, Index-Based Necessity, and Strict Separation]
+\label{thm:T1}
+Let $q \le \mathrm{size}(S)$.
+\begin{enumerate}[label=(\alph*)]
+  \item (\id{votes\us{}iff\us{}plain\us{}iff\us{}noSplitMajority}) Pointwise equivalence holds iff no winning refusal attains quorum:
+  \[
+    \bigl(\forall x \in X,\; \mathsf{Votes}(S, D, q, x) \leftrightarrow \mathsf{PlainGrant}(S, x)\bigr) \iff \mathsf{NoSplitMajority}(S, D, q).
+  \]
+  \item (\id{needed\us{}iff\us{}noSplitMajority\us{}under\us{}farend}) Define index-based single-refusal realizability by
+  \begin{multline*}
+    \mathsf{SingleRefusalRealizedIdx}(S) \iff \\
+    \forall i : \mathsf{Fin}\;|S|,\; \exists x \in X,\; (S[i]).r(x) = \mathsf{false} \land \bigl(\forall j \ne i,\; (S[j]).r(x) = \mathsf{true}\bigr),
+  \end{multline*}
+  requiring no list-\texttt{\textup{Nodup}} assumption. Under $\mathsf{FarEnd}(S, D) \land \mathsf{SingleRefusalRealizedIdx}(S)$,
+  \[
+    \mathsf{NoSplitMajority}(S, D, q) \iff \mathsf{Needed}(S, q).
+  \]
+  \item \textbf{Strict separation from $\mathsf{FarEnd}$.} Globally, $\mathsf{NoSplitMajority}(S, D, q)$ holds iff at every scenario $x$ with a winning refusal, both $\mathrm{yes}(S, x) < q$ and $\mathrm{yes}(D, x) < q - \mathrm{yes}(S, x)$ (\id{noSplitMajority\us{}iff\us{}crossover\us{}lt\us{}gap}). Even for a valid odd-bench fractured precedent satisfying $\mathsf{Needed}(S, q)$, $\mathsf{NoSplitMajority}$ is strictly weaker than $\mathsf{FarEnd}$: a 9-Justice witness with $S = [(4, \cdot), (1, \cdot)]$, $D = [(2, \cdot), (2, \cdot)]$, and $q = 5$ satisfies $\mathsf{NoSplitMajority}$ while violating $\mathsf{FarEnd}$ because one 2-Justice dissenter crosses over alongside the 1-Justice concurrence for $Y = 3 < 5$ (\id{noSplitMajority\us{}strictly\us{}weaker\us{}than\us{}farend}).
+\end{enumerate}
+\end{theorem}
+
+To see the size of the permissible crossover in part~(c), suppose that the winning blocs supply three votes toward a quota of five. A single dissenting vote in favor still leaves the coalition short. Two such votes change the outcome. Strict separation is a claim about the class of models with pivotal winners. It need not hold for each fixed lineup or domain.
+
+Part~(b) concerns voting and plain refusal. Its richness premise precludes a globally nested bloc when $m\geq2$. For a proposed nested bloc $i$, choose a different bloc $j$ and the scenario on which only $j$ refuses. Bloc $i$ grants while $j$ refuses, contradicting nesting. The necessity argument therefore cannot be transferred to a given nested opinion simply by assuming that every single refusal occurs.
+
+\begin{theorem}[Asymmetric Conflict Decomposition for Logical-subset \emph{Marks}]
+\label{thm:T2}
+Let $q \le \mathrm{size}(S)$ and let $k \in S$ satisfy $\mathsf{Nested}(S, k)$.
+\begin{enumerate}[label=(\alph*)]
+  \item (\id{subset\us{}grant\us{}never\us{}conflicts}) Whenever $k.r(x) = \mathsf{true}$, $\mathsf{Votes}(S, D, q, x)$ holds; logical-subset \emph{Marks} and vote-counting can never conflict when the nested bloc grants.
+  \item (\id{subset\us{}conflict\us{}decomp}) A binary conflict ($k.r(x) = \mathsf{false} \land \mathsf{Votes}(S, D, q, x)$) occurs if and only if $k.r(x) = \mathsf{false}$ and at least one of the following holds: either $\mathrm{yes}(S, x) \ge q$ (a spare winning coalition reaches quorum without $k$), or $\mathrm{yes}(S, x) < q \land \mathrm{yes}(D, x) > 0 \land \mathrm{yes}(S, x) + \mathrm{yes}(D, x) \ge q$ (crossover dissent bridges the shortfall). The refusal $k.r(x) = \mathsf{false}$ is required in both branches.
+\end{enumerate}
+\end{theorem}
+
+The explicit refusal guard $k.r(x) = \mathsf{false}$ in Theorem~\ref{thm:T2}(b) matches \id{MarksCore.lean} verbatim and is essential: on $S=(3,2,1), D=(3), q=5$ over the two-row domain $\{\texttt{GGG|D}, \texttt{GGD|D}\}$ with the 1-seat bloc $k$ nested, row \texttt{GGG|D} satisfies $\mathrm{yes}(S, x) = 6 \ge 5$ yet $k$ grants, so the two rules agree rather than conflict (only \texttt{GGD|D} produces a conflict). An independent finite regression across all \ThmTwoBTotalCombos{} valid two-row lineup/row/nested-index combinations for $N \in \{5,\dots,9\}$ (\id{src/sensitivity\us{}v2.py}) confirms zero failures for the guarded Lean-matching statement versus \ThmTwoBUnmodFails{} failures if the refusal guard is omitted; the general proof resides in \id{MarksCore.lean}.
+
+\begin{theorem}[Odd-Bench Unanimous All-Blocs-Spare and coalition types]
+\label{thm:T3}
+The following structural properties hold:
+\begin{enumerate}[label=(\alph*)]
+  \item Suppose a unanimous precedent $(S, [], q)$ satisfies $\mathsf{ValidFractured}(S, [], q)$ and $\mathsf{OddBench}(S, [], q)$. Then every winning bloc is spare ($\forall o \in S$, $\mathrm{size}(S) - o.n \ge q$); thus $\neg\mathsf{Needed}(S, q)$, placing all odd-bench unanimous fractured judgments into Regime~C2 (\id{odd\us{}unanimous\us{}every\us{}bloc\us{}spare}, \id{odd\us{}unanimous\us{}never\us{}needed}).
+  \item Over all valid fractured precedents $(S, D, q)$ on odd or even benches, Regimes~A, B, C, and~D in Table~\ref{tab:regimes} are pairwise disjoint and collectively exhaustive (\id{regimes\us{}mece}).
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}[Proof sketch of Theorem~\ref{thm:T3}(a)]
+Because $D = []$ and $N + 1 = 2q$, $\mathrm{size}(S) = 2q - 1$. By $\mathsf{ValidFractured}$, every $o \in S$ satisfies $o.n \le q - 1$, hence $\mathrm{size}(S) - o.n \ge (2q - 1) - (q - 1) = q$.
+\end{proof}
+
+\begin{theorem}[Even-Bench Tie-Attainability Dichotomy (D1 vs.\ D2)]
+\label{thm:T4}
+Suppose $(S, D, q)$ is a valid fractured even-bench precedent ($\mathsf{ValidFractured}$ and $\mathsf{EvenBench}$) satisfying $\mathsf{Needed}(S, q)$ and $\mathsf{FarEnd}(S, D)$.
+\begin{enumerate}[label=(\alph*)]
+  \item (\id{even\us{}bench\us{}tie\us{}iff\us{}yes\us{}eq\us{}q\us{}sub\us{}one}) On any scenario $x$ with a winning refusal ($\exists b \in S$ with $b.r(x)=\mathsf{false}$), $\mathsf{FullVotes3}(S, D, q, x) = \mathsf{tie}$ iff $\mathrm{yes}(S, x) + 1 = q$.
+  \item (\id{even\us{}bench\us{}tie\us{}subset\us{}realizable}, \id{even\us{}4\us{}1\us{}3\us{}admits\us{}tie}, \id{even\us{}3\us{}3\us{}2\us{}tie\us{}free}) Over any full Boolean winning-split domain, an even-bench tie exists under $\mathsf{Needed}$ and $\mathsf{FarEnd}$ iff some proper sub-coalition $T \subsetneq S$ satisfies $\mathrm{size}(T) = q - 1$. Thus Regime~D bifurcates into tie-attainable D1 (e.g., $N=8, q=5, S=(4,1), D=(3)$) and tie-free D2 (e.g., $N=8, q=5, S=(3,3), D=(2)$, where no proper subset sums to 4).
+\end{enumerate}
+\end{theorem}
+
+The full domain in part~(b) also precludes global nesting. To witness a tie \emph{with} a defined subset rule, use only $v_0$ and one row on which exactly the members of a proper subcoalition of weight $q-1$ grant and all dissenters refuse. Every refusing winner is nested on this two-row domain. The row yields a tie under voting and a denial under the subset rule. This construction proves possibility for a lineup. It leaves open whether either row describes a legally relevant later case.
+
+\begin{theorem}[Exact Observational Coincidence in Regimes A, B, and D2]
+\label{thm:T5}
+Let $(S, D, q)$ satisfy $\mathsf{ValidFractured}(S, D, q)$ and $\mathsf{FarEnd}(S, D)$, and lie in Regime~A, B, or~D2 (\id{regimes\us{}A\us{}B\us{}D2\us{}monotone\us{}coincidence}). On every scenario $x$ admitting a winning refusal ($\exists b \in S$, $b.r(x)=\mathsf{false}$): (i) $\mathsf{PlainRefusal}(x) = \mathsf{FullVotes3}(x) = \mathsf{deny}$; (ii) every nested $k \in S$ satisfies $k.r(x) = \mathsf{false}$; and (iii) in Regimes~A and~B ($D \ne []$), every dissenter $d \in D$ refuses ($d.r(x)=\mathsf{false}$). Moreover, in Regime~A without \texttt{\textup{FarEnd}} (\id{regime\us{}A\us{}split\us{}follows\us{}dissent}), whenever both a winning granter and a winning refuser exist ($\exists a, b \in S$, $a.r(x)=\mathsf{true}$, $b.r(x)=\mathsf{false}$), $\mathsf{FullVotes3}(S, [d], q, x)$ equals $\mathsf{grant}$ iff $d.r(x)=\mathsf{true}$.
+\end{theorem}
+
+Note why the two-sided split hypothesis in the final clause of Theorem~\ref{thm:T5} is necessary: without \texttt{FarEnd}, if every winning bloc refuses while the lone 4-Justice dissenter grants on $S=(4,1), D=(4), q=5$, total grant votes are $4 < 5$, so \texttt{FullVotes3} returns \texttt{Deny} rather than following the dissenter.
+
+\subsection{Tied thresholds and cross-cutting grounds}
+
+\citet{kornhauser1993one} (pp.\ 46--47) and \citet{stearns2021modeling} analyzed single-peaked 1D settings where an extreme narrowest concurrence is spare (e.g., 3-broad, 2-intermediate, 1-narrow). When multiple blocs \emph{tie} at the minimum winning threshold $t_{\min} = \min_{o \in S} t_o$, however, they refuse simultaneously on every $x > t_{\min}$: individual spareness of each bloc is no longer sufficient for separation. Theorem~\ref{thm:T6}(a) gives the exact necessary-and-sufficient boundary in terms of the entire minimum-tier weight $W_{\min} = \sum_{o \in S, t_o = t_{\min}} o.n$ and resolves multi-tier even-bench ties.
+
+\begin{theorem}[Tied-Tier 1D Threshold Separation and 2D Cross-Cutting Non-Nesting]
+\label{thm:T6}
+Spatial separation obeys the following exact boundaries:
+\begin{enumerate}[label=(\alph*)]
+  \item \textbf{Tied-Tier 1D Thresholds} (\id{SpatialSeparation.lean}): Let $S, D$ be valid 1D threshold blocs over $X = \mathbb{N}$ with $t_o \ge x_0 > t_d$ ($\forall o \in S, d \in D$). Then $\mathsf{FarEnd}$ holds automatically (\id{threshold\us{}farend}) and every $k \in S$ with $t_k = t_{\min}$ satisfies $\mathsf{Nested}(S, k)$ (\id{threshold\us{}min\us{}tier\us{}nested}). Furthermore:
+  \begin{itemize}
+    \item (\id{threshold\us{}grant\us{}separation\us{}iff}) There exists $x \in \mathbb{N}$ with $\mathsf{FullVotes3}(x) = \mathsf{grant}$ and $k.r(x) = \mathsf{false}$ iff the \emph{entire} minimum-threshold tier is spare: $\mathrm{size}(S) - W_{\min} \ge q$.
+    \item (\id{threshold\us{}even\us{}tie\us{}separation\us{}iff}) On an even bench ($N + 2 = 2q$), there exists $x \in \mathbb{N}$ with $\mathsf{FullVotes3}(x) = \mathsf{tie}$ and $k.r(x) = \mathsf{false}$ iff there exists an integer cutoff $c > t_{\min}$ whose surviving winning weight equals $q - 1$: $\sum_{o \in S, t_o \ge c} o.n = q - 1$. Witnessed constructively on $N=8, q=5$ by $S = [(4, t=3), (1, t=2), (1, t=1)], D = [(2, t=0)]$, which grants at $x=2$ and ties at $x=3$ (\id{even\us{}multi\us{}tier\us{}4\us{}1\us{}1\us{}2\us{}witness}).
+  \end{itemize}
+  \item \textbf{2D Cross-Cutting Non-Nesting} (\id{cross\us{}cutting\us{}2D\us{}non\us{}nesting}, \id{cross\us{}cutting\us{}2D\us{}iff\us{}bloc\us{}admitted}): On $X = \mathsf{Bool} \times \mathsf{Bool}$, let $S$ contain winning blocs $s_A(a,b) = a$ and $s_B(a,b) = b$, and suppose $\forall o \in S,\; \neg\mathsf{ImpliesBoth}(o)$ (no winning bloc implies $a \land b$, i.e., for each $o \in S$ there exists $(a,b)$ with $o.r(a,b)=\mathsf{true}$ and $a \land b = \mathsf{false}$). Then no $k \in S$ is nested (\id{MarksSubset} returns \id{NoSubset}), \id{SharedAgreement} returns \id{Open} on $(\mathsf{true}, \mathsf{false})$ and $(\mathsf{false}, \mathsf{true})$, \id{PlainRefusal} returns \id{Deny}, and \id{FullVotes3} returns a definite \id{Grant}/\id{Deny} on odd benches while admitting \id{Tie} on even benches (\id{cross\us{}cutting\us{}2D\us{}even\us{}tie\us{}witness}). Note that the exact hypothesis $\neg\mathsf{ImpliesBoth}$ cleanly admits cross-cutting equality blocs such as $o(a,b) = (a == b)$ without falsely excluding them.
+\end{enumerate}
+\end{theorem}
+
+%======================================================================
+\section{What can a reader certify from incomplete opinions?}
+\label{sec:certifier}
+
+A later court may need to know whether the concurrence would reach the plurality's result on a new set of facts. Treating silence as disagreement can answer that question prematurely. We retain a third input value and examine every way to complete a reading that respects the stated assumptions.
+
+\subsection{Inputs, guarantees and computational cost}
+
+The certifier in \id{Partial\br{}Certifier.lean} uses seat weights $(S_w,D_w,q)$, with $m=|S_w|$ winning blocs and $k=|D_w|$ dissenting blocs. The vector $\rho\in\{\mathsf{grant},\mathsf{deny},\mathsf{unknown}\}^{m+k}$ records the partial reading. Write $U(\rho)$ for its unknown indices. The mode is either $\mathsf{Unconstrained}$ or $\mathsf{Monotone\br{}FarEnd}$. A global certificate $\text{cert}$ of type $\mathsf{SubsetCert}\;m$ has three possible forms. The first, $\mathsf{certified\br{}Nested}(\text{idx} : \mathsf{Fin}\;m)$, carries a winning index that is in bounds by construction. The other two are $\mathsf{certified\br{}NoSubset}$ and $\mathsf{uncertified}$. When a finite multi-scenario truth table $T \subseteq \{0,1\}^{m+k}$ is supplied, the executable verifier $\mathsf{checkTable\br{}Nested}(m, T)$ computes and certifies $\mathsf{SubsetCert}\;m$ directly (soundness proved in \id{checkTable\br{}Nested\us{}nested\us{}sound} and \id{checkTable\br{}Nested\us{}noSubset\us{}sound}).
+
+\paragraph{What the caller must establish.}
+A bounded index proves that a winner exists at that position. A supplied flag is an input to the calculation. For a table-based assessment, use a nonempty domain, give every row and query exactly $m+k$ entries in the same bloc order, and verify the weights and original judgment separately. Lean lists permit other widths, and a universal test over an empty table can succeed vacuously. The procedure checks the supplied table. Extending a positive result to unlisted scenarios needs a legal argument or a proof that the table exhausts the relevant possibilities.
+
+Define the consistent completion set $\mathcal{C}(\rho, \text{mode}, \text{cert})$ as the lexicographically ordered list of all total Boolean vectors $\tau \in \{0,1\}^{m+k}$ agreeing with $\rho$ on all non-\texttt{unknown} indices, satisfying pointwise \texttt{FarEnd} when $\text{mode} = \mathsf{MonotoneFarEnd}$ (no dissenter grants unless all winners grant), and satisfying pointwise subset consistency ($\tau[\text{idx}] = \mathsf{true} \implies \forall i < m, \tau[i] = \mathsf{true}$) when $\text{cert} = \mathsf{certifiedNested}\;\text{idx}$. For any deterministic rule evaluator $f : \{0,1\}^{m+k} \to \alpha$, the generic certifier $\mathsf{certOverC}(f, \mathcal{C})$ returns one of three constructors in $\mathsf{CertOut}\;\alpha$:
+\begin{itemize}
+  \item $\mathsf{inconsistent}$ when $\mathcal{C} = \emptyset$ (preventing vacuous certification on contradictory premises);
+  \item $\mathsf{certified}(v)$ when $\mathcal{C} \ne \emptyset$ and $f(\tau) = v$ for all $\tau \in \mathcal{C}$;
+  \item $\mathsf{ambiguous}(w_1, w_2)$ returning the lexicographically first consistent pair $(w_1, w_2) \in \mathcal{C}^2$ with $f(w_1) \ne f(w_2)$.
+\end{itemize}
+For \texttt{MarksSubset}, we lift $\mathsf{CertOut}$ into an outer type $\mathsf{MarksCertOut} ::= \mathsf{eval}(\mathsf{CertOut}(\mathsf{Option}\;\mathsf{Bool})) \mid \mathsf{unavailable}$: when $\mathcal{C} = \emptyset$, it returns $\mathsf{eval}\;\mathsf{inconsistent}$; otherwise $\mathsf{certifiedNested}\;\text{idx}$ evaluates $\tau[\text{idx}]$, $\mathsf{certifiedNoSubset}$ returns $\mathsf{eval}(\mathsf{certified}\;\mathsf{none})$ (verified non-nesting), and $\mathsf{uncertified}$ returns $\mathsf{unavailable}$---never conflating an unverified global premise with verified non-nesting.
+
+To support human-in-the-loop legal clarification \citep{odekerken2026precedent}, we define a subset $M \subseteq U(\rho)$ of unknown bloc indices to \emph{universally resolve} $f$ iff
+\[
+  \forall \tau_1, \tau_2 \in \mathcal{C},\quad \bigl(\forall i \in M,\; \tau_1[i] = \tau_2[i]\bigr) \implies f(\tau_1) = f(\tau_2).
+\]
+Our algorithm computes both $\mathsf{minResolvingSubsets}$ (all minimum-cardinality resolving subsets, returning $\mathsf{none}$ on $\mathcal{C}=\emptyset$ and $\mathsf{some}\;[[]]$ when already certified) and $\mathsf{inclusionMinimalResolvingSubsets}$ (all inclusion-minimal resolving subsets). The separation procedures compare \texttt{FullVotes3} against \texttt{MarksSubset}, \texttt{PlainRefusal}, and \texttt{SharedAgreement}, using $\mathsf{SepOut}$. The generic $\mathsf{certRelSeparation}$ returns one of $\mathsf{inconsistent}$, $\mathsf{forcedAgree}$, $\mathsf{forcedDisagree}$, or $\mathsf{assumptionDependent}(w_{\text{agree}}, w_{\text{disagree}})$. For nonempty $\mathcal{C}$ the \id{certRuleSeparation} wrapper can also return $\mathsf{subsetAbstains}$ or $\mathsf{subsetUncertified}$, according to the supplied nesting certificate.
+
+\begin{theorem}[Soundness, Completeness, and Witness-Carrying Separation]
+\label{thm:T7}
+The \LeanCertifierCount{} audited results for \id{PartialCertifier.lean} establish the following properties. The computations use the supplied lists, weights, mode and certificate. The legal interpretation assumes the well-formed inputs specified above.
+\begin{enumerate}[label=(\alph*)]
+  \item \textbf{Completion exactness.} $\tau \in \mathcal{C}(\rho, \text{mode}, \text{cert})$ iff $\tau$ agrees with $\rho$ and satisfies the mode and subset guards (\id{mem\us{}consistentCompletions\us{}iff}).
+  \item \textbf{3-way soundness and completeness.} $\mathsf{certOverC}(f, \mathcal{C}) = \mathsf{inconsistent} \iff \mathcal{C} = \emptyset$; $\mathsf{certOverC}(f, \mathcal{C}) = \mathsf{certified}\;v$ iff $\mathcal{C} \ne \emptyset$ and $\forall \tau \in \mathcal{C}, f(\tau) = v$; and $\mathsf{certOverC}(f, \mathcal{C})$ returns $\mathsf{ambiguous}(w_1, w_2)$ for some $(w_1, w_2)$ iff $\exists w_1, w_2 \in \mathcal{C}$ with $f(w_1) \ne f(w_2)$, with every returned pair verified in $\mathcal{C}$ with distinct outcomes.
+  \item \textbf{Resolving-subset completeness and nonemptiness.} $\mathsf{resolvesB}$ is exact (\id{resolvesB\us{}iff}); $U(\rho)$ always resolves (\id{resolvesB\us{}unknownIndices}); $\mathsf{minResolvingSubsets}$ returns $\mathsf{none}$ iff $\mathcal{C}=\emptyset$, returns $\mathsf{some}\;[[]]$ when certified, and otherwise returns a \emph{nonempty} exact list of all minimum-cardinality resolving subsets (\id{minResolvingSubsets\us{}complete\us{}and\us{}nonempty}); likewise $\mathsf{inclusionMinimalResolvingSubsets}$ is sound and complete (\id{inclusionMinimalResolvingSubsets\us{}sound\us{}and\us{}complete}).
+  \item \textbf{Rule-separation soundness.} Every branch of $\mathsf{certRelSeparation}$---comparing \id{Votes} against \id{Marks}, \id{Plain}, and \id{Shared}---is proved sound, with $\mathsf{assumptionDependent}(w_{\text{agree}}, w_{\text{disagree}})$ guaranteeing $w_{\text{agree}}, w_{\text{disagree}} \in \mathcal{C}$ witness agreement and disagreement respectively (\id{certRelSeparation\us{}sound}).
+\end{enumerate}
+\end{theorem}
+
+\begin{remark}[Computational Complexity and Practical Scaling]
+There are at most $2^{|U(\rho)|}$ consistent complete readings in $\mathcal{C}(\rho, \text{mode}, \text{cert})$. Exhaustive search for resolving subsets can inspect up to $2^{|U(\rho)|}$ candidate masks against up to $|\mathcal{C}|^2$ completion pairs per mask. On modeled benches of at most nine Justices ($|U(\rho)| \le m + k \le 9$), $|\mathcal{C}| \le 512$, and computing all resolving subsets takes substantially longer than evaluating a single rule. In pure Python full-evaluator calls (\id{evaluate\us{}single\us{}case}), seven-run post-warmup medians are sub-millisecond for three unknown blocs ($|\mathcal{C}| = 8$), whereas worst-case nine-singleton benches ($|\mathcal{C}| = 512$, e.g., $S=(1,1,1,1,1), D=(1,1,1,1)$ or $S=(1^9), D=()$) take roughly $100$--$350$~ms depending on hardware and Python version (reproducible locally via \id{src/sensitivity\us{}v2.py --benchmark}). Under the pointwise constraints of \id{PartialCertifier}, Theorem~\ref{thm:T9} (Section~\ref{sec:essential}) proves that the unique least resolving subset is given directly by the single-bit essential indices $E = \mathsf{essentialIndices}(f, \rho, \mathcal{C})$, reducing post-tabulation search from $2^{|U(\rho)|}$ candidate masks to at most $|U(\rho)| \cdot |\mathcal{C}|$ single-bit neighbor lookups (while worst-case table enumeration remains $O(2^{|U(\rho)|})$). For arbitrary filtered tables outside these pointwise constraints, one option for larger bodies is to search for a hitting set over pairs of conflicting completions. The reported timings apply only to the enumerator used here.
+\end{remark}
+
+\input{../fig_certifier_arch}
+
+\subsection{A counterexample from the debate over \emph{Freeman}}
+\label{sec:davis}
+
+Consider a binding plea agreement under Federal Rule of Criminal Procedure 11(c)(1)(C). Hold the other eligibility requirements fixed and suppose the relevant Guidelines range has since been lowered. Simplify the plurality's inquiry to judicial reliance on the range, and the concurrence's inquiry to express use of the range in fixing the agreed sentence. The dissent denies eligibility throughout. The following rows encode an interpretation of the arguments in \emph{Davis}. They omit other qualifications of both opinions. The third row draws on the court's discussion of an example from \emph{United States v.\ Epps}, 707 F.3d 337 (D.C.\ Cir.\ 2013).
+
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{@{}Xccc@{}}
+\toprule
+Basis for the sentence & Plurality (4) & Concurrence (1) & Dissent (4)\\
+\midrule
+Both judge and agreement use the range & G & G & D\\
+Judge relies on the range, agreement is silent & G & D & D\\
+Agreement uses the range, judge relies on independent grounds & D & G & D\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+On the first two rows alone the concurrence is nested. If the reader assumes this inclusion for every later case, the third row is inconsistent with that premise. If the reader revises the table to admit all three examples, neither winning bloc qualifies. The second row rules out the plurality and the third rules out the concurrence. Both witnesses survive any enlargement that preserves these entries. On the second row, the subset rule now abstains, while voting denies eligibility. If the reader has never assessed inclusion, the same query returns \texttt{unavailable} for the subset rule.
+
+One can reproduce the five checks by listing the rows in which each winner grants. Initially these sets are $\{1,2\}$ and $\{1\}$, so the second is contained in the first. After row three they are $\{1,2\}$ and $\{1,3\}$, so neither contains the other. Now query row three under the initial certificate. The concurrence grants while the plurality refuses, violating the required implication. Query row two under the expanded certificate and the rule returns no controlling bloc. With no certificate it cannot evaluate the query. These are distinct outputs. Lean checks the equalities by reducing the actual functions on the finite lists to their stated values.
+
+The dissent in \emph{Davis} disputed precisely the third row. On its account, the plurality required the judge to consider the range, even if the judge ultimately rejected it (slip op.\ 50--52). Change the plurality's D to G in that row and the concurrence is again nested on this domain. The companion file \id{Davis.lean} verifies the original five outputs and this sixth result. The difference turns on one interpretation of judicial reliance. As the majority cautioned (slip op.\ 21 n.~10), hypothetical outcomes alone cannot establish a common rationale.
+
+\subsection{Synthetic tests, stipulated readings and retrospective cases}
+
+In 30 tests involving three or four blocs, the Lean and Python programs agreed on all 12 quantities compared. These included four certifier results, three resolving-set outputs, two separation results and three essential-index lists. Figure~\ref{fig:certifier} shows the procedure. Table~\ref{tab:certifier} gives selected examples from the first two tiers. The supplement reports all three tiers separately.
+
+\begin{table}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.2pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{3.0cm}lllllll@{}}
+\toprule
+Tier / ID & Scenario / Precedent & $S \mid D$ ($q$) & Mode & $\rho$ & \texttt{Marks} & \texttt{Votes} & $M_{\text{Votes}}$ & \texttt{Sep(V,M)} \\
+\midrule
+T1 \texttt{S01b} & Regime A monotone & $(4,1)\mid(4)$ (5) & FarEnd & \texttt{GD?} & cert:D & cert:D & \texttt{[[]]} & forcedAgree \\
+T1 \texttt{S01c} & Regime A monotone & $(4,1)\mid(4)$ (5) & Uncon & \texttt{GD?} & cert:D & ambig & \texttt{[[2]]} & assumpDep \\
+T1 \texttt{S02b} & Crossover contradiction & $(4,1)\mid(4)$ (5) & FarEnd & \texttt{GDG} & incon & incon & \texttt{none} & inconsistent \\
+T1 \texttt{S03b} & Spare-vote unknown & $(3,2,1)\mid(3)$ (5) & FarEnd & \texttt{G?DD} & cert:D & ambig & \texttt{[[1]]} & assumpDep \\
+T1 \texttt{S04b} & Even D1 tie ambiguity & $(4,1)\mid(3)$ (5) & FarEnd & \texttt{?D?} & cert:D & ambig & \texttt{[[0]]} & assumpDep \\
+T1 \texttt{S05b} & Even D2 tie-free & $(3,3)\mid(2)$ (5) & FarEnd & \texttt{?D?} & cert:D & cert:D & \texttt{[[]]} & forcedAgree \\
+T1 \texttt{S06a} & 2D non-nested table & $(4,1)\mid(4)$ (5) & FarEnd & \texttt{GD?} & noSub & cert:D & \texttt{[[]]} & subAbstains \\
+\midrule
+T2 \texttt{D01} & \emph{Rapanos} (crossover) & $(4,1)\mid(4)$ (5) & Uncon / Far & \texttt{DGG} & noSub / inc & G / inc & \texttt{[[]]} / \texttt{none} & subAbst / inc \\
+T2 \texttt{D03} & \emph{Freeman} (uncertified) & $(4,1)\mid(4)$ (5) & Uncon / Far & \texttt{GD?} & unavail & amb / D & \texttt{[[2]]} / \texttt{[[]]} & subUncert \\
+T2 \texttt{D07} & \emph{Shady Grove} (zero-read) & $(4,1)\mid(4)$ (5) & FarEnd & \texttt{?D?} & unavail & cert:D & \texttt{[[]]} & subUncert \\
+T2 \texttt{D08} & \emph{Apodaca} (subset clash) & $(4,1)\mid(4)$ (5) & Uncon & \texttt{DGD} & incon & incon & \texttt{none} & inconsistent \\
+T2 \texttt{C01} & \emph{Marks} (control) & $(5)\mid(4)$ (5) & --- & --- & \multicolumn{4}{l}{Rejected by \texttt{ValidFractured} ($\max S = 5 \ge q$)} \\
+\bottomrule
+\end{tabular}%
+}
+\caption{\textbf{Selected Tier~1 (end-to-end table-verified, kernel-checked by \texttt{rfl}) and Tier~2 (conditional pointwise doctrinal) \texttt{PartialCertifier} evaluations.} Abbreviations: D=\texttt{Deny}, G=\texttt{Grant}, \texttt{?}=\texttt{unknown}, noSub=\texttt{certified noSubset}, unavail=\texttt{unavailable}, inc=\texttt{inconsistent}, amb=\texttt{ambiguous}. Complete 13-variant Tier~1, 22-run Tier~2, and 15-split segregated Tier~3 tables appear in Online Resource Tables~S6--S8.}
+\label{tab:certifier}
+\end{table}
+
+\begin{enumerate}
+  \item \textbf{Tier 1 (Table-verified synthetic witnesses \texttt{S01}--\texttt{S06}, \TierOneVariants{} variants).} Every variant supplies an explicit finite truth table verified by \texttt{checkTableNested} and is proved directly by \texttt{rfl} in \texttt{CombinatoricsExact.lean}. Notice the sharp even-bench contrast under identical partial readings $\rho = (\mathsf{?}, \mathsf{D} \mid \mathsf{?})$: in D1 (\texttt{S04b}, $(4,1)\mid(3)$), \texttt{FullVotes3} is ambiguous between \texttt{Tie} and \texttt{Deny} ($M=[[0]]$), whereas in D2 (\texttt{S05b}, $(3,3)\mid(2)$), \texttt{FullVotes3} certifies \texttt{Deny} with zero additional reads ($M=[[]]$). Each finite table certifies nesting on its stated domain; the pointwise query applies the resulting nesting constraint without restricting completions to rows listed in that table. Thus \texttt{S01c} admits \texttt{GDG} even though its illustrative two-row table contains only \texttt{GGD} and \texttt{GDD}; adding a domain restriction to listed rows poses a distinct question.
+  \item \textbf{Stipulated examples.} Rows D01--D11 are tests inspired by named decisions. The supplied flags and later-scenario votes are hypotheses. The \emph{Rapanos} row D01, for example, concerns a new issue reading, distinct from the original decision to vacate and remand. Its \texttt{DGG} conflicts with monotone dissent. Row D03 leaves inclusion unassessed in \emph{Freeman}, whereas D09 supplies a no-subset flag. D07 settles the vote in a \emph{Shady Grove} example despite an unread plurality. D08 violates its stipulated nesting constraint. D04--D05 and D10 use stylized lineups. Control C01 pools four Justices for a majority-filter test only. The five-seat opinion in \emph{Marks} itself causes rejection regardless of how the remaining seats are grouped.
+  \item \textbf{Retrospective diagnostic.} A separate archive of \TierThreeTotal{} AI-coded appellate opinions contained \TierThreeSplits{} winning-bloc splits. On the original inputs, voting and plain refusal both certify denial in all 15, while shared agreement returns \texttt{Open}. Masking the dissenting positions makes all 15 voting results ambiguous without monotone dissent. With that assumption all 15 still yield denial (Table~\ref{tab:tier3cf}). Replacing the previously flagged winner readings by unknowns makes voting ambiguous in row~10. In rows~14 and~22, the unresolved question is whether the winners split. Voting still yields denial. In row~14, for example, at most three seats can grant even if the unknown Justice favors that result. The reporter citations in Table~S8 identify the later decisions. The names identify the precedents they discuss.
+\end{enumerate}
+
+The archive used each later disposition to construct the inputs. In 14 rows the later disposition was opposite to the precedent's on the coded issue. Row~10 had the same direction. The demonstration cannot estimate prediction accuracy or identify which legal rule the later court used. Only derived Tier~3 records are available in the replication archive. We exclude them from all six empirical hypotheses.
+
+\begin{table}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Archived Split Inputs ($n = 15$ splits) & \texttt{FullVotes3} & \texttt{PlainRefusal} & \texttt{SharedAgreement} \\
+\midrule
+Original archived inputs (either mode) & 15 \texttt{Deny} & 15 \texttt{Deny} & 15 \texttt{Open} \\
+Three flagged winning blocs set to \texttt{?} (either mode) & 14 \texttt{Deny}, 1 \texttt{ambiguous} & 14 \texttt{Deny}, 1 \texttt{ambiguous} & 12 \texttt{Open}, 3 \texttt{ambiguous} \\
+Dissenting readings masked to \texttt{?} (\texttt{Unconstrained}) & 15 \texttt{ambiguous} & 15 \texttt{Deny} & 15 \texttt{Open} \\
+Dissenting readings masked to \texttt{?} (\texttt{MonotoneFarEnd}) & 15 \texttt{Deny} & 15 \texttt{Deny} & 15 \texttt{Open} \\
+\bottomrule
+\end{tabular}
+\caption{Retrospective checks on the 15 archived splits. Uncertainty about which winners agree need not imply uncertainty about a weighted vote. Table~S8 lists individual rows.}
+\label{tab:tier3cf}
+\end{table}
+
+%======================================================================
+\section{Study design, sources and decision rules}
+\label{sec:design}
+
+The study records an internal protocol freeze on 24~December 2026 before analysis of the 2026 Supreme Court Database release and appellate counts. The record consists of a design, a protocol and file digests. These establish the specifications used here without providing an independent public timestamp. We retain their six hypotheses, primary estimators and three stopping rules. The baseline decomposition, alternative agreement links, local pinpoint analysis and other explicitly exploratory calculations were developed after the results were known.
+
+\paragraph{Sources.}
+The Supreme Court Database (SCDB) 2026 Release~01 supplies case- and justice-centered citation files for \SCDBTotalCases{} decisions in the 1946--2025 Terms \citep{scdb2026}. The Caselaw Access Project (CAP) supplies U.S.\ Reports volumes 329--572, F.2d volumes 540--999 and F.3d volumes 1--935 \citep{cap2024}. We screen the two appellate series from 1~March 1977 through 31~August 2019. A secondary CourtListener snapshot through 30~September 2026 supplies a longer frame and a later period beginning 1~September 2019 \citep{courtlistener2026}. The longer frame overlaps CAP. Both sources depend on publication, digitization and search coverage. The replication archive lists file sizes and SHA-256 digests.
+
+\paragraph{Reconstructing blocs.}
+SCDB uses \id{decisionType}~7 when fewer than a majority agree with the assigned writer's opinion. A majority can still agree on particular parts. We start with all \SCDBTotalDTSeven{} type-7 records, remove \SCDBNonPartExcluded{} nonparticipating or excluded justice rows and check identifiers and side totals against \id{majVotes} and \id{minVotes}. Our measures concern the resulting records. A case-level code alone cannot establish that every issue was fractured.
+
+We convert the participating Justices into disjoint sets separately on each side. The primary rule groups winning votes coded 1 or 3 and the participating majority writer on that side. SCDB records up to two agreement links for a Justice, \id{firstAgreement} and \id{secondAgreement} \citep{scdbagreement,scdbopinion,scdbtype}. The primary algorithm merges coauthors (opinion code 3) linked to other coauthors. For remaining nonauthors it follows the first eligible link on the same side, using the second as a fallback. It retains a single assignment for each Justice. A coauthor's link to a writer coded 2 need not produce a merger. A disjoint grouping counts each seat once, at the cost of suppressing some joinders. Giving priority to the first eligible link is a reproducible convention. Link order provides no evidence of which rationale mattered more.
+
+For admission we require $5\le N\le9$, $q=\lfloor N/2\rfloor+1$, at least $q$ winning seats, and no winning bloc of size $q$ or larger. Two prespecified alternatives separate regular concurrences from the initial lead group or merge silent dissenters into a unique author bloc. We examine additional link rules separately in Section~\ref{sec:appellate}.
+
+\paragraph{Finding citations.}
+Across \CAPTotalRecords{} CAP F.2d/F.3d JSON records, we restrict to a specified list of federal appellate courts (logging \CAPSkippedNonCir{} excluded non-circuit raw candidates), extract the lead opinion truncated at standalone separate-opinion headers after offset 500, deduplicate by canonical reporter citation, and retain opinions containing a \emph{Marks} citation (\texttt{430 U.S.\ 188}/\texttt{at 193--194} or \emph{Marks v.\ United States}) within $\pm 1{,}500$ characters of divided-court terminology (\texttt{narrow*}, \texttt{fragment*}, \texttt{splinter*}, \texttt{fractur*}, \texttt{pluralit*}). To prevent reporter-page collisions from creating spurious links, we build a global SCDB index across all \SCDBTotalCases{} cases and \emph{unconditionally exclude} all \SCDBGlobalNonUniqueKeys{} nonunique \id{(reporter, vol, page)} keys (retaining \SCDBGlobalUniqueKeys{} unique keys, always excluding \emph{Marks} itself). Within the proximity window $W_{1500}$ ($\pm 1{,}500$ chars; sensitivities $W_{500}$, $W_{1000}$, $W_{\text{full}}$, and single-match $m=1$), parallel citations collapse to distinct target \texttt{caseId}s with $1/m$ fractional weighting. This gives each matched opinion one unit even if it cites several targets. A count of links would instead give that opinion $m$ units. Equal division expresses our lack of information about the purpose of each citation. It cannot show which precedent, if any, the court followed.
+
+For H6, over all \HSixUCount{} eligible CAP U.S.\ Reports decisions (vols.\ 329--572, $>3{,}000$ chars, unique keys), we compare eligible type-7 cases in the primary reconstruction ($G_{\text{whole}} = \HSixGWhole{}$) against \texttt{decisionType} $\in \{1, 6\}$ decisions flagged by an executable two-pattern header screen over the first 8,000 characters matching both ``announced the judgment(s) of the Court'' and ``delivered the opinion(s) of the Court'' (or ``opinion of the Court except/as to/with respect to''), yielding $G_{\text{part,screen}} = \HSixGPart{}$, evaluated on a strictly separated lookup universe $L_{\text{H6,primary}} = G_{\text{whole}} \cup G_{\text{part,screen}}$ plus bidirectional precision (top 10 cited) and false-negative (20 seeded screen-negative) official-header audits.
+
+\paragraph{Which comparisons can test a hypothesis?}
+Only the original frames, groupings and decision rules determine H1--H6. The comparisons in Tables~S9--S11 explain how the results can change after looking at the data. None can rescue a failed coverage condition or supply a new test of an original hypothesis.
+
+\paragraph{Hypotheses and intervals.}
+H1 concerns the share in A or B and the share in C. H4 concerns the complement of A. H5 compares mean binary conflict under two empirical weightings with half the equal-lineup mean. Tables~\ref{tab:scdb} and~\ref{tab:h5} report their criteria. The joint H5 hypothesis requires both arms. For H2, support requires a proximity-weighted A+B share of at least 60\%, a lower limit above 50\% and an upper limit for C below 30\%. An upper limit for A+B at most 50\% or a lower limit for C at least 30\% counts against H2. Other results are inconclusive. H3 requires both a top-ten share above 40\% and a Gini coefficient above 0.70 among positively weighted precedents. H6 compares the interval for the partly divided screen's share with 15\%.
+
+We apply Wilson score intervals \citep{wilson1927probable} to H1 and H4. For H2 and H6 we resample cited precedents with their aggregate weights, using 10,000 replicates, seed 20261224 and percentile endpoints at 2.5 and 97.5\%. We also resample appellate opinions as a sensitivity check. H3 uses the point statistics. These intervals implement protocol decisions and illustrate variation under hypothetical sampling. The recorded shares are fixed for these files. The intervals omit uncertainty about coverage, interpretation and bloc construction. One opinion can contribute weight to several targets, so lead-level resampling can also separate co-occurring citations.
+
+The study applies three stopping rules.
+\begin{enumerate}
+  \item \textbf{Stopping Rule \#1 (Formal gate).} Halt if any Lean module fails cold compilation or introduces nonstandard axioms.
+  \item \textbf{Stopping Rule \#2 (Minimum appellate coverage).} Mark H2, H3, H5\textsubscript{cite}, and combined H5 \texttt{NotJudged} if primary CAP $W_{1500}$ matches $< 200$ distinct appellate opinions (or $K < 10$ leads); mark H6 \texttt{NotJudged} if $L_{\text{H6,primary}}$ matches $< 50$ opinions (or $K_{\text{H6}} < 10$).
+  \item \textbf{Stopping Rule \#3 (Top-20 official header audit).} Audit the top 20 cited decisions in $V_{\text{primary}}$ (plus ties at rank 20, ranked by exact rational weight) against official U.S.\ Reports headers. Trigger if discrepancy rate $> 20\%$, conservatively counting any unavailable header, case with a partial majority, or overlapping-joinder header as a discrepancy.
+\end{enumerate}
+\paragraph{Coding and AI assistance.}
+The primary counts and the linkage use coded fields, text rules and arithmetic. Gemini supplied the classifications for 22 coalition audits and 30 H6 header checks. A second AI system checked selected readings. The archive stores these labels as inputs. Replaying the audit retrieves the source extracts and recomputes their summaries. It does not infer fresh legal judgments. The extracts can end before an important joinder statement. Systems can also make the same mistake, for example by reading an agreement limited to one part as a full joinder. Table~S11 checks explicit positive evidence and identifies which results depend on these assessments. The retrospective 60-opinion exercise used later outcomes and enters none of the hypothesis tests. No independent human double-coding was performed. Generative AI also assisted in the proofs, code, diagnostics, source checks and writing, as detailed in the declarations.
+
+%======================================================================
+\section{Coalition frequencies and modeled disagreement}
+\label{sec:scdb}
+
+\subsection{Coalitions in the Supreme Court Database}
+
+Of \SCDBTotalDTSeven{} SCDB cases coded \texttt{decisionType == 7}, exactly \VPrimaryN{} satisfy all prespecified fractured-precedent invariants ($V_{\text{primary}}$, spanning Terms 1946--2022 and \VPrimaryDistinctLineups{} distinct seat-partition lineups). The \SCDBAnomalyCount{} excluded anomalies (Online Resource Table~S2) comprise 9 \texttt{SINGLE\_BLOC\_MAJORITY} cases (including recent 2017--2024 decisions such as \emph{Ramos v.\ Louisiana}, \emph{Vidal v.\ Elster}, and \emph{Stanley v.\ City of Sanford} where five or more Justices joined the lead opinion), 4 \texttt{VOTE\_COUNT\_MISMATCH} cases (\emph{Burns v.\ Wilson}, \emph{Ferguson v.\ Moore-McCormack Lines}, \emph{American Export Lines v.\ Alvez}, \emph{Mitchell v.\ Wisconsin}), and 1 \texttt{BELOW\_QUORUM} 4--4 affirmance (\emph{In re Disbarment of Isserman}). Zero cases exhibited malformed or conflicting duplicate Justice IDs. Participating benches are predominantly odd (\VPrimaryOddN{}/\VPrimaryN{}: $N=9$ in \VPrimaryNnine{}, $N=7$ in \VPrimaryNseven{}) alongside \VPrimaryEvenN{} even benches ($N=8$ in \VPrimaryNeight{}, $N=6$ in \VPrimaryNsix{}, $N=5$ in 0).
+
+\begin{table}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{%
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+Specification & Valid $n$ & A & B & C (C1/C2) & D (D1/D2) & $A+B$ (95\% CI) & $A+B+D2$ & Outside A (95\% CI) \\
+\midrule
+\textbf{Primary} & \textbf{\VPrimaryN{}} & \textbf{\VPrimaryRegA{}} & \textbf{\VPrimaryRegB{}} & \textbf{\VPrimaryRegC{}} (\VPrimaryRegCOne{}/\VPrimaryRegCTwo{}) & \textbf{\VPrimaryRegD{}} (\VPrimaryRegDOne{}/\VPrimaryRegDTwo{}) & \textbf{\VPrimaryABPct{}} \VPrimaryABCI{} & \textbf{\VPrimaryABDTwoPct{}} & \textbf{\VPrimaryNotAPct{}} \VPrimaryNotACI{} \\
+Merge-D & 241 & 81 & 72 & 60 (54/6) & 28 (25/3) & 63.49\% [57.24\%, 69.31\%] & 64.73\% & 66.39\% [60.21\%, 72.06\%] \\
+Strict-A & \PStrictValidN{} & 77 & 74 & 69 (62/7) & 27 (24/3) & \PStrictABPct{} [54.93\%, 67.00\%] & 62.35\% & \PStrictNotAPct{} [62.80\%, 74.28\%] \\
+Audit-22* & 239 & 81 & 71 & 59 (---) & 28 (---) & \TopAuditSensSCDBAB{} & --- & \TopAuditSensSCDBNotA{} \\
+\bottomrule
+\end{tabular}%
+}
+\caption{\textbf{SCDB 2026 Release~01 structural coalition census (1946--2025).} H1 (\texttt{Supported} iff $L_{AB}>50\%$ and $U_C<35\%$) and H4 (\texttt{Supported} iff $L_{\neg A}>25\%$) pass across all three partition specifications (\texttt{P\_merge\_silent\_d} agrees on \PMergeSameShared{}/241 decisions; \texttt{P\_strict\_author} agrees on \PStrictSameShared{}/241 shared decisions). *Audit-22 is exploratory. It applies principal-dissent allocation on the 22 audited cases and removes partial-majority \emph{Bakke} and \emph{Lockett} (Section~\ref{sec:appellate}).}
+\label{tab:scdb}
+\end{table}
+
+\input{../fig_regimes}
+
+Table~\ref{tab:scdb} and Figure~\ref{fig:regimes} answer two related questions. First, how often do the seat counts preclude divergence under monotone dissent? Regimes~A and~B account for \VPrimaryABK{}/\VPrimaryN{} records (\VPrimaryABPct{}, Wilson interval \VPrimaryABCI{}). Regime~C accounts for \VPrimaryRegC{}/\VPrimaryN{} (\VPrimaryRegCPct{}, interval \VPrimaryRegCCI{}). The lower limit for A+B exceeds 50\% and the upper limit for C is below 35\%, meeting H1. Including the three tie-free even benches in D2 brings the share with zero three-way divergence to \VPrimaryABDTwoK{}/\VPrimaryN{} (\VPrimaryABDTwoPct{}). This statement assumes the subset rule is defined.
+
+Second, how often does a theorem restricted to A fail to cover the lineup? Outside A are \VPrimaryRegB{} records in B, \VPrimaryRegC{} in C and \VPrimaryRegD{} in D. Together these account for \VPrimaryNotAK{}/\VPrimaryN{} (\VPrimaryNotAPct{}, interval \VPrimaryNotACI{}). The lower limit exceeds the 25\% threshold for H4. This estimate depends on whether dissenters are grouped together. The audit in Section~\ref{sec:appellate} qualifies its interpretation.
+
+\subsection{Counting opinion spaces and weighting lineups}
+
+To evaluate combinatorial divergence across all 241 valid unordered seat-partition lineups in $U_{\text{all},5\text{--}9}$ ($N \in \{5,6,7,8,9\}$), we formalize the finite inclusion-exclusion identity in \id{CombinatoricsExact.lean} (Theorem~\ref{thm:T8}) and define the exact combinatorial estimand below.
+
+\begin{theorem}[General Finite Inclusion-Exclusion Identity]
+\label{thm:T8}
+In \id{CombinatoricsExact.lean} (using only \id{propext} and \id{Quot.sound}), let $\mathrm{altSign}(k) = (-1)^{k-1}$ for $k \ge 1$ and let $\mathrm{nonemptySublists}(L)$ enumerate all non-empty sublists of a finite list $L$:
+\begin{enumerate}[label=(\alph*)]
+  \item (\id{inclusion\us{}exclusion\us{}pointwise}) For any finite Boolean list $p$, $\sum_{\emptyset \ne J \subseteq p} (-1)^{|J|-1}\,\mathbf{1}[\forall b \in J,\, b = \mathsf{true}] = \mathbf{1}[\exists b \in p,\, b = \mathsf{true}]$.
+  \item (\id{inclusion\us{}exclusion\us{}family}) For any finite domain $\mathcal{U}$, finite index list $I$, and Boolean relation $P : \mathcal{U} \times I \to \mathsf{Bool}$,
+  \[
+    \sum_{u \in \mathcal{U}} \mathbf{1}[\exists j \in I,\, P(u, j)]
+    \;=\;
+    \sum_{\emptyset \ne J \subseteq I} (-1)^{|J|-1} \sum_{u \in \mathcal{U}} \mathbf{1}[\forall j \in J,\, P(u, j)].
+  \]
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Induct on the list of predicates. For an empty list both sides vanish. A false head contributes nothing. For a true head its singleton contributes one, and every nonempty tail sublist cancels with its extension by the head. This proves (a), counting positions even when values repeat. Apply (a) at each domain entry and interchange the two finite sums for (b). The Lean proofs induct on arbitrary lists. The application to the opinion spaces below is a separate counting argument.
+\end{proof}
+
+\paragraph{What is averaged.}
+For a fixed lineup, let $V$ be the allowed Boolean rows. Unrestricted crossover allows all $2^{m+k}$ rows. Monotone dissent excludes each row with a winning refusal and a dissenting grant. The original judgment $v_0=(1,\ldots,1\mid0,\ldots,0)$ is present in every opinion space $X\subseteq V$ that we count. We give equal weight to each of the $2^{|V|-1}$ such spaces and then condition on the existence of a nested winner. A sensitivity check removes the singleton $\{v_0\}$.
+
+Let $\mathrm{sub}$ count the spaces in which the subset rule is defined and $\mathrm{conf}$ count those among them in which voting and the subset rule return different binary answers on \emph{at least one row}. The lineup rate is $c(S,D)=\mathrm{conf}/\mathrm{sub}$. The three-way version counts ties as an additional disagreement. Theorem~\ref{thm:T8} supplies the inclusion-exclusion identity used to count the union over nested winners. The Python implementation uses integers and exact rational arithmetic.
+
+This design gives equal weight to each distinct pattern set, irrespective of the plausibility of its rows or the frequency with which a given fact pattern reaches a court. Repeated rows carry no extra weight. A space with one separating scenario counts the same as one with many. The measure therefore describes the possibility of identifying a difference within an assumed space.
+
+We average within-lineup rates using case or citation weights. A ratio of weighted sums instead gives additional weight to lineups with more admissible spaces. Their counts can grow doubly exponentially in the number of blocs, even though each decision occupies only one case record. We report the ratio separately in Table~S5.
+
+The two totals of 241 refer to different populations. The mathematical lineups are partitions of seats. The case records occupy only \VPrimaryDistinctLineups{} of those partitions. Under monotone dissent, binary conflict is possible exactly in C. The overall mean therefore equals the fraction in C times the mean conditional on C.
+
+\[
+  \underbrace{\frac{\MathCCount{}}{241} \times \MathCMeanDec{}}_{\text{equal mathematical lineup weight}} \simeq \HFiveUnwBin{}
+  \qquad\longrightarrow\qquad
+  \underbrace{\frac{\SCDBCCount{}}{\VPrimaryN{}} \times \SCDBCMeanDec{}}_{\text{equal retained-record weight}} \simeq \HFiveSCDBBin{}.
+\]
+Both the Regime~C share (\MathCSharePct{} $\to$ \VPrimaryRegCPct{}) and the conditional binary conflict rate within Regime~C (\MathCMeanPct{} $\to$ \SCDBCMeanPct{}) fall substantially.
+
+\begin{table}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Opinion spaces & Equal & SCDB & Equal & SCDB & CAP* & CAP / CL\textdagger \\
+ & Binary & Binary & 3-way & 3-way & Binary & Binary \\
+\midrule
+\textbf{Primary (241 lineups)} & \textbf{\HFiveUnwBin{}} & \textbf{\HFiveSCDBBin{}} & \textbf{\HFiveUnwTri{}} & \textbf{\HFiveSCDBTri{}} & \HFiveCiteBin{} & \emph{\ExplCAPHFive{} / \ExplCLHFive{}} \\
+\emph{Relative change} & --- & \textbf{$-$\HFiveSCDBRedPct{}} & --- & \textbf{$-$\HFiveSCDBTriRedPct{}} & (\texttt{NotJudged}) & \emph{$-$\ExplCAPHFiveRed{} / $-$\ExplCLHFiveRed{}} \\
+Omit singleton & 0.375116 & 0.108957 & 0.471065 & 0.154457 & 0.287220 & --- \\
+Nine seats (112 lineups) & 0.406734 & 0.100703 & 0.406734 & 0.100703 & 0.289274 & --- \\
+$U_{55}$ (55 lineups) & 0.257987 & 0.062071 & 0.364043 & 0.109664 & 0.027024 & --- \\
+Allow crossover & \HFiveUnwUncon{} & \HFiveSCDBUncon{} & 0.888325 & 0.746243 & 0.792375 & --- \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Mean modeled conflict rates. The Equal columns give each mathematical lineup one vote. The SCDB columns give each retained decision one vote. Changes use the corresponding equal-weight baseline. Rows change one primary assumption at a time (Table~S5). The SCDB arm meets the half-baseline criterion. The primary appellate frame falls below the minimum sample size. Both the citation arm and combined H5 remain unjudged. The starred column uses the original proximity weights. The dagger marks exploratory exclusion of \emph{Gregg} and \emph{Memoirs} in CAP and CourtListener (CL).}
+\label{tab:h5}
+\end{table}
+
+\input{../fig_combinatorics_h5}
+
+The main reduction is \HFiveSCDBRedPct{} relative to an equal weight for each mathematical lineup (Table~\ref{tab:h5} and Figure~\ref{fig:combinatorics}). This meets the SCDB arm of H5. The three-way rate falls by \HFiveSCDBTriRedPct{}. The eight most frequent lineups account for \VPrimaryTopEightCount{}/\VPrimaryN{} records and each has zero binary conflict. The most common, $(4,1)\mid(4)$, occurs 40 times. The ninth, $(3,2,1)\mid(3)$, occurs six times and has $c=\FulliloveExactConflict{}$. Overall, \VPrimaryZeroBinCount{} records have zero binary conflict and \VPrimaryZeroTriCount{} have zero three-way divergence. Allowing unrestricted crossover raises the record-weighted binary rate to \HFiveSCDBUncon{}.
+
+\subsection{Exploratory analysis of the reference population}
+\label{sec:factor}
+\paragraph{Dissent partitions.}
+A counting argument explains a feature of the primary model. Fix $N$, the winning weights and the strict majority quota, and let $k$ denote the number of dissenting blocs. On every row with a winning refusal, \texttt{FarEnd} forces all dissenters to refuse. On the remaining rows the winners unanimously supply a majority. Such rows cannot defeat nesting or create conflict. For any choice of the rows with a winning refusal, the original unanimous-winner row $v_0$ is mandatory and the other $2^k-1$ unanimous-winner rows are optional. There are exactly
+\[
+                 2^{\,2^k-1}
+\]
+extensions, all with the same nesting and conflict status. This factor cancels in the conditional binary and three-way rates. Changing only the partition of dissenting seats can therefore change A into B without changing either rate. The argument uses the uniform count of spaces including $\{v_0\}$. Removing the singleton subtracts one space from the denominator. Unrestricted crossover changes the allowed rows themselves. Neither variant inherits the cancellation argument.
+
+\paragraph{Exploratory reference populations.}
+We checked the factorization against all 241 mathematical lineups with a second count using only winner masks (Supplement, Table~S10). Giving one vote to each distinct pair of bench size and winning weights leaves 148 pairs and gives a binary mean of 51.17\%. Equal weight for each full lineup puts more mass on winner configurations with more ways of partitioning the remaining seats.
+
+A different comparison separates two changes in the original 71.02\% figure. Restricting the 241 mathematical lineups to the 75 observed ones, still giving each lineup equal weight, lowers the binary mean from 37.39\% to 22.27\%. Weighting those 75 by the number of records then lowers it to 10.84\%. The two steps contribute 15.12 and 11.43 percentage points in this order. With equal weight on observed lineups as the benchmark, the relative reduction is 51.34\%. Each calculation measures disagreement somewhere in a hypothetical space conditional on a defined subset rule. None estimates the fraction of later cases in which judges actually disagree.
+
+%======================================================================
+\section{What appellate citation proximity measures}
+\label{sec:appellate}
+
+Across 460 CAP F.2d volumes and 935 CAP F.3d volumes, deterministic extraction yielded \CAPMarksOps{} deduplicated published circuit lead-opinion \emph{Marks} discussions (\CAPFTwoDOps{} F.2d, \CAPFThreeDOps{} F.3d; zero duplicate canonical citations; \CAPSkippedNonCir{} non-circuit raw candidates logged and excluded). CourtListener yielded \CLMarksFull{} discussions across 1977--2026 (\CLMarksPostCAP{} strictly post-CAP, 2019--2026).
+
+\subsection{Coverage and concentration}
+
+In the primary CAP window, \CAPPrimMatched{} appellate opinions had at least one match among the retained Supreme Court decisions. They linked to \CAPPrimLeads{} distinct targets. The required minimum was 200 opinions. Stopping rule~2 therefore leaves H2, H3, the citation arm of H5 and joint H5 unjudged (Table~\ref{tab:appellate}). The descriptive shares were \CAPPrimABPct{} for A+B (cluster interval \CAPPrimABCI{}) and \CAPPrimCPct{} for C (\CAPPrimCCI{}). The top ten received \CAPPrimTopTen{} of the weight. The Gini coefficient was \CAPPrimGini{}.
+
+The longer CourtListener frame and the full-lead CAP search each exceed 200 matches. Both give an inconclusive result for H2. Both fail the H3 Gini threshold, with coefficients of \CLFullGini{} and 0.6562 respectively. Neither replaces the prespecified primary frame.
+
+\begin{table}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Appellate Frame / Specification & Ops & Leads $K$ & $A+B$ (Cluster 95\% CI) & $C$ (Cluster 95\% CI) & Top-10 / Gini & H2 / H3 \\
+\midrule
+\textbf{CAP $W_{1500}$ (Primary)} & \textbf{\CAPPrimMatched{}} & \textbf{\CAPPrimLeads{}} & \textbf{\CAPPrimABPct{}} \CAPPrimABCI{} & \textbf{\CAPPrimCPct{}} \CAPPrimCCI{} & \CAPPrimTopTen{} / \CAPPrimGini{} & \textbf{NotJ / NotJ} \\
+CAP $W_{500}$ (tight window) & 140 & 34 & 42.6\% [16.8\%, 90.2\%] & \CAPWFiveHundredCPct{} [8.6\%, 82.8\%] & 82.0\% / 0.687 & NotJ / NotJ \\
+CAP $W_{1000}$ & 173 & 51 & 52.1\% [24.6\%, 90.1\%] & \CAPWThousandCPct{} [8.3\%, 74.5\%] & 73.7\% / 0.667 & NotJ / NotJ \\
+CAP $W_{1500}$ ($m=1$ only) & 145 & 41 & 60.0\% [30.9\%, 92.5\%] & 38.6\% [6.0\%, 68.0\%] & 73.1\% / 0.600 & NotJ / NotJ \\
+CAP $W_{\text{full}}$ (full opinion) & \CAPWFullMatched{} & \CAPWFullLeads{} & \CAPWFullABPct{} [48.2\%, 87.0\%] & \CAPWFullCPct{} [9.0\%, 47.2\%] & 51.9\% / 0.656 & Inc / Fals \\
+CourtListener Full (1977--2026) & \CLFullMatched{} & \CLFullLeads{} & \CLFullABPct{} [27.8\%, 90.7\%] & \CLFullCPct{} [8.1\%, 71.6\%] & \CLFullTopTen{} / \CLFullGini{} & Inc / Fals \\
+CourtListener Post-CAP (2019--26) & \CLPostMatched{} & 15 & 45.2\% [16.7\%, 96.5\%] & 54.8\% [3.5\%, 83.3\%] & 92.4\% / 0.583 & NotJ / NotJ \\
+\midrule
+\emph{Expl.\textdagger: CAP $W_{1500}$ excl.\ Gregg/Memoirs} & \emph{\ExplCAPN{}} & \emph{53} & \emph{\ExplCAPABPct{}} \emph{\ExplCAPABCI{}} & \emph{\ExplCAPCPct{}} \emph{[5.4\%, 23.1\%]} & \emph{59.4\% / 0.517} & \emph{(Expl.\ only)} \\
+\emph{Expl.\textdagger: CL Full excl.\ Gregg/Memoirs} & \emph{\ExplCLN{}} & \emph{61} & \emph{\ExplCLABPct{}} \emph{[75.7\%, 93.6\%]} & \emph{\ExplCLCPct{}} \emph{[5.2\%, 22.1\%]} & \emph{56.0\% / 0.540} & \emph{(Expl.\ only)} \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Appellate windows and coverage. NotJ means the stopping rule prevents judgment. Inc and Fals indicate inconclusive and falsified. The dagger marks the exploratory exclusion of \emph{Gregg} and \emph{Memoirs}.}
+\label{tab:appellate}
+\end{table}
+
+\input{../fig_appellate_windows}
+
+\subsection{Does a nearby citation identify the case being applied?}
+
+A citation to a Supreme Court decision can enter a window because the appellate court quotes the \emph{Marks} formula. That use has a different legal function from resolving the case before the court. We examine this distinction in an exploratory analysis.
+
+\begin{itemize}
+  \item \emph{Gregg v.\ Georgia}, 428 U.S.\ 153 (1976), receives 58 units of weight from \ExplGreggHits{} opinions. \emph{Memoirs v.\ Massachusetts}, 383 U.S.\ 413 (1966), receives 8.08 from 13. Both appear in \emph{Marks}, 430 U.S.\ at 193--194. Together they receive \ExplCombinedGMShare{} of the primary weight.
+  \item The original search found a textual reference to 428 U.S.\ 169 n.~15 in \ExplGreggPinpoint{} of the \ExplGreggHits{} full CAP records linked to \emph{Gregg}. The expression allows an optional start page. A full record can include a separate opinion. We therefore repeated the search on the selected lead and within individual \emph{Marks} windows (Supplement, Table~S10).
+  \item As the window shrinks from the full lead to 1,500, 1,000 and 500 characters, the share in C rises from \CAPWFullCPct{} to \CAPPrimCPct{}, \CAPWThousandCPct{} and \CAPWFiveHundredCPct{} (Figure~\ref{fig:appellate}). Shrinking the window changes both the links and the opinions that remain eligible.
+  \item Dropping both precedents entirely and relinking leaves \ExplCAPN{} CAP opinions with an A+B share of \ExplCAPABPct{} and binary mean \ExplCAPHFive{}. The analogous, partly overlapping CourtListener frame has \ExplCLN{} opinions, \ExplCLABPct{} in A+B and a binary mean of \ExplCLHFive{}. The exclusion can remove substantive applications and leave other incidental citations. It does not bound the true rate.
+\end{itemize}
+
+The opinion in Section~\ref{sec:davis} illustrates the measurement problem. Our linker assigns \emph{Davis} one third each to \emph{Freeman}, \emph{Gregg} and \emph{Walter v.\ United States}, 447 U.S.\ 649 (1980). The sentencing controversy concerns \emph{Freeman}. The court uses \emph{Gregg} as the source of the narrowest-grounds language and refers to \emph{Walter} in a discussion of dissenting votes. The three links perform different functions.
+
+As a post hoc check, we removed the \emph{Gregg} link from each of the 68 opinions with the pinpoint in a local window, retained all other targets and recomputed the fractional weights. This leaves 148 matched opinions, all 55 distinct targets and a modeled binary rate of 10.18\%. A narrower check masks only explicit quotation attributions and their adjacent parallel reporter citation in the selected lead. We found the explicit attribution in 54 records. Masking removes 50 links, leaving 157 matched opinions with a binary mean of 15.69\%. Both checks keep the original coalition rule. Neither classifies whole opinions as substantive or incidental. The primary estimate and stopping decision remain unchanged.
+
+\subsection{What the header audit tests}
+
+We retrieved CAP U.S.\ Reports records for the 20 highest-weighted precedents plus two tied at the cutoff of $3/2$. The protocol flagged \TopAuditDisc{}/\TopAuditA{} (\TopAuditDiscPct{}) under its discrepancy definition (Table~\ref{tab:top22}). This exceeds 20\%. Six records had overlapping dissenting joinders, two contained a partial majority and one changed regime under strict full joinder. The six overlaps alone exceed the threshold. The remaining 13 matched on regime, including two with different bloc sizes. We focus on these cases because a grouping error there can do the most to change the weighted totals. The audit cannot estimate a database-wide error rate.
+
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.3cm}rr>{\raggedright\arraybackslash}p{9.2cm}@{}}
+\toprule
+Audit Category (Scoped to Top-22 Audited Subset) & Count & Share & Audited Decisions and Structural Mechanism \\
+\midrule
+\texttt{MATCH} (exact regime agreement; \TopAuditExactBlocMatch{}/\TopAuditMatch{} exact bloc-size matches, \TopAuditSameRegDiffBloc{}/\TopAuditMatch{} same-regime bloc-size differences) & \TopAuditMatch{} & 59.1\% & \emph{Gregg}* (C1), \emph{Seibert}, \emph{Memoirs}, \emph{Barnes}, \emph{Freeman}, \emph{McKune}, \emph{Mitchell}, \emph{Albright}, \emph{Nicastro}, \emph{Peters}, \emph{Gardner}* (C1), \emph{Green Tree}, \emph{Randall} (*same C1 regime, different bloc sizes; Table~\ref{tab:same_regime_sens}). \\
+\texttt{OVERLAPPING\_JOINDER} & \TopAuditOverlap{} & 27.3\% & \emph{Santos}, \emph{Eastern Enterprises}, \emph{Rapanos}, \emph{Van Orden}, \emph{Elrod}, \emph{City of Riverside}. Overlapping full dissent joinders cannot all be retained in a disjoint partition. \\
+\texttt{PARTIAL\_MAJORITY} & \TopAuditPartMaj{} & 9.1\% & \emph{Bakke}, 438 U.S.\ 265 (Parts I and V-C, five Justices), and \emph{Lockett}, 438 U.S.\ 586 (Parts I and II, seven Justices). These parts have majorities within type-7 decisions. \\
+\texttt{REGIME\_MISMATCH} (partial dissent) & \TopAuditRegMis{} & 4.5\% & \emph{Alameda Books}: Justice Breyer joined Justice Souter's dissent only as to Part~II, yielding strict full-joinder $D=[3,1]$ (Regime~B) vs.\ \texttt{P\_primary} $D=[4]$ (Regime~A). \\
+\midrule
+\textbf{Protocol discrepancies} & \textbf{\TopAuditDisc{}/\TopAuditA{}} & \textbf{\TopAuditDiscPct{}} & The audit triggers stopping rule 3 for the citation-ranked set. \\
+\bottomrule
+\end{tabular}
+\caption{AI-coded comparison of 22 high-weight records with U.S.\ Reports joinders. The comparison tests whether a disjoint whole-case partition fits the header and agrees on regime. Asterisks mark regime matches with different bloc sizes. Supplement Table~S3 identifies each case.}
+\label{tab:top22}
+\end{table}
+
+The distinction between the source and the grouping rule matters. Among the retained cases, 24 participating Justice records in 19 cases have a second agreement. In \emph{Eastern Enterprises v.\ Apfel}, 524 U.S.\ 498 (1998), for instance, Justices Souter and Ginsburg each have links to both Stevens and Breyer. The four dissenters joined both dissents. A graph can retain these relations. A disjoint partition must choose how to represent them.
+
+Removing the two partial-majority cases shifts the CAP A+B share from \CAPPrimABPct{} to \TopAuditSensCAPAB{}. Allocating each overlapping dissenter to the principal dissent shifts \TopAuditCapOverlapShiftPP{} percentage points from B to A. Applying strict full joinder in \emph{Alameda Books} moves \TopAuditCapAlamedaShiftPP{} points back. Neither of the latter operations changes A+B.
+
+As a deliberately aggressive exploratory check, we merged all same-side dissent agreement links in the 241 retained cases, irrespective of authorship. This changed 41 dissent partitions and moved the count in A from 79 to 106. The count outside A fell from 162 to 135. A+B remained 153, and both modeled conflict rates were identical case by case, as Section~\ref{sec:factor} predicts. This exercise tests sensitivity to coding. A shared link alone cannot establish a shared rationale.
+
+\paragraph{Exploratory regrouping in \emph{Gregg}.}
+The two \emph{Gregg} links are visible in SCDB case 1975-173. Chief Justice Burger and Justice Rehnquist (identifiers 99 and 102) each have opinion code 3 and first agreement 95, Justice White, whose opinion code is 2. Their separate statement expressly joins White, 428 U.S.\ at 226--227. The primary rule joins coauthors to coauthors and traces other links from nonauthors. It therefore leaves these two coauthor-to-writer links unused. The alternative groups seats by express agreement with White on the judgment. It does not require these Justices to share every reason or every future answer.
+
+After the audit, we added a single rule to both sides of every retained record. Merge any code-3 Justice linked through either agreement field to a code-2 Justice on that side. Only \emph{Gregg} changed. Its winning weights moved from $(3,1,1,1,1)$ to $(3,3,1)$, with dissent weights $(1,1)$. Both are C1. Its binary rate fell from \SensGreggOldRatePct{} to \SensGreggNewRatePct{} ($4/19$). The case supplies $58/188$ of proximity weight and \SensGreggCapNumSharePct{} of the original weighted binary numerator. At fixed weights this one change moves the proximity mean from 28.71\% to 11.96\%, across the descriptive halfway benchmark of 18.69\%. The census mean changes from 10.84\% to 10.61\%. Applying a rule uniformly after observing the case does not supply an independent test of that rule.
+
+Why does one grouping matter so much? If only target $j$ changes from rate $c_j$ to $c'_j$, a fixed-weight mean changes by $(w_j/\sum_i w_i)(c'_j-c_j)$. For \emph{Gregg} the change in the conditional rate is $4/19-122496/162631$. Multiplying by $1/241$ gives a fall of 0.23 percentage points in the census. Multiplying by $58/188$ gives a fall of 16.74 points in the appellate frame. The leverage comes from repeated proximity to the citation and the change in winning weights. It supplies no evidence that a later court applied either grouping.
+
+As a separate exploratory check we removed each of the 55 targets in turn and reassigned each surviving opinion's unit across its remaining targets (Table~S11). Removing \emph{Gregg} alone leaves 146 opinions with a binary mean of 8.76\%. The other 54 deletions yield 28.06\% to 31.02\%. Only the \emph{Gregg} deletion crosses the descriptive 18.69\% benchmark. A removal changes the sample and the weights, whereas the grouping comparison changes neither. All these frames fall short of 200.
+
+The second example in Table~\ref{tab:same_regime_sens} turns on the disposition being coded. In \emph{Gardner v.\ Florida}, 430 U.S.\ 349, 350--351, 364--365 (1977), Justice Brennan supported vacatur but opposed a remand that could lead to another death sentence. Justice Marshall would have required a life sentence. The database places both on the judgment side. The alternative follows the reporter's dissent label for Marshall and keeps Brennan on the judgment side. Moving Marshall alone changes the seat split from $8{:}1$ to $7{:}2$. Both partitions remain in C1. Neither sensitivity changes the nine discrepancies or the stopping decisions.
+
+\begin{table}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Fixed weights, alternative bloc sizes only (\texttt{FarEnd}, incl.\ $\{v_0\}$) & Census Bin. & Census 3-Way & CAP Bin.* & CAP 3-Way* \\
+\midrule
+Frozen v1 baseline & \SensVOneSCDBBinPct{} & \SensVOneSCDBTriPct{} & \SensVOneCAPBinPct{} & \SensVOneCAPTriPct{} \\
+\emph{Gregg} only ($3{+}1{+}1{+}1{+}1 \to 3{+}3{+}1$; $D=1{+}1$) & \SensGreggSCDBBinPct{} & \SensGreggSCDBTriPct{} & \SensGreggCAPBinPct{} & \SensGreggCAPTriPct{} \\
+\emph{Gardner} only ($3{+}1{+}1{+}1{+}1{+}1\mid 1 \to 3{+}1{+}1{+}1{+}1\mid 1{+}1$) & \SensGardnerSCDBBinPct{} & \SensGardnerSCDBTriPct{} & \SensGardnerCAPBinPct{} & \SensGardnerCAPTriPct{} \\
+Both alternatives jointly & \SensBothSCDBBinPct{} & \SensBothSCDBTriPct{} & \SensBothCAPBinPct{} & \SensBothCAPTriPct{} \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{Post-hoc exploratory same-regime bloc-size sensitivity (\id{src/sensitivity\us{}v2.py}, \id{results/sensitivity\us{}v2.json}).} All rows hold the 241 retained records, the 188 units of primary CAP $W_{1500}$ proximity weight, and the \texttt{FarEnd} model fixed without dropping any case. *Raw CAP citation-weighted H5\textsubscript{cite} remains formally \texttt{NotJudged} ($188 < 200$), and the prespecified top-22 regime discrepancy count stays \TopAuditDisc{}/\TopAuditA{}.}
+\label{tab:same_regime_sens}
+\end{table}
+
+\paragraph{Dependence on the audit labels.}
+A retrospective text check of the 22 records finds six cases in which the author of a dissent also expressly joins another dissent or appears in its joinder line (Table~S11). This check uses the opening passages directly. Even if one of the six readings failed and every other case matched, $5/22$ would still exceed 20\%. The pattern was developed after seeing the labels and cannot estimate their accuracy. Setting aside all 52 labels leaves the census, link weights, H6 screen estimate and coverage shortfall unchanged. It removes the evidentiary basis for treating the full audit breakdown and the H6 sample checks as validated legal readings.
+
+\subsection{Partly divided decisions outside the type-7 filter}
+
+The separate H6 analysis included \HSixPrimMatched{} matched appellate opinions and \HSixPrimLeads{} distinct precedents (54 from the primary group and 29 flagged by the partial-majority screen). The latter received \HSixPrimShare{} of the weight. The cluster interval \HSixPrimClusterCI{} spans 15\%, so H6 is inconclusive. The narrower opinion-level interval \HSixPrimOpCI{} illustrates why the resampling unit matters. In the AI-coded audit, all ten highest-weighted screen-positive examples qualified, and no misses were recorded in a seeded sample of 20 of the \HSixFNPool{} eligible screen negatives (Table~S4). These are checks on selected cases. The negative sample cannot give the fraction of all genuinely partly divided decisions missed by the screen.
+
+%======================================================================
+\section{Which readings settle an answer?}
+\label{sec:discussion}
+
+\subsection{Essential readings and the boundary for arbitrary tables}
+\label{sec:essential}
+
+There is a useful connection to rough set theory. Treat each completion as a row, the unknown positions as attributes and the deterministic rule output as a decision label. A resolving set must meet every set of coordinates on which two differently labelled rows differ. Inclusion-minimal resolving sets are the relative reducts of this consistent decision table. Their intersection is the core \citep{yao2006reduct,miao2009relative}. A singleton difference forces its coordinate into every resolving set. Conversely, if no singleton forces a coordinate, all remaining coordinates together resolve. This classical observation explains the fixed-function intersection result below. The additional question for an opinion reader is when the core itself suffices, for one rule or for every rule on the same table.
+
+A finite opinion table can have several incomparable minimal sets of readings that determine an answer. The generic implementation in \id{PartialCertifier.lean} enumerates subsets to find them. Under the pointwise implication guards actually enforced by \id{PartialCertifier}---fixed pins from $\rho$, optional \id{FarEnd} implications from dissenters to winners, and optional nesting implications from a designated winner $\text{idx}$ to all other winners---a far stronger structural law holds. Call an unknown index $i \in U(\rho)$ \emph{essential} for deterministic evaluator $f$ over $\mathcal{C} = \mathcal{C}(\rho, \text{mode}, \text{cert})$ if two consistent completions $\tau_1, \tau_2 \in \mathcal{C}$ differ \emph{only} at coordinate $i$ and satisfy $f(\tau_1) \ne f(\tau_2)$. Define the computable list $E = \mathsf{essentialIndices}(f, \rho, \mathcal{C})$ by retaining each $i \in U(\rho)$ admitting a $0 \to 1$ single-bit edge inside $\mathcal{C}$ that changes $f$.
+
+\begin{theorem}[Exact Essential-Read Uniqueness and Arbitrary-Table Boundary]
+\label{thm:T9}
+All \LeanEssentialReadsCount{} audited public theorems in \id{EssentialReads.lean} (standard axioms only) hold for arbitrary $m \in \mathbb{N}$, $\text{mode} : \mathsf{Mode}$, $\text{cert} : \mathsf{SubsetCert}\;m$, $\rho : \mathsf{List}\;\mathsf{Val3}$, and deterministic $f : \mathsf{List}\;\mathsf{Bool} \to \alpha$ over $\mathcal{C} = \mathcal{C}(\rho, \text{mode}, \text{cert})$:
+\begin{enumerate}[label=(\alph*)]
+  \item \textbf{Coordinatewise-AND closure} (\id{bitAnd\us{}mem\us{}consistent\br{}Completions}): If $x, y \in \mathcal{C}$, then their coordinatewise conjunction $x \land y$ lies in $\mathcal{C}$.
+  \item \textbf{Source-first clearing path} (\id{source\us{}first\us{}clearing\us{}path}, \id{consistent\br{}Completions\us{}adjacent\us{}path}): For any $x, z \in \mathcal{C}$ with $z \le x$ coordinatewise, there exists a single-bit-flip chain inside $\mathcal{C}$ from $x$ to $z$, constructed via a source-first clearing order---first dissenters ($i \ge m$), then the certified nested winner ($\text{idx}$, if any), then remaining winners ($i < m$)---that clears bits where $x[i]=1$ and $z[i]=0$ one at a time while keeping every intermediate vector inside $\mathcal{C}$. Routing any $x, y \in \mathcal{C}$ through $z = x \land y$ yields a single-bit-flip chain inside $\mathcal{C}$ touching only coordinates where $x$ and $y$ disagree.
+  \item \textbf{Necessity and sufficiency.} On any table whose rows have length $|\rho|$, membership in $E$ is equivalent to the single-coordinate witness condition above (\id{mem\us{}essentialIndices\us{}iff}). Every resolving set contains $E$ (\id{essentialIndices\us{}subset\us{}of\us{}resolves}). For the guarded completion table $\mathcal{C}$, the paths in part~(b) also show that $E$ suffices (\id{resolvesB\us{}essentialIndices}). If $f$ is constant on $\mathcal{C}$, then $E=[]$ (\id{essentialIndices\us{}nil\us{}of\us{}const}).
+  \item \textbf{Unique minimum and inclusion-minimal characterization:} Whenever $\mathcal{C} \ne \emptyset$,
+  \[
+    \mathsf{minResolvingSubsets}(f, \rho, \mathcal{C})
+    \;=\;
+    \mathsf{inclusionMinimalResolvingSubsets}(f, \rho, \mathcal{C})
+    \;=\;
+    \mathsf{some}\;[E]
+  \]
+  and analogously for $\mathsf{minResolvingSubsetsMarks}$ when $\text{cert} = \mathsf{certifiedNested}\;\text{idx}$. Each equality is proved directly in \id{EssentialReads.lean} (theorems \id{min\br{}Resolving\br{}Subsets\us{}eq\us{}essential\br{}Indices}, \id{inclusion\br{}Minimal\br{}Resolving\br{}Subsets\us{}eq\us{}essential\br{}Indices}, \id{min\br{}Resolving\br{}Subsets\us{}eq\us{}inclusion\br{}Minimal\us{}consistent}, and \id{min\br{}Resolving\br{}Subsets\br{}Marks\us{}eq\us{}essential\br{}Indices}).
+  \item \textbf{Sharp arbitrary-table boundary} (\id{arbitrary\us{}table\us{}two\us{}row\us{}counter\br{}example}): On $\rho = [\mathsf{?}, \mathsf{?}]$ with the two-row table $\mathcal{C}_{\text{arb}} = \{[0,0], [1,1]\}$ and $f(\tau) = \tau_0$, no single-bit edge exists so $E = []$ fails to resolve $f$, whereas both singletons $[0]$ and $[1]$ resolve and both $\mathsf{minResolvingSubsets}$ and $\mathsf{inclusionMinimalResolvingSubsets}$ return $\mathsf{some}\;[[0],[1]]$.
+\end{enumerate}
+\end{theorem}
+
+For nonempty $\mathcal C$, $E$ is the unique \emph{least} non-adaptive resolving set. Every superset of $E$ within $U(\rho)$ also resolves the answer. For example, take $S=(4,1)$, $D=(4)$, $q=5$ and $\rho=(?,G,?)$ under \id{FarEnd} without a nesting certificate. If the four-vote winner grants, at least five votes grant. If it denies, the dissenting bloc must deny. Reading the first bloc alone thus determines the full vote. Reading both unknown blocs works too.
+
+Finding $E$ after tabulation takes at most $|U(\rho)|\cdot|\mathcal{C}|$ single-bit neighbor lookups. A lookup by list search can itself scan the table. The 30 cross-language tests compare three essential-index lists per case. The Python-only test in \id{tests/test\us{}all.py} separately checks 54,998 inputs against subset enumeration, covering all partial readings, modes and certificates through four blocs and selected readings for larger lineups. A separate Python comparison checked 1,116,960 fields across 223,392 inputs with no discrepancies. The result leaves open the cost of finding sources, the choice of an adaptive reading order and the benefit to legal readers.
+
+Suppose an analyst requires two concurrences to move together on a new issue. Only the pairs $(D,D)$ and $(G,G)$ remain. To learn whether both grant, either concurrence now suffices. Neither is indispensable. A search for pairs differing in one entry finds nothing, even though the answer remains unknown. A reader who has grouped the opinions this way needs to know when that shortcut is safe.
+
+Beyond the pointwise guards of \id{PartialCertifier}, Theorem~\ref{thm:T10} characterizes exactly when $E$ suffices on an arbitrary finite Boolean table---first for a fixed evaluator $f$, and then universally across all deterministic evaluators.
+
+\begin{theorem}[General-Table Boundary for Least Resolving Sets]
+\label{thm:T10}
+All \LeanTableBoundaryCount{} audited public theorems in \id{Table\br{}Boundary.lean} (standard axioms only) hold for arbitrary finite tables $\mathcal{C}$ of Boolean rows agreeing with $\rho$ ($\forall \tau \in \mathcal{C},\; \mathsf{agreesWith}\;\rho\;\tau = \mathsf{true}$) and deterministic evaluators $f$:
+\begin{enumerate}[label=(\alph*)]
+  \item \textbf{Fixed-function intersection and least-set test.} For any deterministic $f : \mathsf{List}\;\mathsf{Bool} \to \alpha$, $E = \mathsf{essentialIndices}(f, \rho, \mathcal{C})$ equals the exact intersection of all resolving subsets $R \subseteq U(\rho)$ (\id{mem\us{}essential\br{}Indices\us{}iff\us{}mem\us{}all\us{}resolving}) and indeed of all resolving index lists (\id{mem\us{}essential\br{}Indices\us{}iff\us{}mem\us{}all\us{}resolving\us{}any}). The resolving family admits a least member $L$ iff $E$ resolves $f$ on $\mathcal{C}$, in which case $L = E$ (\id{isLeast\br{}Resolving\us{}iff\us{}eq\us{}essential\br{}Indices}, \id{hasLeast\br{}Resolving\us{}iff\us{}resolvesB\us{}essential\br{}Indices}). For nonempty $\mathcal{C}$, this holds iff \id{inclusion\br{}Minimal\br{}Resolving\br{}Subsets} equals $\mathsf{some}\;[E]$ (proved in \id{inclusion\br{}Minimal\br{}Resolving\br{}Subsets\us{}eq\us{}singleton\us{}essential\us{}iff} and \id{unique\us{}inclusion\br{}Minimal\us{}iff\us{}resolvesB\us{}essential\br{}Indices}).
+  \item \textbf{Nonempty-essential and unique-size witnesses.} On $\mathcal{C}_{\oplus} = \{000,\allowbreak 001,\allowbreak 110,\allowbreak 111\}$ ($a=b$, $c$ free) with $f(a,b,c) = a \oplus c$, $E = [2]$ is nonempty yet fails to resolve $f$, while $[0,2]$ and $[1,2]$ are both minimal resolving sets (\id{nonempty\us{}essential\us{}not\us{}resolving\us{}xor\us{}witness}); hence fallback triggered only by $E=[]$ is unsound, and arbitrary tables must test directly whether $E$ resolves $f$ (implemented in \id{least\us{}resolving\us{}set\us{}check} in \id{src/certifier\us{}eval.py}). Moreover, on $\{000,\allowbreak 001,\allowbreak 010,\allowbreak 111\}$ with $f(a,b,c) = a$, \id{min\br{}Resolving\br{}Subsets} returns $\mathsf{some}\;[[0]]$ (unique smallest cardinality) while \id{inclusion\br{}Minimal\br{}Resolving\br{}Subsets} returns $\mathsf{some}\;[[0],[1,2]]$ and $E=[]$ fails to resolve (\id{unique\us{}min\br{}Card\us{}not\us{}least\us{}witness}).
+  \item \textbf{Universal isometric-subgraph equivalence and guarded-table corollary.} For any finite table $\mathcal{C}$ of uniform row length $n$, the following three conditions are equivalent (\id{universal\us{}essential\us{}resolves\us{}iff\us{}is\br{}Isometric\br{}Subgraph}, \id{all\br{}Slices\br{}Connected\us{}iff\us{}one\br{}Bit\br{}Path}): (i) for every Boolean function $f : \{0,1\}^n \to \mathsf{Bool}$, $E = \mathsf{essentialIndices}(f, [\mathsf{?}]^n, \mathcal{C})$ resolves $f$ on $\mathcal{C}$; (ii) every nonempty coordinate-fixing slice of $\mathcal{C}$ is connected by single-bit flips within that slice (\id{All\br{}Slices\br{}Connected}); and (iii) every pair $x, y \in \mathcal{C}$ admits a single-bit flip path in $\mathcal{C}$ of length equal to its Hamming distance (\id{Is\br{}Isometric\br{}Subgraph}, an isometric subgraph of the $n$-cube in the given coordinates). By Theorem~\ref{thm:T9}(b), every guarded completion table $\mathcal{C}(\rho, \text{mode}, \text{cert})$ satisfies \id{Is\br{}Isometric\br{}Subgraph} (\id{consistent\br{}Completions\us{}is\br{}Isometric\br{}Subgraph}), recovering Theorem~\ref{thm:T9}(c)'s sufficiency directly (\id{resolvesB\us{}essential\br{}Indices\us{}via\us{}table\br{}Boundary}).
+\end{enumerate}
+\end{theorem}
+
+Theorem~\ref{thm:T10}(c) connects our guarded completion spaces directly to partial cubes and well-graded families \citep{ovchinnikov2008partial} and to connected-support intersection properties \citep{peters2015intersection}. We make no mathematical novelty claim for the partial-cube characterization itself; rather, formalizing Theorem~\ref{thm:T10} establishes the exact structural boundary between pointwise \id{PartialCertifier} guards and arbitrary cross-passage legal tables (noting that isometry must hold in the lawyer's given coordinates, not merely under some relabeling). As an exhaustive finite cross-check in \id{tests/test\us{}all.py}, enumerating all 273 nonempty Boolean tables for $n \in \{1, 2, 3\}$ confirms 147 isometric tables, 6,648 table--function pairs, 52,816 candidate coordinate sets, 632 multiple-minimal instances, and zero discrepancies against Theorem~\ref{thm:T10}.
+
+\subsection{Relation to earlier work}
+
+The debate over the narrowest grounds includes accounts of voting, the force of shared premises and the placement of concurrences \citep{kornhauser1993one,bloom2008plurality,williams2017questioning,steinman2018nonmajority,re2019beyond,stearns2021modeling,williams2022plurality,rivero2022invisible}. In a one-dimensional threshold model, Theorem~\ref{thm:T6} makes the count of seats in the most restrictive tier explicit. In more than one dimension an analyst may instead need evidence that rationales cross. This difference motivates the separate treatment of a missing assessment, affirmative inclusion and counterexamples to inclusion.
+
+Formal accounts of precedential constraint describe the relation between reasons, fact patterns and decisions \citep{prakken1998modelling,horty2011rules,horty2012factor,prakken2021formal}. \citet{vernie2026fruits} compare formalizations by the decisions they encode. The closest connection to the present decision-support problem is the study of stability and relevance with incomplete focus cases by \citet{odekerken2023justification,odekerken2026precedent}. They ask which unknown factors of a later case matter for its justification. We fix an issue and ask which readings of weighted opinion blocs remain material, given the proposed constraints. A complete account of a real dispute could require both kinds of reasoning.
+
+\subsection{Limits and implications}
+A practical use is to decide which passage to read before relying on a judgment. In \emph{Davis}, asking whether the judge considered or actually relied on the range changes which scenarios have to be excluded to defend nesting. A later denial alone cannot supply the missing premise. Conversely, two judges could grant on exactly the same rows for different legal reasons. Even a complete table would then fail to distinguish their rationales. The procedure cannot infer endorsement, doctrinal force or a judge's motives from a disposition.
+
+
+Three judgments precede any use of the model. The reader must define the issue and direction of relief, assign seats without double counting, and defend the set of scenarios and the restrictions on responses. A Justice may join only part of an opinion, vote on different grounds on different issues, or agree with an outcome for reasons that do not fit a common scale. A formal certificate cannot settle those choices. Even perfect agreement among coders about a header would leave open the justification for monotone dissent. The case counts establish no frequency for that behavioral premise.
+
+The computational results concern finite tables and a fixed set of questions asked in advance. They leave the cost of reading the source passages unspecified. An adaptive reading order could be cheaper. Large courts or many issues could also make enumeration prohibitive. A prospective test could give independent readers the same passage and issue, withhold later dispositions, ask them to record disagreements and compare the questions they would next ask with the calculated resolving sets.
+
+\subsection{Conclusion}
+A denial may be consistent with voting, unanimity among earlier winners and a controlling concurrence all at once. To distinguish the readings, an analyst needs a scenario on which they separate. A single defensible counterexample can rule out a proposed inclusion. An observed pattern of agreement on a limited domain has less force. The verified procedure makes this difference explicit and identifies which missing readings can still matter.
+
+The historical exercise also locates two distinct sources of uncertainty. Under monotone dissent the way a reader divides dissenting seats can change a structural classification while leaving the modeled conflict rate fixed. Two links omitted by the grouping rule on the winning side of \emph{Gregg} can move a proximity-weighted calculation across its benchmark. The strongest empirical finding concerns the distribution of reconstructed coalitions. Identifying what appellate courts actually did requires evidence about how they used the cited opinions.
+
+%======================================================================
+\section*{Declarations}
+
+\paragraph{Funding.}
+The study record reports no external funding.
+
+\paragraph{Competing Interests.}
+The study record reports no competing interests.
+
+\paragraph{Ethics Approval and Consent to Participate.}
+The study analyzes public judicial decisions and research datasets. It involved no human participants.
+
+\paragraph{Data and Code Availability.}
+The accompanying anonymous archive contains Lean~4.35.0 proofs, Python code and tests, derived tables, source manifests and instructions for rebuilding the analyses. The original public datasets are distributed by their providers. The SCDB and CAP analyses can be run without the CourtListener snapshot. The latter is needed for the extended frames. Tier~3 is available as derived records only. The header classifications are supplied inputs. The supplement distinguishes the original analysis from the new diagnostics.
+
+\paragraph{Use of generative AI.}
+Google Gemini assisted with study design, formal proofs, programming, header coding and manuscript drafting. OpenAI Codex and Anthropic Claude assisted with reviews of the proofs, programs and text. Codex also checked source passages, formalized the rival reading in the example, developed the checks in Table~S11 and revised the code and manuscript. Google Gemma suggested revisions to the exposition and sensitivity checks. ChatGPT contributed proof arguments and finite checks for the essential-reading results, analysis of coalition assumptions, source checks, the \emph{Davis} example, the exploratory diagnostics in Table~S10 and revisions to the manuscript and replication code. The archived Tier~3 readings and 52 header assessments were AI-coded. There was no independent human double-coding. AI assisted with the figure code. Figure~1 is a flow chart. Figures~2--4 display numerical results from the archived data. The author is responsible for the interpretation of sources, the arguments and the reported results.
+
+\setlength{\bibsep}{5pt plus 1pt}
+\bibliographystyle{plainnat}
+\bibliography{../references}
+
+\end{document}

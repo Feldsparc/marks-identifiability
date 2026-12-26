@@ -1,0 +1,1075 @@
+{
+  "A": 22,
+  "cutoff_weight": 1.5,
+  "cutoff_weight_exact": "3/2",
+  "entries": [
+    {
+      "P_primary_D": [
+        1,
+        1
+      ],
+      "P_primary_S": [
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "P_primary_regime": "C",
+      "P_primary_sub_regime": "C1",
+      "caseId": "1975-173",
+      "caseName": "GREGG v. GEORGIA",
+      "dateDecision": "7/2/1976",
+      "docket": "74-6257",
+      "header_excerpt": "GREGG v. GEORGIA No. 74-6257. Argued March 31, 1976 Decided July 2, 1976 G. Hughel Harrison, by appointment of the Court, 424 U. S. 941, argued the cause and filed a brief for petitioner. G. Thomas Davis, Senior Assistant Attorney General of Georgia, argued the cause for respondent. With him on the brief were Arthur K. Bolton, Attorney General, Robert S. Stubbs II, Chief Deputy Attorney General, Richard L. Chambers, Deputy Attorney General, John B. Ballard, Jr., Assistant Attorney General, and Bryant Solicitor General Bork argued the cause for the United States as amicus curiae. With him on the brief was Deputy Solicitor General Randolph. William E. James, Assistant Attorney General, argued the cause for the State of California as amicus curiae. With him on the brief were Evelle J. Younger, Attorney General, and Jack R. Winkler, Chief Assistant Attorney General. Jaclc Greenberg, James M. Nabrit III, Peggy C. Davis, and Anthony G. Amsterdam filed a brief for the N. A. A. C. P. Legal Defense and Educational Fund, Inc., as amicus curiae urging reversal. Arthur M. Michaelson filed a brief for Amnesty International as amicus curiae. Judgment of the Court, and opinion of Mr. Justice Stewart, Mr. Justice Powell, and Mr. Justice Stevens, announced by Mr. Justice Stewart. The issue in this case is whether the imposition of the sentence of death for the crime of murder under the law of Georgia violates the Eighth and Fourteenth Amendments. I The petitioner, Troy Gregg, was charged with committing armed robbery and murder. In accordance with Georgia procedure in capital cases, the trial was in two stages, a guilt stage and a sentencing stage. The evidence at the guilt trial established that on November 21, 1973, the petitioner and a traveling companion, Floyd Allen, while hitchhiking north in Florida were picked up by Fred Simmons and Bob Moore. Their car broke down, but they continued north after Simmons purchased another vehicle with some of the cash he was carrying. While still in Florida, they picked up another hitchhiker, Dennis Weaver, who rode with them to Atlanta, where he was let out about 11 p. m. A short time later the four men interrupted their journey for a rest stop along the highway. The next morning the bodies of Simmons and Moore were discovered in a ditch nearby. On November 23, after reading about the shootings in an Atlanta newspaper, Weaver comunicated with the Gwinnett County police and related information concerning the journey with the victims, including a description of the car. The next afternoon, the petitioner and Allen, while in Simmons\u2019 car, were arrested in Asheville, N. C. In the search incident to the arrest a .25-caliber pistol, later shown to be that used to kill Simmons and Moore, was found in the petitioner\u2019s pocket. After receiving the warnings required by Miranda v. Arizona, 384 U. S. 436 (1966), and signing a written waiver of his rights, the petitioner signed a statement in which he admitted shooting, then robbing Simmons and Moore. He justified the slayings on grounds of self-defense. The next day, while being transferred to Lawrence-ville, Ga., the petitioner and Allen were taken to the scene of the shootings. Upon arriving there, Allen recounted the events leading to the slayings. His version of these events was as follows: After Simmons and Moore left the car, the petitioner stated that he intended to rob them. The petitioner then took his pistol in hand and positioned himself on the car to improve his ",
+      "header_source": "CAP:us-428.zip/json/0153-01.json",
+      "lookup_note": "",
+      "opinion_snippets": [
+        {
+          "author": "Mr. Justice Stewart, Mr. Justice Powell, and Mr. Justice Stevens, announced by Mr. Justice Stewart.",
+          "lead_snippet": "Judgment of the Court, and opinion of\nMr. Justice Stewart, Mr. Justice Powell, and Mr. Justice Stevens, announced by Mr. Justice Stewart.\nThe issue in this case is whether the imposition of the sentence of death for the crime of murder under the law of Georgia violates the Eighth and Fourteenth Amendments.\nI\nThe petitioner, Troy Gregg, was charged with committing armed robbery and murder. In accordance with Georgia procedure in capital cases, the trial was in two stages, a guilt stage and a sentencing stage. The evidence at the guilt trial established that on November 21, 1973, the petitioner ",
+          "type": "majority"
+        },
+        {
+          "author": "Mr. Justice White,",
+          "lead_snippet": "Mr. Justice White,\nwith whom The Chief Justice and Mr. Justice Rehnquist join,\nconcurring in the judgment.\nIn Furman v. Georgia, 408 U. S. 238 (1972), this Court held the death penalty as then administered in Georgia to be unconstitutional. That same year the Georgia Legislature enacted a new statutory scheme under which the death penalty may be imposed for several offenses, including murder. The issue in this case is whether the death penalty imposed for murder on petitioner Gregg under the new Georgia statutory scheme may constitutionally be carried out. I agree that it may.\nI\nUnder the new ",
+          "type": "concurrence"
+        },
+        {
+          "author": "Mr. Justice Blackmun,",
+          "lead_snippet": "Mr. Justice Blackmun,\nconcurring in the judgment.\nI concur in the judgment. See Furman v. Georgia, 408 U. S. 238, 405-414 (1972) (Blackmun, J., dissenting), and id., at 375 (Burger, C. J., dissenting); id., at 414 Powell, J., dissenting); id., at 465 (Rehnquist, J., dissenting).",
+          "type": "concurrence"
+        },
+        {
+          "author": "Mr. Justice Brennan,",
+          "lead_snippet": "Mr. Justice Brennan,\ndissenting.\nThe Cruel and Unusual Punishments Clause \u201cmust draw its meaning from the evolving standards of decency that mark the progress of a maturing society.\u201d The opinions of Mr. Justice Stewart, Mr. Justice Powell, and Mr. Justice Stevens today hold that \u201cevolving standards of decency\u201d require focus not on the essence of the death penalty itself but primarily upon the procedures employed by the State to single out persons to suffer the penalty of death. Those opinions hold further that, so viewed, the Clause invalidates the mandatory infliction of the death penalty but",
+          "type": "dissent"
+        },
+        {
+          "author": "Mr. Justice Marshall,",
+          "lead_snippet": "Mr. Justice Marshall,\ndissenting.\nIn Furman v. Georgia, 408 U. S. 238, 314 (1972) (concurring opinion), I set forth at some length my views on the basic issue presented to the Court in these cases. The death penalty, I concluded, is a cruel and unusual punishment prohibited by the Eighth and Fourteenth Amendments. That continues to be my view.\nI have no intention of retracing the \u201clong and tedious journey,\u201d id., at 370, that led to my conclusion in Fur-man. My sole purposes here are to consider the suggestion that my conclusion in Furman has been undercut by developments since then, and briefl",
+          "type": "dissent"
+        }
+      ],
+      "primary_cap_weight": 58.0,
+      "primary_cap_weight_exact": "58",
+      "rank": 1,
+      "sctCite": "96 S. Ct. 2909",
+      "term": "1975",
+      "usCite": "428 U.S. 153"
+    },
+    {
+      "P_primary_D": [
+        2,
+        1,
+        1
+      ],
+      "P_primary_S": [
+        4,
+        1
+      ],
+      "P_primary_regime": "B",
+      "P_primary_sub_regime": "B",
+      "caseId": "2007-044",
+      "caseName": "UNITED STATES v. EFRAIN SANTOS AND BENEDICTO DIAZ",
+      "dateDecision": "6/2/2008",
+      "docket": "06-1005",
+      "header_excerpt": "UNITED STATES v. SANTOS et al. CERTIORARI TO THE UNITED STATES COURT OF APPEALS FOR THE SEVENTH CIRCUIT No. 06-1005. Argued October 3, 2007 Decided June 2, 2008 Matthew D. Roberts argued the cause for the United States. With him on the briefs were former Solicitor General Clement, Assistant Attorney General Fisher, Deputy Solicitor General Dreeben, and Joel M. Gershowitz. Todd G. Vare argued the cause for respondents. With him on the brief for respondent Efrain Santos was Paul L. Jefferson. Stuart Altschuler filed a brief for respondent Benedicto Diaz. Jeffrey T. Green and Pamela Harris filed a brief for the National Association of Criminal Defense Lawyers as amicus curiae urging affirmance. Justice Scalia announced the judgment of the Court and delivered an opinion, in which Justice Souter and Justice Ginsburg join, and in which Justice Thomas joins as to all but Part IV. We consider whether the term \u201cproceeds\u201d in the federal money-laundering statute, 18 U. S. C. \u00a7 1956(a)(1), means \u201creceipts\u201d or \u201cprofits.\u201d I From the 1970\u2019s until 1994, respondent Santos operated a lottery in Indiana that was illegal under state law. See Ind. Code \u00a7 35-45-5-3 (West 2004). Santos employed a number of helpers to run the lottery. At bars and restaurants, Santos\u2019s runners gathered bets from gamblers, kept a portion of the bets (between 15% and 25%) as their commissions, and delivered the rest to Santos\u2019s collectors. Collectors, one of whom was respondent Diaz, then delivered the money to Santos, who used some of it to pay the salaries of collectors (including Diaz) and to pay the winners. These payments to runners, collectors, and winners formed the basis of a 10-count indictment filed in the United States District Court for the Northern District of Indiana, naming Santos, Diaz, and 11 others. A jury found Santos guilty of one count of conspiracy to run an illegal gambling business (18 U. S. C. \u00a7 371), one count of running an illegal gambling business (\u00a7 1955), one count of conspiracy to launder money (\u00a7 1956(a)(l)(A)(i) and \u00a7 1956(h)), and two counts of money laundering (\u00a7 1956(a)(l)(A)(i)). The court sentenced Santos to 60 months of imprisonment on the two gambling counts and to 210 months of imprisonment on the three money-laundering counts. Diaz pleaded guilty to conspiracy to launder money, and the District Court sentenced him to 108 months of imprisonment. The Court of Appeals affirmed the convictions and sentences. United States v. Febus, 218 F. 3d 784 (CA7 2000). We declined to review the case. 531 U. S. 1021 (2000). Thereafter, respondents filed motions under 28 U. S. C. \u00a7 2255, collaterally attacking their convictions and sentences. The District Court rejected all of their claims but one, a challenge to their money-laundering convictions based on the Seventh Circuit\u2019s subsequent decision in United States v. Scialabba, 282 F. 3d 475 (2002), which held that the federal money-laundering statute\u2019s prohibition of transactions involving criminal \u201cproceeds\u201d applies only to transactions involving criminal profits, not criminal receipts. Id., at 478. Applying that holding to respondents\u2019 cases, the District Court found no evidence that the transactions on which the money-laundering convictions were based (Santos\u2019s payments to runners, winners, and collectors and Diaz\u2019s receipt of payment for his collection services) involved profits, as opposed to receipts, of the illegal lottery, and accordingly vacated the money-laundering convictions. The Court of Appe",
+      "header_source": "CAP:us-553.zip/json/0507-01.json",
+      "lookup_note": "",
+      "opinion_snippets": [
+        {
+          "author": "Justice Scalia",
+          "lead_snippet": "Justice Scalia\nannounced the judgment of the Court and delivered an opinion, in which Justice Souter and Justice Ginsburg join, and in which Justice Thomas joins as to all but Part IV.\nWe consider whether the term \u201cproceeds\u201d in the federal money-laundering statute, 18 U. S. C. \u00a7 1956(a)(1), means \u201creceipts\u201d or \u201cprofits.\u201d\nI\nFrom the 1970\u2019s until 1994, respondent Santos operated a lottery in Indiana that was illegal under state law. See Ind. Code \u00a7 35-45-5-3 (West 2004). Santos employed a number of helpers to run the lottery. At bars and restaurants, Santos\u2019s runners gathered bets from gamblers,",
+          "type": "majority"
+        },
+        {
+          "author": "Justice Alito\u2019s",
+          "lead_snippet": "Justice Alito\u2019s\ndissent (the principal dissent) makes much of the fact that 14 States' that use and define the word \u201cproceeds\u201d in their money-laundering statutes, the Model Money Laundering Act, and an international treaty on the subject, all define the term to include gross receipts. See post, at 533-535. We do not think this evidence shows that the drafters of the federal money-laundering statute used \u201cproceeds\u201d as a term of art for \u201creceipts.\u201d Most of the state laws cited by the dissent, the Model Act, and the treaty postdate the 1986 federal money-laundering statute by several years, so Co",
+          "type": "dissent"
+        },
+        {
+          "author": "Justice Stevens,",
+          "lead_snippet": "Justice Stevens,\nconcurring in the judgment.\nWhen Congress fails to define potentially ambiguous statutory terms, it effectively delegates to federal judges the task of filling gaps in a statute. See Commissioner v. Fink, 483 U. S. 89,104 (1987) (Stevens, J., dissenting) (\u201cIn the process of legislating it is inevitable that Congress will leave open spaces in the law that the courts are implicitly authorized to fill\u201d). Congress has included definitions of the term \u201cproceeds\u201d in some criminal statutes, but it has not done so in 18 U. S. C. \u00a7 1956 (2000 ed. and Supp. V), the money laundering stat",
+          "type": "concurrence"
+        },
+        {
+          "author": "Justice Breyer,",
+          "lead_snippet": "Justice Breyer,\ndissenting.\nI join Justice Alito\u2019s dissent while adding the following observations about what has been referred to as the \u201c\u2018merger problem.\u2019\u201d Ante, at 515 (plurality opinion). Like the plurality, I doubt that Congress intended the money laundering statute automatically to cover financial transactions that constitute an essential part of a different underlying crime. Operating an illegal gambling business, for example, inevitably involves investment in overhead as well as payments to employees and winning customers; a drug offense normally involves payment for drugs; and bank ro",
+          "type": "dissent"
+        }
+      ],
+      "primary_cap_weight": 14.0,
+      "primary_cap_weight_exact": "14",
+      "rank": 2,
+      "sctCite": "128 S. Ct. 2020",
+      "term": "2007",
+      "usCite": "553 U.S. 507"
+    },
+    {
+      "P_primary_D": [
+        4
+      ],
+      "P_primary_S": [
+        4,
+        1
+      ],
+      "P_primary_regime": "A",
+      "P_primary_sub_regime": "A",
+      "caseId": "2003-087",
+      "caseName": "MISSOURI v. PATRICE SEIBERT.",
+      "dateDecision": "6/28/2004",
+      "docket": "02-1371",
+      "header_excerpt": "MISSOURI v. SEIBERT No. 02-1371. Argued December 9, 2003 \u2014 Decided June 28, 2004 Karen K. Mitchell, Chief Deputy Attorney General of Missouri, argued the cause for petitioner. With her on the briefs were Jeremiah W. (Jay) Nixon, Attorney General, James R. Layton, State Solicitor, and Shaun J. Mackelprang and Karen R Hess, Assistant Attorneys General. Irving L. Gornstein argued the cause for the United States as amicus curiae urging reversal. With him on the brief were Solicitor General Olson, Acting Assistant Attorney General Wray, Deputy Solicitor General Dreehen, and Jonathan L. Marcus. Amy M. Bartholow argued the cause and filed a brief for respondent. Briefs of amici curiae urging affirmance were filed for the American Civil Liberties Union et al. by Jonathan L. Abram, Christopher T. Hand-man, William H. Johnson, Steven R. Shapiro, and Lisa Kemler; and for Michael R. Bromwich et al. by George A. Cumming, Jr., Charles D. Weisselberg, Stephen J. Schulhofer, Kirsten D. Levingston, Frederick A. Q. Schwarz, Jr., and Tom Gerety. Justice Souter announced the judgment of the Court and delivered an opinion, in which Justice Stevens, Justice Ginsburg, and Justice Breyer join. This case tests a police protocol for custodial interrogation that calls for giving no warnings of the rights to silence and counsel until interrogation has produced a confession. Although such a statement is generally inadmissible, since taken in violation of Miranda v. Arizona, 384 U. S. 436 (1966), the interrogating officer follows it with Miranda warnings and then leads the suspect to cover the same ground a second time. The question here is the admissibility of the repeated statement. Because this midstream recitation of warnings after interrogation and unwarned confession could not effectively comply with Miranda\u2019s constitutional requirement, we hold that a statement repeated after a warning in such circumstances is inadmissible. I Respondent Patrice Seibert\u2019s 12-year-old son Jonathan had cerebral palsy, and when he died in his sleep she feared charges of neglect because of bedsores on his body. In her presence, two of her teenage sons and two of their friends devised a plan to conceal the facts surrounding Jonathan\u2019s death by incinerating his body in the course of burning the family\u2019s mobile home, in which they planned to leave Donald Rector, a mentally ill teenager living with the family, to avoid any appearance that Jonathan had been unattended. Seibert\u2019s son Dar\u00edan and a friend set the fire, and Donald died. Five days later, the police awakened Seibert at 3 a.m. at a hospital where Dar\u00edan was being treated for burns. In arresting her, Officer Kevin Clinton followed instructions from Rolla, Missouri, Officer Richard Hanrahan that he refrain from giving Miranda warnings. After Seibert had been taken to the police station and left alone in an interview room for 15 to 20 minutes, Officer Hanrahan questioned her without Miranda warnings for 30 to 40 minutes, squeezing her arm and repeating \u201cDonald was also to die in his sleep.\u201d App. 59 (internal quotation marks omitted). After Seibert finally admitted she knew Donald was meant to die in the fire, she was given a 20-minute coffee and cigarette break. Officer Hanrahan then turned on a tape recorder, gave Seibert the Miranda warnings, and obtained a signed waiver of rights from her. He resumed the questioning with \u201cOk, \u2019trice, we\u2019ve been talking for a little while about what happened on Wednesday the twelfth, haven\u2019t w",
+      "header_source": "CAP:us-542.zip/json/0600-01.json",
+      "lookup_note": "",
+      "opinion_snippets": [
+        {
+          "author": "Justice Souter",
+          "lead_snippet": "Justice Souter\nannounced the judgment of the Court and delivered an opinion, in which Justice Stevens, Justice Ginsburg, and Justice Breyer join.\nThis case tests a police protocol for custodial interrogation that calls for giving no warnings of the rights to silence and counsel until interrogation has produced a confession. Although such a statement is generally inadmissible, since taken in violation of Miranda v. Arizona, 384 U. S. 436 (1966), the interrogating officer follows it with Miranda warnings and then leads the suspect to cover the same ground a second time. The question here is the ",
+          "type": "majority"
+        },
+        {
+          "author": "Justice Breyer,",
+          "lead_snippet": "Justice Breyer,\nconcurring.\nIn my view, the following simple rule should apply to the two-stage interrogation technique: Courts should exclude the \u201cfruits\u201d of the initial unwarned questioning unless the failure to warn was in good faith. Cf. Oregon v. Elstad, 470 U. S. 298, 309, 318, n. 5 (1985); United States v. Leon, 468 U. S. 897 (1984). I believe this is a sound and workable approach to the problem this case presents. Prosecutors and judges have long understood how to apply the \u201cfruits\u201d approach, which they use in other areas of law. See Wong Sun v. United States, 371 U. S. 471 (1963). And",
+          "type": "concurrence"
+        },
+        {
+          "author": "Justice Kennedy,",
+          "lead_snippet": "Justice Kennedy,\nconcurring in the judgment.\nThe interrogation technique used in this case is designed to circumvent Miranda v. Arizona, 384 U. S. 436 (1966). It undermines the Miranda w\u00e1rning and obscures its meaning. The plurality opinion is correct to conclude that statements obtained through the use of this technique are inadmissible. Although I agree with much in the careful and convincing opinion for the plurality, my approach does differ in some respects, requiring this separate statement.\nThe Miranda rule has become an important and accepted element of the criminal justice system. See ",
+          "type": "concurrence"
+        },
+        {
+          "author": "Justice O\u2019Connor,",
+          "lead_snippet": "Justice O\u2019Connor,\nwith whom The Chief Justice, Justice Scalia, and Justice Thomas join, dissenting.\nThe plurality devours Oregon v. Elstad, 470 U. S. 298 (1985), even as it accuses petitioner\u2019s argument of \u201cdisfiguring]\u201d that decision. Ante, at 614. I believe that we are bound by Elstad to reach a different result, and I would vacate the judgment of the Supreme Court of Missouri.\nI\nOn two preliminary questions I am in full agreement with the plurality. First, the plurality appropriately follows El-stad in concluding that Seibert\u2019s statement cannot be held inadmissible under a \u201cfruit of the poi",
+          "type": "dissent"
+        }
+      ],
+      "primary_cap_weight": 12.5,
+      "primary_cap_weight_exact": "25/2",
+      "rank": 3,
+      "sctCite": "124 S. Ct. 2601",
+      "term": "2003",
+      "usCite": "542 U.S. 600"
+    },
+    {
+      "P_primary_D": [
+        4
+      ],
+      "P_primary_S": [
+        4,
+        1
+      ],
+      "P_primary_regime": "A",
+      "P_primary_sub_regime": "A",
+      "caseId": "2001-044",
+      "caseName": "CITY OF LOS ANGELES v. ALAMEDA BOOKS, INC., et al.",
+      "dateDecision": "5/13/2002",
+      "docket": "00-799",
+      "header_excerpt": "CITY OF LOS ANGELES v. ALAMEDA BOOKS, INC., et al. No. 00-799. Argued December 4, 2001 \u2014 Decided May 13, 2002 Michael L. Klekner argued the cause for petitioner. With him on the briefs were James K, Hahn, Rockard J. Delga-dillo, Claudia McGee Henry, Anthony Saul Alperin, and Jeri Burge. John H. Weston argued the cause for respondent. With him on the briefs was G. Randall Garrou Briefs of amici curiae urging reversal were filed for the State of Ohio et al. by Betty D. Montgomery, Attorney General of Ohio, David M. Gormley, State Solicitor, and Elise W. Porter, joined by the Attorneys General for their respective jurisdictions as follows: Bill Pryor of Alabama, Janet Napolitano of Arizona, Ken Salazar of Colorado, Richard Blumenthal of Connecticut, M. Jane Brady of Delaware, Robert A Butter-worth of Florida, Alan G. Lance of Idaho, Carla J. Stovall of Kansas, G. Steven Rowe of Maine, Thomas F. Reilly of Massachusetts, Mike Moore of Mississippi, Mike McGrath of Montana, Don Stenberg of Nebraska, Frankie Sue Del Papa of Nevada, Roy Cooper of North Carolina, Herbert D. Soli of the Commonwealth of the Northern Mariana Islands, Mike Fisher of Pennsylvania, Charles M. Condon of South Carolina, Mark Barnett of South Dakota, John Comyn of Texas, Mark L. Shurtleff of Utah, Christine O. Gregoire of Washington, Darrell V. McGraw, Jr., of West Virginia, and Gay Woodhouse of Wyoming; for the American Planning Association et al. by Scott D. Bergthold; for the Capitol Resource Institute et al. by Richard D. Ackerman and Gary G. Kreep; for Morality in Media, Inc., by Paul J. McGeady and Robin S. Whitehead; and for the U. S. Conference of Mayors et al. by Richard Ruda and James I. Crowley. Briefs of amici curiae urging affirmance were filed for the American Booksellers Foundation for Free Expression et al. by Michael A Bam-berger; for the DKT Liberty Project by Julie M. Carpenter; and for the First Amendment Lawyers Association by Randall D. B. Tigwe and Bradley J. Shafer. Justice O\u2019Connor announced the judgment of the Court and delivered an opinion, in which The Chief Justice, Justice Scalia, and Justice Thomas join. Los Angeles Municipal Code \u00a7 12.70(C) (1983), as amended, prohibits \u201cthe establishment or maintenance of more than one adult entertainment business in the same building, structure or portion thereof.\u201d Respondents, two adult establishments that each operated an adult bookstore and an adult video arcade in the same building, filed a suit under Rev. Stat. \u00a7 1979,42 U. S. C. \u00a7 1983 (1994 ed., Supp. V), alleging that \u00a7 12.70(C) violates the First Amendment and seeking declaratory and injunctive relief. The District Court granted summary judgment to respondents, finding that the city of Los Angeles\u2019 prohibition was a content-based regulation of speech that failed strict scrutiny. The Court of Appeals for the Ninth Circuit affirmed, but on different grounds. It held that, even if \u00a7 12.70(C) were a content-neutral regulation, the city failed to demonstrate that the prohibition was designed to serve a substantial government interest. Specifically, the Court of Appeals found that the city failed to present evidence upon which it could reasonably rely to demonstrate a link between multiple-use adult establishments and negative secondary effects. Therefore, the Court of Appeals held the Los Angeles prohibition on such establishments invalid under Renton v. Playtime Theatres, Inc., 475 U. S. 41 (1986), and its precedents interpreting that case. 222 F. 3d",
+      "header_source": "CAP:us-535.zip/json/0425-01.json",
+      "lookup_note": "",
+      "opinion_snippets": [
+        {
+          "author": "Justice O\u2019Connor",
+          "lead_snippet": "Justice O\u2019Connor\nannounced the judgment of the Court and delivered an opinion,\nin which The Chief Justice, Justice Scalia, and Justice Thomas join.\nLos Angeles Municipal Code \u00a7 12.70(C) (1983), as amended, prohibits \u201cthe establishment or maintenance of more than one adult entertainment business in the same building, structure or portion thereof.\u201d Respondents, two adult establishments that each operated an adult bookstore and an adult video arcade in the same building, filed a suit under Rev. Stat. \u00a7 1979,42 U. S. C. \u00a7 1983 (1994 ed., Supp. V), alleging that \u00a7 12.70(C) violates the First Amendm",
+          "type": "majority"
+        },
+        {
+          "author": "Justice Scalia,",
+          "lead_snippet": "Justice Scalia,\nconcurring.\nI join the plurality opinion because I think it represents a correct application of our jurisprudence concerning regulation of the \u201csecondary effects\u201d of pornographic speech. As I have said elsewhere, however, in a case such as this our First Amendment traditions make \u201csecondary effects\u201d analysis quite unnecessary. The Constitution does not prevent those communities that wish to do so from regulating, or indeed entirely suppressing, the business of pandering sex. See, e. g., Erie v. Pap's A. M., 529 U. S. 277, 310 (2000) (Scalia, J., concurring in judgment); FW/PBS,",
+          "type": "concurrence"
+        },
+        {
+          "author": "Justice Kennedy,",
+          "lead_snippet": "Justice Kennedy,\nconcurring in the judgment.\nSpeech can produce tangible consequences. It can change minds. It can prompt actions. These primary effects signify the power and the necessity of free speech. Speech can also cause secondary effects, however, unrelated to the impact of the'speech on its audience. A newspaper factory may cause pollution, and a billboard may obstruct a view. These secondary consequences are not always immune from regulation by zoning laws even though they are produced by speech.\nMunicipal governments know that high concentrations of adult businesses can damage the va",
+          "type": "concurrence"
+        },
+        {
+          "author": "Justice Souter,",
+          "lead_snippet": "Justice Souter,\nwith whom Justice Stevens and Justice Ginsburg join, and with, whom Justice Breyer joins as to Part II,\ndissenting.\nIn 1977, the city of Los Angeles studied sections of the city with high and low concentrations of adult business establishments catering to the market for the erotic. The city found no certain correlation between the location of those establishments and depressed property values, but it did find some correlation between areas of higher concentrations of such business and higher crime rates. On that basis, Los Angeles followed the examples of other cities in adopti",
+          "type": "dissent"
+        }
+      ],
+      "primary_cap_weight": 10.5,
+      "primary_cap_weight_exact": "21/2",
+      "rank": 4,
+      "sctCite": "122 S. Ct. 1728",
+      "term": "2001",
+      "usCite": "535 U.S. 425"
+    },
+    {
+      "P_primary_D": [
+        1,
+        1,
+        1
+      ],
+      "P_primary_S": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "P_primary_regime": "C",
+      "P_primary_sub_regime": "C1",
+      "caseId": "1965-068",
+      "caseName": "A BOOK NAMED 'JOHN CLELAND'S MEMOIRS OF A WOMAN OF PLEASURE' et al. v. ATTORNEY GENERAL OF MASSACHUSETTS",
+      "dateDecision": "3/21/1966",
+      "docket": "368",
+      "header_excerpt": "A BOOK NAMED \u201cJOHN CLELAND\u2019S MEMOIRS OF A WOMAN OF PLEASURE\u201d et al. v. ATTORNEY GENERAL OF MASSACHUSETTS. No. 368. Argued December 7-8, 1965. Decided March 21, 1966. Charles Rembar argued the cause and filed briefs for appellants. William I. Cowin, Assistant Attorney General of Massachusetts, argued the cause for appellee. With him on the brief were Edward W. Brooke, Attorney General, and John E. Sullivan, Assistant Attorney General. Charles H. Keating, Jr., and James J. Clancy filed a brief for Citizens for Decent Literature, Inc., et al., as amici curiae, urging affirmance. Me. Justice Brennan announced the judgment of the Court and delivered an opinion in which The Chief Justice and Mr. Justice Fortas join. This is an obscenity case in which Memoirs of a Woman of Pleasure (commonly known as Fanny Hill), written by John Cleland in about 1750, was adjudged obscene in a proceeding that put on trial the book itself, and not its publisher or distributor. The proceeding was a civil equity suit brought by the Attorney General of Massachusetts, pursuant to General Laws of Massachusetts, Chapter 272, \u00a7\u00a7 28C-28H, to have the book declared obscene. Section 28C requires that the petition commencing the suit be \u201cdirected against [the] book by name\u201d and that an order to show cause \u201cwhy said book should not be judicially determined to be obscene\u201d be published in a daily newspaper and sent by registered mail \u201cto all persons interested in the publication.\u201d Publication of the order in this case occurred in a Boston daily newspaper, and a copy of the order was sent by registered mail to G. P. Putnam\u2019s Sons, alleged to be the publisher and copyright holder of the book. As authorized by \u00a7 28D, G. P. Putnam\u2019s Sons intervened in the proceedings in behalf of the book, but it did not claim the right provided by that section to have the issue of obscenity tried by a jury. At the hearing before a justice of the Superior Court, which was conducted, under \u00a7 28F, \u201cin accordance with the usual course of proceedings in equity,\u201d the court received the book in evidence and also, as allowed by the section, heard the testimony of experts and accepted other evidence, such as book reviews, in order to assess the literary, cultural, or educational character of the book. This constituted the entire evidence, as neither side availed itself of the opportunity provided by the section to introduce evidence \u201cas to the manner and form of its publication, advertisement, and distribution.\u201d The trial justice entered a final decree, which adjudged Memoirs obscene and declared that the book \u201cis not entitled to the protection of the First and Fourteenth Amendments to the Constitution of the United States against action by the Attorney General or other law enforcement officer pursuant to the provisions of ... \u00a7 28B, or otherwise.\u201d The Massachusetts Supreme Judicial Court affirmed the decree. 349 Mass. 69, 206 N. E. 2d 403 (1965). We noted probable jurisdiction. 382 U. S. 900. We reverse. I. The term \u201cobscene\u201d appearing in the Massachusetts statute has been interpreted by the Supreme Judicial Court to be as expansive as the Constitution permits: the \u201cstatute covers all material that is obscene in the constitutional sense.\u201d Attorney General v. The Book Named \u201cTropic of Cancer,\" 345 Mass. 11, 13, 184 N. E. 2d 328, 330 (1962). Indeed, the final decree before us equates the finding that Memoirs is obscene within the meaning of the statute with the declaration that the book is not entitled t",
+      "header_source": "CAP:us-383.zip/json/0413-01.json",
+      "lookup_note": "",
+      "opinion_snippets": [
+        {
+          "author": "Me. Justice Brennan",
+          "lead_snippet": "Me. Justice Brennan\nannounced the judgment of the Court and delivered an opinion in which The Chief Justice and Mr. Justice Fortas join.\nThis is an obscenity case in which Memoirs of a Woman of Pleasure (commonly known as Fanny Hill), written by John Cleland in about 1750, was adjudged obscene in a proceeding that put on trial the book itself, and not its publisher or distributor. The proceeding was a civil equity suit brought by the Attorney General of Massachusetts, pursuant to General Laws of Massachusetts, Chapter 272, \u00a7\u00a7 28C-28H, to have the book declared obscene. Section 28C requires tha",
+          "type": "majority"
+        },
+        {
+          "author": "Mr. Justice Douglas,",
+          "lead_snippet": "Mr. Justice Douglas,\nconcurring in the judgment.\nMemoirs of a Woman of Pleasure, or, as it is often titled, Fanny Hill, concededly is an erotic novel. It was first published in about 1749 and has endured to this date, despite periodic efforts to suppress it. The book relates the adventures of a young girl who becomes a prostitute in London. At the end, she abandons that life and marries her first lover, observing:\n\u201cThus, at length, I got snug into port, where, in the bosom of virtue, I gather\u2019d the only uncorrupt sweets: where, looking back on the course of vice I had run, and comparing its in",
+          "type": "concurrence"
+        },
+        {
+          "author": "Mr. Justice Clark,",
+          "lead_snippet": "Mr. Justice Clark,\ndissenting.\nIt is with regret that I write this dissenting opinion. However, the public should know of the continuous flow of pornographic material reaching this Court and the increasing problem States have in controlling it. Memoirs of a Woman of Pleasure, the book involved here, is typical. I have \u201cstomached\u201d past cases for almost 10 years without much outcry. Though I am not known to be a purist \u2014 or a shrinking violet \u2014 this book is too much even for me. It is important that the Court has refused to declare it obscene and thus affords it further circulation. In order to ",
+          "type": "dissent"
+        },
+        {
+          "author": "Mr. Justice Harlan,",
+          "lead_snippet": "Mr. Justice Harlan,\ndissenting.\nThe central development that emerges from the aftermath of Roth v. United States, 354 U. S. 476, is that no stable approach to the obscenity problem has yet been devised by this Court. Two Justices believe that the First and Fourteenth Amendments absolutely protect obscene and nonobscene material alike. Another Justice believes that neither the States nor the Federal Government may suppress any material save for \u201chard-core pornography.\u201d Roth in 1957 stressed prurience and utter lack of redeeming social importance; as Roth has been expounded in this case, in Ginz",
+          "type": "dissent"
+        },
+        {
+          "author": "Mr. Justice White,",
+          "lead_snippet": "Mr. Justice White,\ndissenting.\nIn Roth v. United States, 354 U. S. 476, the Court held a publication to be obscene if its predominant theme appeals to the prurient interest in a manner exceeding customary limits of candor. Material of this kind, the Court said, is \u201cutterly without redeeming social importance\u201d and is therefore unprotected by the First Amendment.\nTo say that material within the Roth definition of obscenity is nevertheless not obscene if it has some redeeming social value is to reject one of the basic propositions of the Roth case \u2014 that such material is not protected because it ",
+          "type": "dissent"
+        }
+      ],
+      "primary_cap_weight": 8.083333333333334,
+      "primary_cap_weight_exact": "97/12",
+      "rank": 5,
+      "sctCite": "86 S. Ct. 975",
+      "term": "1965",
+      "usCite": "383 U.S. 413"
+    },
+    {
+      "P_primary_D": [
+        4
+      ],
+      "P_primary_S": [
+        3,
+        1,
+        1
+      ],
+      "P_primary_regime": "A",
+      "P_primary_sub_regime": "A",
+      "caseId": "1990-117",
+      "caseName": "MICHAEL BARNES, PROSECUTING ATTORNEY OF ST. JOSEPH COUNTY, INDIANA, et al. v. GLEN THEATRE, INC., et al.",
+      "dateDecision": "6/21/1991",
+      "docket": "90-26",
+      "header_excerpt": "BARNES, PROSECUTING ATTORNEY OF ST. JOSEPH COUNTY, INDIANA, et al. v. GLEN THEATRE, INC., et al. No. 90-26. Argued January 8, 1991 Decided June 21, 1991 Wayne E. Uhl, Deputy Attorney General of Indiana, argued the cause for petitioners. With him on the briefs was Linley E. Pearson, Attorney General. Bruce J. Ennis, Jr., argued the cause for respondents. Lee J. Klein and Bradley J. Shafer filed a brief for respondents Glen Theatre, Inc., et al. Patrick Louis Baude and Charles A. Asher filed a brief for respondents Darlene Miller et al. Briefs of amici curiae urging reversal were filed for the State of Arizona et al. by Robert K. Corbin, Attorney General of Arizona, and Steven J. Twist, Chief Assistant Attorney General, Clarine Nardi Riddle, Attorney General of Connecticut, and John J. Kelly, Chief State\u2019s Attorney, William L. Webster, Attorney General of Missouri, Lacy H. Thornburg, Attorney General of North Carolina, and Rosalie Simmonds Ballentine, Acting Attorney General of the Virgin Islands; for the American Family Association, Inc., et al. by Alan E. Sears, James Mueller, and Peggy M. Coleman; and for the National Governors\u2019 Association et al. by Benna Ruth Solomon and Peter Buscemi. Briefs of amici curiae urging affirmance were filed for the American Civil Liberties Union et al. by Spencer Neth, Thomas D. Buckley, Jr., Steven R. Shapiro, and John A. Powell; for the Georgia on Premise & Lounge Association, Inc., by James A. Walrath; for People for the American Way et al. by Timothy B. Dyk, Robert H. Klonoff, Patricia A. Dunn, Elliot M. Mincberg, Stephen F. Rohde, and Mary D. Dorman. James J. Clancy filed a brief pro se as amicus curiae. Chief Justice Rehnquist announced the judgment of the Court and delivered an opinion, in which Justice O\u2019Con-nor and Justice Kennedy join. Respondents are two establishments in South Bend, Indiana, that wish to provide totally nude dancing as entertainment, and individual dancers who are employed at these establishments. They claim that the First Amendment\u2019s guarantee of freedom of expression prevents the State of Indiana from enforcing its public indecency law to prevent this form of dancing. We reject their claim. The facts appear from the pleadings and findings of the District Court and are uncontested here. The Kitty Kat Lounge, Inc. (Kitty Kat), is located in the city of South Bend. It sells alcoholic beverages and presents \u201cgo-go dancing.\u201d Its proprietor desires to present \u201ctotally nude dancing,\u201d but an applicable Indiana statute regulating public nudity requires that the dancers wear \u201cpasties\u201d and \u201cG-strings\u201d when they dance. The dancers are not paid an hourly wage, but work on commission. They receive a 100 percent commission on the first $60 in drink sales during their performances. Darlene Miller, one of the respondents in the action, had worked at the Kitty Kat for about two years at the time this action was brought. Miller wishes to dance nude because she believes she would make more money doing so. Respondent Glen Theatre, Inc., is an Indiana corporation with a place of business in South Bend. Its primary business is supplying so-called adult entertainment through written and printed materials, movie showings, and live entertainment at an enclosed \u201cbookstore.\u201d The live entertainment at the \u201cbookstore\u201d consists of nude and seminude performances and showings of the female body through glass panels. Customers sit in a booth and insert coins into a timing mechanism that permits them to obse",
+      "header_source": "CAP:us-501.zip/json/0560-01.json",
+      "lookup_note": "",
+      "opinion_snippets": [
+        {
+          "author": "Chief Justice Rehnquist",
+          "lead_snippet": "Chief Justice Rehnquist\nannounced the judgment of the Court and delivered an opinion, in which Justice O\u2019Con-nor and Justice Kennedy join.\nRespondents are two establishments in South Bend, Indiana, that wish to provide totally nude dancing as entertainment, and individual dancers who are employed at these establishments. They claim that the First Amendment\u2019s guarantee of freedom of expression prevents the State of Indiana from enforcing its public indecency law to prevent this form of dancing. We reject their claim.\nThe facts appear from the pleadings and findings of the District Court and are",
+          "type": "majority"
+        },
+        {
+          "author": "Justice Scalia,",
+          "lead_snippet": "Justice Scalia,\nconcurring in the judgment.\nI agree that the judgment of the Court of Appeals must be reversed. In my view, however, the challenged regulation must be upheld, not because it survives some lower level of First Amendment scrutiny, but because, as a general law regulating conduct and not specifically directed at expression, it is not subject to First Amendment scrutiny at all.\n1 \u2014 I\nIndiana\u2019s public indecency statute provides:\n\u201c(a) A person who knowingly or intentionally, in a public place:\n\u201c(1) engages in sexual intercourse;\n\u201c(2) engages in deviate sexual conduct;\n\u201c(3) appears in",
+          "type": "concurrence"
+        },
+        {
+          "author": "Justice Souter,",
+          "lead_snippet": "Justice Souter,\nconcurring in the judgment.\nNot all dancing is entitled to First Amendment protection as expressive activity. This Court has previously categorized ballroom dancing as beyond the Amendment\u2019s protection, Dallas v. Stanglin, 490 U. S. 19, 24-25 (1989), and dancing as aerobic exercise would likewise be outside the First Amendment\u2019s concern. But dancing as a performance directed to an actual or hypothetical audience gives expression at least to generalized emotion or feeling, and where the dancer is nude or nearly so the feeling expressed, in the absence of some contrary clue, is e",
+          "type": "concurrence"
+        },
+        {
+          "author": "Justice White,",
+          "lead_snippet": "Justice White,\nwith whom Justice Marshall, Justice Blackmun, and Justice Stevens join, dissenting.\nThe first question presented to us in this case is whether nonobscene nude dancing performed as entertainment is expressive conduct protected by the First Amendment. The Court of Appeals held that it is, observing that our prior decisions permit no other conclusion. Not surprisingly, then, the plurality now concedes that \u201cnude dancing of the kind sought to be performed here is expressive conduct within the outer perimeters of the First Amendment . . . Ante, at 566. This is no more than recognizin",
+          "type": "dissent"
+        }
+      ],
+      "primary_cap_weight": 7.833333333333333,
+      "primary_cap_weight_exact": "47/6",
+      "rank": 6,
+      "sctCite": "111 S. Ct. 2456",
+      "term": "1990",
+      "usCite": "501 U.S. 560"
+    },
+    {
+      "P_primary_D": [
+        4
+      ],
+      "P_primary_S": [
+        4,
+        1
+      ],
+      "P_primary_regime": "A",
+      "P_primary_sub_regime": "A",
+      "caseId": "2010-078",
+      "caseName": "WILLIAM FREEMAN v. UNITED STATES",
+      "dateDecision": "6/23/2011",
+      "docket": "09-10245",
+      "header_excerpt": "FREEMAN v. UNITED STATES No. 09-10245. Argued February 23, 2011 Decided June 23, 2011 Frank W. Heft, Jr., argued the cause for petitioner. With him on the briefs was Scott T. Wendelsdorf. Curtis E. Gannon argued the cause for the United States. With him on the brief were Acting Solicitor General Katyal, Assistant Attorney General Breuer, Deputy Solicitor General Dreeben, and John-Alex Romano. Justice Kennedy announced the judgment of the Court and delivered an opinion, in which Justice Ginsburg, Justice Breyer, and Justice Kagan join. The Sentencing Reform Act of 1984, 18 U. S. C. \u00a7 3551 et seq., calls for the creation of Sentencing Guidelines to inform judicial discretion in order to reduce unwarranted disparities in federal sentencing. The Act allows retroactive amendments to the Guidelines for cases where the Guidelines become a cause of inequality, not a bulwark against it. When a retroactive Guidelines amendment is adopted, \u00a7 3582(c)(2) permits defendants sentenced based on a sentencing range that has been modified to move for a reduced sentence. The question here is whether defendants who enter into plea agreements that recommend a particular sentence as a condition of the guilty plea may be eligible for relief under \u00a7 3582(c)(2). See Fed. Rule Crim. Proc. 11(c)(1)(C) (authorizing such plea agreements). The Court of Appeals for the Sixth Circuit held that, barring a miscarriage of justice or mutual mistake, defendants who enter into 11(c)(1)(C) agreements cannot benefit from retroactive Guidelines amendments. Five Members of the Court agree that this judgment must be reversed. The Justices who join this plurality opinion conclude that the categorical bar enacted by the Court of Appeals finds no support in \u00a7 3582(c)(2), Rule 11(c)(1)(C), or the relevant Guidelines policy statements. In every case the judge must exercise discretion to impose an appropriate sentence. This discretion, in turn, is framed by the Guidelines. And the Guidelines must be consulted, in the regular course, whether the case is one in which the conviction was after a trial or after a plea, including a plea pursuant to an agreement that recommends a particular sentence. The district judge\u2019s decision to impose a sentence may therefore be based on the Guidelines even if the defendant agrees to plead guilty under Rule 11(c)(1)(C). Where the decision to impose a sentence is based on a range later subject to retroactive amendment, \u00a7 3582(c)(2) permits a sentence reduction. Section 3582(c)(2) empowers district judges to correct sentences that depend on frameworks that later prove unjustified. There is no reason to deny \u00a7 3582(c)(2) relief to defendants who linger in prison pursuant to sentences that would not have been imposed but for a since-rejected, excessive range. Justice Sotomayor would reverse the judgment on a different ground set out in the opinion concurring in the judgment. That opinion, like the dissent, would hold that sentences following 11(c)(1)(C) agreement are based on the agreement rather than the Guidelines, and therefore that \u00a7 3582(c)(2) relief is not available in the typical case. But unlike the dissent she would permit the petitioner here to seek a sentence reduction because his plea agreement in express terms ties the recommended sentence to the Guidelines sentencing range. The reasons that lead those Members of the Court who join this plurality opinion may be set forth as follows. I A Federal courts are forbidden, as a general matter, to \u201cmodi",
+      "header_source": "CAP:us-564.zip/json/0522-01.json",
+      "lookup_note": "",
+      "opinion_snippets": [
+        {
+          "author": "Justice Kennedy",
+          "lead_snippet": "Justice Kennedy\nannounced the judgment of the Court and delivered an opinion, in which Justice Ginsburg, Justice Breyer, and Justice Kagan join.\nThe Sentencing Reform Act of 1984, 18 U. S. C. \u00a7 3551 et seq., calls for the creation of Sentencing Guidelines to inform judicial discretion in order to reduce unwarranted disparities in federal sentencing. The Act allows retroactive amendments to the Guidelines for cases where the Guidelines become a cause of inequality, not a bulwark against it. When a retroactive Guidelines amendment is adopted, \u00a7 3582(c)(2) permits defendants sentenced based on a ",
+          "type": "majority"
+        },
+        {
+          "author": "Justice Sotomayor,",
+          "lead_snippet": "Justice Sotomayor,\nconcurring in the judgment.\nI agree with the plurality that petitioner William Freeman is eligible for sentence reduction under 18 U. S. C. \u00a7 3582(c)(2), but I differ as to the reason why. In my view, the term of imprisonment imposed by a district court pursuant to an agreement authorized by Federal Rule of Criminal Procedure 11(c)(1)(C) ((C) agreement) is \u201cbased on\u201d the agreement itself, not on the judge\u2019s calculation of the Sentencing Guidelines. However, I believe that if a (C) agreement expressly uses a Guidelines sentencing range applicable to the charged offense to est",
+          "type": "concurrence"
+        },
+        {
+          "author": "ChieF Justice Roberts,",
+          "lead_snippet": "ChieF Justice Roberts,\nwith whom Justice Scalia, Justice Thomas, and Justice Alito join,\ndissenting.\nThe plurality and the opinion concurring in the judgment agree on very little except the judgment. I on the other hand agree with much of each opinion, but disagree on the judgment. I agree with the concurrence that the sentence imposed under a Rule 11(c)(1)(C) plea agreement is based on the agreement, not the Sentencing Guidelines. I would, however, adhere to that logic regardless whether the agreement could be said to \u201cuse\u201d or \u201cemploy\u201d a Guidelines range in arriving at the particular sentence",
+          "type": "dissent"
+        }
+      ],
+      "primary_cap_weight": 7.833333333333333,
+      "primary_cap_weight_exact": "47/6",
+      "rank": 7,
+      "sctCite": "131 S. Ct. 2685",
+      "term": "2010",
+      "usCite": "564 U.S. 522"
+    },
+    {
+      "P_primary_D": [
+        4
+      ],
+      "P_primary_S": [
+        4,
+        1
+      ],
+      "P_primary_regime": "A",
+      "P_primary_sub_regime": "A",
+      "caseId": "2001-058",
+      "caseName": "DAVID R. MCKUNE, WARDEN, et al. v. ROBERT G. LILE",
+      "dateDecision": "6/10/2002",
+      "docket": "00-1187",
+      "header_excerpt": "McKUNE, WARDEN, et al. v. LILE No. 00-1187. Argued November 28, 2001 Decided June 10, 2002 Kennedy, J., announced the judgment of the Court and delivered an opinion, in which Rehnquist, C. J., and Scalia and Thomas, JJ., joined. O\u2019Connor, J., filed an opinion concurring in the judgment, post, p. 48. Stevens, J., filed a dissenting opinion, in which Souter, GinsburG, and Breyer, JJ., joined, post, p. 54. Stephen R. McAllister, State Solicitor of Kansas, argued the cause for petitioners. With him on the briefs were Carla J. Stovall, Attorney General, Jared S. Maag, and Timothy G. Madden. Gregory G. Garre argued the cause for the United States as amicus curiae urging reversal. With him on the brief were Solicitor General Olson, Acting Assistant Attorney General Schiffer, Deputy Solicitor General Clement, and Vicki Marani. Matthew J. Wiltanger argued the cause for respondent. With him on the brief was Paul W. Rebein. A brief of amici curiae urging reversal was filed for the State of Ohio et al. by Betty D. Montgomery, Attorney General of Ohio, David M. Gorm-ley, State Solicitor, Todd R. Marti, Assistant Solicitor, Mike McGrath, Attorney General of Montana, Jenifer Anders, Assistant Attorney General, and by the Attorneys General for their respective States as follows: Bill Pryor of Alabama, Janet Napolitano of Arizona, Ken Salazar of Colorado, M. Jane Brady of Delaware, Robert A. Butterworth of Florida, Steve Carter of Indiana, J. Joseph Curran, Jr., of Maryland, Thomas F. Reilly of Massachusetts, Don Stenberg of Nebraska, Frankie Sue Del Papa of Nevada, Patricia A. Madrid of New Mexico, Charles M. Condon of South Carolina, Mark L. Shurtleff of Utah, Randolph A. Beales of Virginia, Christine 0. Gregoire of Washington, and Gay Woodhouse of Wyoming. Justice Kennedy announced the judgment of the Court and delivered an opinion, in which The Chief Justice, Justice Scalia, and Justice Thomas join. Respondent Robert G. Lile is a convicted sex offender in the custody of the Kansas Department of Corrections (Department). A few years before respondent was scheduled to reenter society, Department officials recommended that he enter a prison treatment program so that he would not rape again upon release. While there appears to be some difference of opinion among experts in the field, Kansas officials and officials who administer the United States prison system have made the determination that it is of considerable importance for the program participant to admit having committed the crime for which he is being treated and other past offenses. The first and in many ways most crucial step in the Kansas rehabilitation program thus requires the participant to confront his past crimes so that he can begin to understand his own motivations and weaknesses. As this initial step can be a most difficult one, Kansas offers sex offenders incentives to participate in the program. Respondent contends this incentive system violates his Fifth Amendment privilege against self-incrimination. Kansas\u2019 rehabilitation program, however, serves a vital pe-nological purpose, and offering inmates minimal incentives to participate does not amount to compelled self-incrimination prohibited by the Fifth Amendment. I In 1982, respondent lured a high school student into his car as she was returning home from school. At gunpoint, respondent forced the victim to perform oral sodomy on him and then drove to a field where he raped her. After the sexual assault, the victim went to her scho",
+      "header_source": "CAP:us-536.zip/json/0024-01.json",
+      "lookup_note": "",
+      "opinion_snippets": [
+        {
+          "author": "Justice Kennedy",
+          "lead_snippet": "Justice Kennedy\nannounced the judgment of the Court and delivered an opinion, in which The Chief Justice, Justice Scalia, and Justice Thomas join.\nRespondent Robert G. Lile is a convicted sex offender in the custody of the Kansas Department of Corrections (Department). A few years before respondent was scheduled to reenter society, Department officials recommended that he enter a prison treatment program so that he would not rape again upon release. While there appears to be some difference of opinion among experts in the field, Kansas officials and officials who administer the United States p",
+          "type": "majority"
+        },
+        {
+          "author": "Justice O\u2019Connor,",
+          "lead_snippet": "Justice O\u2019Connor,\nconcurring in the judgment.\nThe Court today is divided on the question of what standard to apply when evaluating compulsion for the purposes of the Fifth Amendment privilege against self-incrimination in a prison setting. I write separately because, although I agree with Justice Stevens that the Fifth Amendment compulsion standard is broader than the \u201catypical and significant hardship\u201d standard we have adopted for evaluating due process claims in prisons, see post, at 58-60 (dissenting opinion) (citing Meachum v. Fano, 427 U. S. 215 (1976)), I do not believe that the alterati",
+          "type": "concurrence"
+        },
+        {
+          "author": "Justice Stevens,",
+          "lead_snippet": "Justice Stevens,\nwith whom Justice Souter, Justice Ginsburg, and Justice Breyer join, dissenting.\nNo one could possibly disagree with the plurality\u2019s statement that \u201coffering inmates minimal incentives to participate [in a rehabilitation program] does not amount to compelled self-incrimination prohibited by the Fifth Amendment.\u201d Ante, at 29. The question that this case presents, however, is whether the State may punish an inmate\u2019s assertion of his Fifth Amendment privilege with the same mandatory sanction that follows a disciplinary conviction for an offense such as theft, sodomy, riot, arson,",
+          "type": "dissent"
+        }
+      ],
+      "primary_cap_weight": 5.5,
+      "primary_cap_weight_exact": "11/2",
+      "rank": 8,
+      "sctCite": "122 S. Ct. 2017",
+      "term": "2001",
+      "usCite": "536 U.S. 24"
+    },
+    {
+      "P_primary_D": [
+        3
+      ],
+      "P_primary_S": [
+        4,
+        2
+      ],
+      "P_primary_regime": "A",
+      "P_primary_sub_regime": "A",
+      "caseId": "1999-087",
+      "caseName": "GUY MITCHELL, et al. v. MARY L. HELMS, et al.",
+      "dateDecision": "6/28/2000",
+      "docket": "98-1648",
+      "header_excerpt": "MITCHELL et al. v. HELMS et al. No. 98-1648. Argued December 1, 1999 \u2014 Decided June 28, 2000 Thomas, J., announced the judgment of the Court and delivered an opinion, in which Rehnquist, C. J., and Scaula and Kennedy, JJ., joined. O\u2019Connor, J., filed an opinion concurring in the judgment, in which Breyer, J., joined, post, p. 886. Souter, J., filed a dissenting opinion, in which Stevens and Ginsburg, JJ., joined, post, p. 867. Michael W. McConnell argued the cause for petitioners. With him on the briefs were Patricia A. Dean, Andrew T Karron, John C. Massaro, and Steffen N. Johnson. Deputy Solicitor General Underwood argued the cause for respondents. With her on the briefs were Solicitor General Waxman, Acting Assistant Attorney General Ogden, Paul R. Q. Wolf son, Michael Jay Singer, and Howard S. Scher. Lee Boothhy argued the cause for respondents. With him on the brief was Nicholas P. Miller: Briefs of amici curiae urging reversal were filed for the State of Ohio et al. by Betty D. Montgomery, Attorney General of Ohio, Edward B. Foley, State Solicitor, Robert C. Maier, Assistant Solicitor, and by the Attorneys General for their respective States as follows: Ken Salazar of Colorado, Robert A Butterworth of Florida, James E. Ryan of Illinois, Thomas J. Miller of Iowa, Carla J. Stovall of Kansas, Richard R leyoub of Louisiana, Jennifer M. Granholm of Michigan, Mike Moore of Mississippi, Don Stenberg of Nebraska, John J. Farmer, Jr., of New Jersey, Charles M. Condon of South Carolina, and Mark L. Earley of Virginia; for the City of New York et al. by Michael D. Hess, Leonard J. Koemer, and Edward F. X. Hart; for the American Center for Law and Justice by Jay Alan Sekulow, John P. Tuskey, Walter W. Weber, Colby M. May, and Vincent P. McCarthy; for the Arizona Council for Academic Private Education et al. by Edward McGlynn Gaffney, Jr., and David J. Hessler; for the AVI CHAI Foundation by Nathan Lewin, Julia E. Guttman, and Jody Manier Kris; for the Becket Fund for Religious Liberty by Kevin J. Hasson and Erie W. Treene; for the Catholic League for Religious and Civil Rights by Robert P. George; for the Knights of Columbus by Kevin T. Baine and Emmet T. Flood; for the United States Catholic Conference by Mark E. Chopko, John A Liekweg, and Jeffrey Hunter Moon; and for the Washington Legal Foundation by Daniel J. Popeo and R. Shawn Gunnarson. Briefs of amici curiae urging affirmance were filed for the American Civil Liberties Union et al. by Drew S. Days III, Anthony M. Radice, Lev L. Dassin, and Laura R. Taichman; for the Baptist Joint Committee on Public Affairs by Melissa Rogers and J. Brent Walker; for the Interfaith Religious Liberty Foundation et al. by Derek Davis and Alan J. Reinach; for the National Committee for Public Education and Religious Liberty et al. by Marshall Beil and Philip Goldstein; for the National Education Association by Robert H. Chanin, Jeremiah A Collins, and Michael D. Simpson; for the National Jewish Commission on Law and Public Affairs by Dennis Rapps, David Zwiebel, Nathan Diament, and Nathan Lewin; and for the National School Boards Association et al. by Julie Underwood, Jay Worona, and Pilar Sokol. Briefs of amici curiae were filed for the Christian Legal Society et al. by Steven T. McFarland, Samuel B. Casey, and Carl H. Esbeck; for the Institute for Justice et al. by William H. Mellor and Clint Bolick; for the Pacific Legal Foundation by Sharon L. Browne and Deborah J. La Fetra; and for the Rutherford Ins",
+      "header_source": "CAP:us-530.zip/json/0793-01.json",
+      "lookup_note": "",
+      "opinion_snippets": [
+        {
+          "author": "Justice Thomas",
+          "lead_snippet": "Justice Thomas\nannounced the judgment of the Court and delivered an opinion, in which The Chief Justice, Justice Scalia, and Justice Kennedy join.\nAs part of a longstanding school-aid program known as Chapter 2, the Federal Government distributes funds to state and local governmental agencies, which in turn lend educational materials and equipment to public and private schools, with the enrollment of each participating school determining the amount of aid that it receives. The question is whether Chapter 2, as applied in Jefferson Parish, Louisiana, is a law respecting an establishment of reli",
+          "type": "majority"
+        },
+        {
+          "author": "Justice O\u2019Connor,",
+          "lead_snippet": "Justice O\u2019Connor,\nwith whom Justice Breyer joins, concurring in the judgment.\nIn 1965, Congress passed the Elementary and Secondary Education Act, 79 Stat. 27 (1965 Act). Under Title I, Congress provided monetary grants to States to address the needs of educationally deprived children of low-income families. Under Title II, Congress provided further monetary grants to States for the acquisition of library resources, textbooks, and other instructional materials for use by children and teachers in public and private elementary and secondary schools. Since 1965, Congress has reauthorized the Titl",
+          "type": "concurrence"
+        },
+        {
+          "author": "Justice Souter,",
+          "lead_snippet": "Justice Souter,\nwith whom Justice Stevens and Justice Ginsburg join, dissenting.\nThe First Amendment\u2019s Establishment Clause prohibits Congress (and, by incorporation, the States) from making any law respecting an establishment of religion. It has been held to prohibit not only the institution of an official church, but any government act favoring religion, a particular religion, or for that matter irreligi\u00f3n. Thus, it bars the use of public funds for religious aid.\nThe establishment prohibition of government religious funding serves more than one end. It is meant to guarantee the right of indi",
+          "type": "dissent"
+        }
+      ],
+      "primary_cap_weight": 4.75,
+      "primary_cap_weight_exact": "19/4",
+      "rank": 9,
+      "sctCite": "120 S. Ct. 2530",
+      "term": "1999",
+      "usCite": "530 U.S. 793"
+    },
+    {
+      "P_primary_D": [
+        3,
+        1
+      ],
+      "P_primary_S": [
+        4,
+        1
+      ],
+      "P_primary_regime": "B",
+      "P_primary_sub_regime": "B",
+      "caseId": "1997-096",
+      "caseName": "EASTERN ENTERPRISES v. KENNETH S. APFEL, COMMISSIONER OF SOCIAL SECURITY, et al.",
+      "dateDecision": "6/25/1998",
+      "docket": "97-42",
+      "header_excerpt": "EASTERN ENTERPRISES v. APFEL, COMMISSIONER OF SOCIAL SECURITY, et al. No. 97-42. Argued March 4, 1998 Decided June 25, 1998 by Chief Justice, Justice Scaiia, and Justice Thomas, concluded: declaratory judgment and injunction petitioner seeks are an appropriate remedy for the taking alleged in this case, and it is within the district courts\u2019 power to award such equitable relief The Tucker Act may require that a just compensation claim under the Takings Clause be filed in the Court of Federal Claims, but petitioner does not seek compensation from the Government. In situations analogous to the one here, this Court has assumed the lack of a compensatory remedy and has granted equitable relief for Takings Clause violations without discussing the Tucker Act\u2019s applicability. See, e. g., Babbitt v. Youpee, 519 U. S. 234, 234-235. Pp. 519-522. 2. The Coal Act\u2019s allocation of liability to Eastern violates the Takings Clause. Pp. 522-537. (a) Economic regulation such as the Coal Aet may effect a taking. United States v. Security Industrial Bank, 459 U. S. 70, 78. The party challenging the government action bears a substantial burden, for not every destruction or injury to property by such action is a constitutional taking. A regulation\u2019s constitutionality is evaluated by examining the governmental action\u2019s \u201cjustice and fairness.\u201d See Andrus v. Allard, 444 U. S. 51, 65. Although that inquiry does not lend itself to any set formula, three factors traditionally have informed this Court\u2019s regulatory takings analysis: \u201c[Tjhe economic impact of the regulation, its interference with reasonable investment backed expectations, and the character of the governmental action.\u201d Kaiser Aetna v. United States, 444 U. S. 164,175. Pp. 522-524. (b) The analysis in this ease is informed by previous decisions considering the constitutionality of somewhat similar legislative schemes: Usery v. Turner Elkhom Mining Co., 428 U. S. 1 (Black Lung Benefits Act of 1972); Connolly v. Pension Benefit Guaranty Corporation, 476 U. S. 211 (Multiemployer Pension Plan Amendments Act of 1980); and Concrete Pipe & Products of Cal, Inc. v. Construction Laborers Pension Trust for Southern Cal., 508 U. S. 602 (same). Those opinions make clear that Congress has considerable leeway to fashion economic legislation, including the power to affect contractual commitments between private parties; and that it may impose retroactive liability to some degree, particularly where it is \u201c\u2018confined to short and limited periods required by the practicalities of producing national legislation,\u2019 \u201d Pension Benefit Guaranty Corporation v. B. A. Gray & Co., 467 U. S. 717, 731. The decisions, however, have left open the possibility that legislation might be unconstitutional if it imposes severe retroactive liability on a limited class of parties that could not have anticipated the liability, and if the extent of that liability is substantially disproportionate to the parties\u2019 experience. Pp. 524-529. (c) The Coal Act\u2019s allocation scheme, as applied to Eastern, presents such a case, when the three traditional factors are considered. As to the economic impact, Eastern\u2019s Coal Aet liability is substantial, and the company is clearly deprived of the $50 to $100 million it must pay to the Combined Fund. An employer\u2019s statutory liability for multiem-ployer plan benefits should reflect some proportionality to its experience with the plan. Concrete Pipe, supra, at 645. Eastern contributed to the 1947 and 1950 W&R Fun",
+      "header_source": "CAP:us-524.zip/json/0498-01.json",
+      "lookup_note": "",
+      "opinion_snippets": [
+        {
+          "author": "Justice O\u2019Connor",
+          "lead_snippet": "Justice O\u2019Connor\nannounced the judgment of the Court and delivered an opinion, in which The Chief Justice, Justice Scalia, and Justice Thomas join.\nIn this ease, the Court considers a challenge under the Due Process and Takings Clauses of the Constitution to the Coal Industry Retiree Health Benefit Act of 1992 (Coal Act or Act), 26 \u00fc. S. C. \u00a7\u00a79701-9722 (1994 ed. and Supp. II), which establishes a mechanism for funding health care benefits for retirees from the coal industry and their dependents. We conclude that the Coal Act, as applied to petitioner Eastern Enterprises, effects an unconstitut",
+          "type": "majority"
+        },
+        {
+          "author": "Justice Thomas,",
+          "lead_snippet": "Justice Thomas,\nconcurring.\nJustice O\u2019Connor\u2019s opinion correctly concludes that the Coal Act\u2019s imposition of retroactive liability on petitioner violates the Takings Clause. I write separately to emphasize that the Ex Post Facto Clause of the Constitution, Art. I, \u00a7 9, cl. 3, even more clearly reflects the principle that \u201c[Retrospective laws are, indeed, generally unjust.\u201d 2 J. Story, Commentaries on the Constitution \u00a71398, p. 272 (5th ed. 1891). Since Calder v. Bull, 3 Dall. 386 (1798), however^ this Court has considered the Ex Post Facto Clause to apply only in the criminal context. I have n",
+          "type": "concurrence"
+        },
+        {
+          "author": "Justice Kennedy,",
+          "lead_snippet": "Justice Kennedy,\nconcurring in the judgment and dissenting in part.\nThe plurality\u2019s careful assessment of the history and purpose of the statute in question demonstrates the necessity to hold it arbitrary and beyond the legitimate authority of the Government to enact. In my view, which is in full accord with many of the plurality\u2019s conclusions, the relevant portions of the Coal Industry Retiree Health Benefit Act of 1992 (Coal Act), 26 U. S. C. \u00a7 9701 et seq. (1994 ed. and Supp. II), must be invalidated as contrary to essential due process principles, without regard to the Takings Clause of th",
+          "type": "concurring-in-part-and-dissenting-in-part"
+        },
+        {
+          "author": "Justice Stevens,",
+          "lead_snippet": "Justice Stevens,\nwith whom Justice Souter, Justice Ginsburg, and Justice Breyer join, dissenting.\nSome appellate judges are better historians than others. With respect to the central issue resolved by the Coal Act of 1992,1 am persuaded that the consensus among the Circuit Judges who have appraised the issue is more accurate than the views of this Court's majority. The uneasy truce between the coal operators and the miners that enabled coal production to continue during the 1950\u2019s and 1960\u2019s depended more on the value of a handshake than the fine print in written documents. During that period ",
+          "type": "dissent"
+        },
+        {
+          "author": "Justice Breyer,",
+          "lead_snippet": "Justice Breyer,\nwith whom Justice Stevens, Justice Souter, and Justice Ginsburg join, dissenting.\nWe must decide whether it is fundamentally unfair for Congress to require Eastern Enterprises to pay the health care costs of retired miners who worked for Eastern before 1965, when Eastern stopped mining coal. For many years Eastern benefited from the labor of those miners. Eastern helped to create conditions that led the miners to expect continued health care benefits for themselves and their families after they retired. And Eastern, until 1987, continued to draw sizable profits from the coal in",
+          "type": "dissent"
+        }
+      ],
+      "primary_cap_weight": 4.5,
+      "primary_cap_weight_exact": "9/2",
+      "rank": 10,
+      "sctCite": "118 S. Ct. 2131",
+      "term": "1997",
+      "usCite": "524 U.S. 498"
+    },
+    {
+      "P_primary_D": [
+        4
+      ],
+      "P_primary_S": [
+        4,
+        1
+      ],
+      "P_primary_regime": "A",
+      "P_primary_sub_regime": "A",
+      "caseId": "2005-069",
+      "caseName": "JOHN A. RAPANOS, ET UX., et al. v. UNITED STATES",
+      "dateDecision": "6/19/2006",
+      "docket": "04-1034",
+      "header_excerpt": "RAPANOS et al. v. UNITED STATES No. 04-1034. Argued February 21, 2006 Decided June 19, 2006 M. Reed Hopper argued the cause for petitioners in No. 04-1034. With him on the briefs was Robin L. Rivett. Timothy A. Stoepker argued the cause for petitioners in No. 04-1384. With him on the briefs were Dennis W. Archer and Paul R. Bernard. Solicitor General Clement argued the cause for respondents in both cases. With him on the briefs were Assistant Attorney General Wooldridge, Deputy Solicitor General Hungar, Malcolm L. Stewart, Greer S. Goldman, Ellen J. Durkee, Todd S. Kim, and Katherine W. Hazard. Together with No. 04-1384, Carabell et al. v. United States Army Corps of Engineers et al., also on certiorari to the same court. Briefs of amici curiae urging reversal in both cases were filed for the State of Alaska et al. by David W. Marquez, Attorney General of Alaska, and Ruth Hamilton Heese and John T. Baker, Assistant Attorneys General, Roderick E. Walston, Mark Shurtleff, Attorney General of Utah, Guy R. Martin, Jeffrey Kightlinger, Thomas W. Birmingham, and Daniel S. Hentschke; for the American Farm Bureau Federation by Timothy S. Bishop; for the American Petroleum Institute by Thomas Sayre Llewellyn, Harry M. Ng, and Ralph J. Colleli, Jr.; for the Attainable Housing Alliance by Sebastian Rued; for the Cato Institute by Timothy Lynch; for the Claremont Institute Center for Constitutional Jurisprudence by John G. Eastman and Edwin Meese III; for CropLife America et al. by Richard E. Schwartz; for the Foundation for Environmental and Economic Progress et al. by Virginia S. Albrecht, Deidre G. Duncan, David J. De-Pippo, Ralph W. Holmen, Robin S. Conrad, and Amar D. Sarwal; for the Home Builders Association of Central Arizona by Michael J. Pearce; for the International Council of Shopping Centers et al. by Gus Bauman; for the Mountain States Legal Foundation by William Perry Pendley; for the National Association of Home Builders by Duane J. Desiderio and Thomas J. Ward; for the National Stone, Sand and Gravel Association et al. by Lawrence R. Liebesman; for Pulte Homes, Inc., et al. by Carter G. Phillips and Stephen B. Kinnaird; for the Western Coalition of Arid States by Lawrence S. Bazel and John Briscoe; for John J. Duncan, Jr., by Thomas C. Jackson; and for Charles R. Johnson et al. by Michael E. Malamut, Andrew R. Grainger, Martin J. Newhouse, and Martin S. Kaufman. Briefs of amici curiae urging affirmance in both eases were filed for the State of New York et al. by Eliot Spitzer, Attorney General of New York, Caitlin J. Halligan, Solicitor General, Peter H. Lehner, Daniel Smirlock, Deputy Solicitor General, Benjamin N. Gutman, Assistant Solicitor General, and Lemuel M. Srolovic, Assistant Attorney General, Michael A. Cox, Attorney General of Michigan, Thomas L. Casey, Solicitor General, Susan Shinkman, and Margaret O. Murphy, and by the Attorneys General for their respective jurisdictions as follows: Terry Goddard of Arizona, Mike Beebe of Arkansas, Bill Lockyer of California, Richard Blumenthal of Connecticut, Carl C. Danberg of Delaware, Robert J. Spagnoletti of the District of Columbia, Charles J. Crist, Jr., of Florida, Mark J. Bennett of Hawaii, Lisa Madigan of Illinois, Thomas J. Miller of Iowa, Gregory D. Stumbo of Kentucky, Charles C. Foti, Jr., of Louisiana, G. Steven Rowe of Maine, J. Joseph Curran, Jr., of Maryland, Thomas F. Reilly of Massachusetts, Mike Hatch of Minnesota, Jim Hood of Mississippi, Jeremiah W. (Jay) Nixon o",
+      "header_source": "CAP:us-547.zip/json/0715-01.json",
+      "lookup_note": "",
+      "opinion_snippets": [
+        {
+          "author": "Justice Scalia",
+          "lead_snippet": "Justice Scalia\nannounced the judgment of the Court and delivered an opinion, in which\nThe Chief Justice, Justice Thomas, and Justice Alito join.\nIn April 1989, petitioner John A. Rapanos backfilled wetlands on a parcel of land in Michigan that he owned and sought to develop. This parcel included 54 acres of land with sometimes-saturated soil conditions. The nearest body of navigable water was 11 to 20 miles away. 339 F. 3d 447, 449 (CA6 2003) (Rapanos I). Regulators had informed Mr. Rapanos that his saturated fields were \u201cwaters of the United States,\u201d 33 U. S. C. \u00a7 1362(7), that could not be f",
+          "type": "majority"
+        },
+        {
+          "author": "Chief Justice Roberts,",
+          "lead_snippet": "Chief Justice Roberts,\nconcurring.\nFive years ago, this Court rejected the position of the Army Corps of Engineers on the scope of its authority to regulate wetlands under the Clean Water Act, 86 Stat. 816, as amended, 33 U. S. C. \u00a7 1251 et seq. Solid Waste Agency of Northern Cook Cty. v. Army Corps of Engineers, 531 U. S. 159 (2001) (SWANCC). The Corps had taken the view that its. authority was essentially limitless; this Court explained that such a boundless view was inconsistent with the limiting terms Congress had used in the Act. Id., at 167-174.\nIn response to the SWANCC decision, the Co",
+          "type": "concurrence"
+        },
+        {
+          "author": "Justice Kennedy,",
+          "lead_snippet": "Justice Kennedy,\nconcurring in the judgment.\nThese consolidated cases require the Court to decide whether the term \u201cnavigable waters\u201d in the Clean Water Act extends to wetlands that do not contain and are not adjacent to waters that are navigable in fact. In Solid Waste Agency of Northern Cook Cty. v. Army Corps of Engineers, 531 U. S. 159 (2001) (SWANCC), the Court held, under the circumstances presented there, that to constitute \u201c \u2018navigable waters\u2019 \u201d under the Act, a water or wetland must possess a \u201csignificant nexus\u201d to waters that are or were navigable in fact or that could reasonably be ",
+          "type": "concurrence"
+        },
+        {
+          "author": "Justice Stevens,",
+          "lead_snippet": "Justice Stevens,\nwith whom\nJustice Souter, Justice Ginsburg, and Justice Breyer join, dissenting.\nIn 1972, Congress decided to \u201crestore and maintain the chemical, physical, and biological integrity of the Nation\u2019s waters\u201d by passing what we now call the Clean Water Act, 86 Stat. 816, as amended, 33 U. S. C. \u00a7 1251 et seq. The costs of achieving the Herculean goal of ending water pollution by 1985, see \u00a7 1251(a), persuaded President Nixon to veto its enactment, but both Houses of Congress voted to override that veto by overwhelming margins. To achieve its goal, Congress prohibited \u201cthe discharg",
+          "type": "dissent"
+        },
+        {
+          "author": "Justice Breyer,",
+          "lead_snippet": "Justice Breyer,\ndissenting.\nIn my view, the authority of the Army Corps of Engineers under the Clean Water Act extends to the limits of congressional power to regulate interstate commerce. See Solid Waste Agency of Northern Cook Cty. v. Army Corps of Engineers, 531 U. S. 159, 181-182 (2001) (SWANCC) (Stevens, J., dissenting). I therefore have no difficulty finding that the wetlands at issue in these cases are within the Corps\u2019 jurisdiction, and I join Justice Stevens\u2019 dissenting opinion.\nMy view of the statute rests in part upon the nature of the problem. The statute seeks to \u201crestore and main",
+          "type": "dissent"
+        }
+      ],
+      "primary_cap_weight": 3.6666666666666665,
+      "primary_cap_weight_exact": "11/3",
+      "rank": 11,
+      "sctCite": "126 S. Ct. 2208",
+      "term": "2005",
+      "usCite": "547 U.S. 715"
+    },
+    {
+      "P_primary_D": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "P_primary_S": [
+        4,
+        1
+      ],
+      "P_primary_regime": "B",
+      "P_primary_sub_regime": "B",
+      "caseId": "1977-147",
+      "caseName": "REGENTS OF THE UNIVERSITY OF CALIFORNIA v. BAKKE",
+      "dateDecision": "6/26/1978",
+      "docket": "76-811",
+      "header_excerpt": "REGENTS OF THE UNIVERSITY OF CALIFORNIA v. BAKKE No. 76-811. Argued October 12, 1977 Decided June 28, 1978 Powell, J., announced the Court\u2019s judgment and filed an opinion expressing his views of the case, in Parts I, III-A, and V-C of which White, J., joined; and in Parts I and V-C of which BreNNAN, Marshall, and BlacemuN, JJ., joined. BreNNAN, White, Marshall, and Blace-MUN, JJ., filed an opinion concurring in the judgment in part and dissenting in part, post, p. 324. White, J., post, p. 379, Marshall, J., post, p. 387, and BlackmuN, J., post, p. 402, filed separate opinions. SteveNS, J., filed an opinion concurring in the judgment in part and dissenting in part, in which Burger, C. J., and Stewart and RehNQUist, JJ., joined, post, p. 408. Archibald Cox argued the cause for petitioner. With him on the briefs were Paul J. Mishkin, Jack B. Owens, and Donald L. Reidhaar. Reynold H. Colvin argued the cause and filed briefs for respondent. Solicitor General McCree argued the cause for the United States as amicus curiae. With him on the briefs were Attorney General Bell, Assistant Attorney General Days, Deputy Solicitor General Wallace, Brian K. Landsberg, Jessica Dunsay Silver, Miriam R. Eisenstein, and Vincent F. O\u2019Rourke. Briefs of amici curiae urging reversal were filed by Slade Gorton, Attorney General, and James B. Wilson, Senior Assistant Attorney General, for the State of Washington et al.; by E. Richard Larson, Joel M. Gora, Charles C. Marson, Sanford Jay Rosen, Fred Okrand, Norman Dorsen, Ruth Bader Ginsburg, and Frank Askin for the American Civil Liberties Union et al.; by Edgar S. Cahn, Jean Camper Cahn, and Robert S. Catz for the Antioch School of Law; by William Jack Chow for the Asian American Bar Assn, of the Greater Bay Area; by A. Kenneth Pye, Robert B. McKay, David E. Feller, and Ernest Gellhorn for the Association of American Law Schools; by John Holt Myers for the Association of American Medical Colleges; by Jerome B. Fcdk and Peter Roos for the Bar Assn, of San Francisco et al.; by Ephraim Margolin for the Black Law Students Assn, at the University of California, Berkeley School of Law; by John T. Baker for the Black Law Students Union of Yale University Law School; by Annamay T. Sheppard and Jonathan M. Hyman for the Board of Governors of Rutgers, State University of New Jersey, et al.; by Robert J. Willey for the Cleveland State University Chapter of the Black American Law Students Assn.; by John Mason Harding, Albert J. Rosenthal, Daniel Steiner, Iris Brest, James V. Siena, Louis H. Poliak, and Michael I. Sovem for Columbia University et al.; by Herbert 0. Reid for Howard University; by Harry B. Reese and L. Orin Slagle for the Law School Admission Council; by Albert E. Jenner, Jr., Stephen J. Poliak, Burke Marshall, Norman Redlich, Robert A. Murphy, and William, E. Caldwell for the Lawyers\u2019 Committee for Civil Rights Under Law; by Alice Daniel and James E. Coleman, Jr., for the Legal Services Corp.; by Nathaniel R. Jones, Nathaniel S. Colley, and Stanley Goodman for the National Assn, for the Advancement of Colored People; by Jack Greenberg, James M. Nabrit III, Charles S. Ralston, Eric Schnapper, and David E. Kendall for the NAACP Legal Defense and Educational Fund, Inc.; by Stephen V. Bomse for the National Assn, of Minority Contractors et al.; by Richard B. Sobol, Marian Wright Edelman, Stephen P. Berzon, and Joseph L. Rauh, Jr., for the National Council of Churches of Christ in the United States et al.; by Barba",
+      "header_source": "CAP:us-438.zip/json/0265-01.json",
+      "lookup_note": "",
+      "opinion_snippets": [
+        {
+          "author": "Mr. Justice Powell Me. Justice White. Mr. Justice Marshall. Mr. Justice Blackmun.",
+          "lead_snippet": "Mr. Justice Powell\nannounced the judgment of the Court.\nThis case presents a challenge to the special admissions program of the petitioner, the Medical School of the University of California at Davis, which is designed to assure the admission of a specified number of students from certain minority groups. The Superior Court of California sustained respondent\u2019s challenge, holding that petitioner\u2019s program violated the California Constitution, Title VI of the Civil Rights Act of 1964, 42 U. S. C. \u00a7 200\u00d3d et seq., and the Equal Protection Clause of the Fourteenth Amendment. The court enjoined pet",
+          "type": "majority"
+        },
+        {
+          "author": "Me. Justice Stevens,",
+          "lead_snippet": "Me. Justice Stevens,\nwith whom The Chief Justice, Mr. Justice Stewart, and Mr. Justice Rehnquist join, concurring in the judgment in part and dissenting in part.\nIt is always important at the outset to focus precisely on the controversy before the Court. It is particularly important to do so in this case because correct identification of the issues will determine whether it is necessary or appropriate to express any opinion about the legal status of any admissions program other than petitioner\u2019s.\nI\nThis is not a class action. The controversy is between two specific litigants. Allan Bakke chall",
+          "type": "dissent"
+        }
+      ],
+      "primary_cap_weight": 3.0833333333333335,
+      "primary_cap_weight_exact": "37/12",
+      "rank": 12,
+      "sctCite": "98 S. Ct. 2733",
+      "term": "1977",
+      "usCite": "438 U.S. 265"
+    },
+    {
+      "P_primary_D": [
+        2
+      ],
+      "P_primary_S": [
+        4,
+        2,
+        1
+      ],
+      "P_primary_regime": "C",
+      "P_primary_sub_regime": "C1",
+      "caseId": "1993-017",
+      "caseName": "KEVIN ALBRIGHT v. ROGER OLIVER, ETC., et al.",
+      "dateDecision": "1/24/1994",
+      "docket": "92-833",
+      "header_excerpt": "ALBRIGHT v. OLIVER et al. No. 92-833. Argued October 12,1993 Decided January 24, 1994 Chief Justice Rehnquist, joined by Justice O\u2019Connor, Justice Scalia, and Justice Ginsburg, concluded that Albright\u2019s claimed right to be free from prosecution without probable cause must be judged under the Fourth Amendment, and that substantive due process, with its \u201cscarce and open-ended\u201d \u201cguideposts for responsible decision-making,\u201d Collins v. Harker Heights, 503 U. S. 115, 125, can afford Al-bright no relief. Where a particular Amendment \u201cprovides an explicit textual source of constitutional protection\u201d against a particular sort of-government behavior, \u201cthat Amendment, not the more generalized notion of\u2018substantive due process,\u2019 must be the guide for analyzing\u201d such a claim. Graham v. Connor, 490 U. S. 386,395. The Fourth Amendment addresses the matter of pretrial deprivations of liberty, and the Court has noted that Amendment\u2019s relevance to the liberty deprivations that go hand in hand with criminal prosecutions. See Gerstein v. Pugh, 420 U. S. 103, 114. The Court has said that the accused is not \u201centitled to judicial oversight or review of the decision to prosecute.\u201d Id., at 118-119. But Albright was not merely charged; he submitted himself to arrest. No view is expressed as to whether his claim would succeed under the Fourth Amendment, since he has not presented the question in his certiorari petition. Pp. 271-275. Justice Kennedy, joined by Justice Thomas, determined that Albright\u2019s due process claim concerns not his arrest but instead the malicious initiation of a baseless criminal prosecution against him. The due process requirements for criminal proceedings do not include a standard for the initiation of a prosecution. Moreover, even assuming, arguendo, that the common-law interest in freedom from malicious prosecution is protected by the Due Process Clause, there is neither need nor legitimacy in invoking 42 U. S. C. \u00a7 1983 in this case, given the fact that Illinois provides a tort remedy for malicious prosecution and the Court\u2019s holding in Parratt v. Taylor, 451 U. S. 527, 535-544, that a state actor\u2019s random and unauthorized deprivation of such a due process interest cannot be challenged under \u00a7 1983 so long as the State provides an adequate postdeprivation remedy. Pp. 281-286. Justice Souter concluded that, because this case presents no substantial burden on liberty beyond what the Fourth Amendment is generally thought to redress already, petitioner has not justified recognition of a substantive due process violation in his prosecution without probable cause. Substantive due process should be reserved for otherwise homeless substantial claims, and should not be relied on when doing so will duplicate protection that a more specific constitutional provision already bestows. Petitioner\u2019s asserted injuries \u2014 including restraints on his movement, damage to his reputation, and mental anguish \u2014 are not alleged to have flowed from the formal instrument of prosecution, as distinct from the ensuing police seizure of his person; have been treated by the Courts of Appeals as within the ambit of compensability under 42 U. S. C. \u00a7 1983 for Fourth Amendment violations; and usually occur only after an arrest or other seizure. Pp. 286-291. Rehnquist, C. J., announced the judgment of the Court and delivered an opinion, in which O\u2019Connor, Scalia, and Ginsburg, JJ., joined. Scalia, J., post, p. 275, and Ginsburg, J., post, p. 276, filed concurring opinions.",
+      "header_source": "CAP:us-510.zip/json/0266-01.json",
+      "lookup_note": "",
+      "opinion_snippets": [
+        {
+          "author": "Chief Justice Rehnquist",
+          "lead_snippet": "Chief Justice Rehnquist\nannounced the judgment of the Court and delivered an opinion, in which Justice O\u2019Connor, Justice Scalia, and Justice Ginsburg join.\nA warrant was issued for petitioner\u2019s arrest by Illinois authorities, and upon learning of it he surrendered and was released on bail. The prosecution was later dismissed on the ground that the charge did not state an offense under Illinois law. Petitioner asks us to recognize a substantive right under the Due Process Clause of the Fourteenth Amendment to be free from criminal prosecution except upon probable cause. We decline to do so.\nWe ",
+          "type": "majority"
+        },
+        {
+          "author": "Justice Scalia,",
+          "lead_snippet": "Justice Scalia,\nconcurring.\nOne can conceive of many abuses of the trial process (for example, the use of a patently biased judge, see Mayberry v. Pennsylvania, 400 U. S. 455, 465-466 (1971)) that might cause a criminal sentence to be a deprivation of life, liberty or property without due process. But here there was no criminal sentence (the indictment was dismissed), and so the only deprivation of life, liberty or property, if any, consisted of petitioner\u2019s pretrial arrest. I think it unlikely that the procedures constitutionally \u201cdue,\u201d with regard to an arrest, consist of anything more than ",
+          "type": "concurrence"
+        },
+        {
+          "author": "Justice Ginsburg,",
+          "lead_snippet": "Justice Ginsburg,\nconcurring.\nI agree with the plurality that Albright\u2019s claim against the police officer responsible for his arrest is properly analyzed under the Fourth Amendment rather than under the heading of substantive due process. See ante, at 271. I therefore join the plurality opinion and write separately to indicate more particularly my reasons for viewing this case through a Fourth Amendment lens.\nAlbright\u2019s factual allegations convey that Detective Oliver notoriously disobeyed the injunction against unreasonable seizures imposed on police officers by the Fourth Amendment, and Albr",
+          "type": "concurrence"
+        },
+        {
+          "author": "Justice Kennedy,",
+          "lead_snippet": "Justice Kennedy,\nwith whom Justice Thomas joins, concurring in the judgment.\nI agree with the plurality that an allegation of arrest without probable cause must be analyzed under the Fourth Amendment without reference to more general considerations of due process. But I write because Albright\u2019s due process claim concerns not his arrest but instead the malicious initiation of a baseless criminal prosecution against him.\nI\nThe State must, of course, comply with the constitutional requirements of due process before it convicts and sentences a person who has violated state law. The initial questio",
+          "type": "concurrence"
+        },
+        {
+          "author": "Justice Souter,",
+          "lead_snippet": "Justice Souter,\nconcurring in the judgment.\nWhile I agree with the Court\u2019s judgment that petitioner has not justified recognition of a substantive due process violation in his prosecution without probable cause, I reach that result by a route different from that of the plurality. The Court has previously rejected the proposition that the Constitution\u2019s application to a general subject (like prosecution) is necessarily exhausted by protection under particular textual guarantees addressing specific events within that subject (like search and seizure), on a theory that one specific constitutional",
+          "type": "concurrence"
+        },
+        {
+          "author": "Justice Stevens,",
+          "lead_snippet": "Justice Stevens,\nwith whom Justice Blackmun joins, dissenting.\nThe Fifth Amendment to the Constitution constrains the power of the Federal Government to accuse a citizen of an infamous crime. Under that Amendment, no accusation may issue except on a grand jury determination that there is probable cause to support the accusation. The question presented by this case is whether the Due Process Clause of the Fourteenth Amendment imposes any comparable constraint on state governments.\nIn Hurtado v. California, 110 U. S. 516 (1884), we decided that the Due Process Clause does not compel the States t",
+          "type": "dissent"
+        }
+      ],
+      "primary_cap_weight": 2.5,
+      "primary_cap_weight_exact": "5/2",
+      "rank": 13,
+      "sctCite": "114 S. Ct. 807",
+      "term": "1993",
+      "usCite": "510 U.S. 266"
+    },
+    {
+      "P_primary_D": [
+        2,
+        1,
+        1
+      ],
+      "P_primary_S": [
+        4,
+        1
+      ],
+      "P_primary_regime": "B",
+      "P_primary_sub_regime": "B",
+      "caseId": "2004-075",
+      "caseName": "THOMAS VAN ORDEN v. RICK PERRY, IN HIS OFFICIAL CAPACITY AS GOVERNOR OF TEXAS AND CHAIRMAN, STATE PRESERVATION BOARD, et al.",
+      "dateDecision": "6/27/2005",
+      "docket": "03-1500",
+      "header_excerpt": "VAN ORDEN v. PERRY, in his official capacity as GOVERNOR OF TEXAS and CHAIRMAN, STATE PRESERVATION BOARD, et al. No. 03-1500. Argued March 2, 2005 Decided June 27, 2005 Erwin Chemerinsky argued the cause for petitioner. With him on the briefs were Mark Rosenbaum and Paul Hoffman. Greg Abbott, Attorney General of Texas, argued the cause for respondents. With him on the brief were Barry R. McBee, First Assistant Attorney General, Edward D. Bur-bach and Don R. Willett, Deputy Attorneys General, R. Ted Cruz, Solicitor General, Joel L.. Thollander and Amy Warr, Assistant Solicitors General, and Paul Michael Winget-Hernandez, Assistant Attorney General. Acting Solicitor General Clement argued the cause for the United States as amicus curiae in support of respondents. With him on the brief were Assistant Attorney General Keisler, Deputy Assistant Attorney General Katsas, Patricia A. Millett, Robert M. Loeb, and Lowell V. Stur-gill, Jr. Briefs of amici curiae urging reversal were filed for American Atheists by Robert J. Bruno; for the American Humanist Association et al. by Elizabeth L. Hileman; for the American Jewish Congress et al. by Marc D. Stem and Jeffrey Sinensky; for Americans United for Separation of Church and State et al. by Ian Heath Gershengom, William M. Hohengar-ten, Ayesha Khan, Richard B. Katskee, Elliot M. Mincberg, and Judith E. Schaeffer; for the Anti-Defamation League et al. by Jeffrey R. Babbin, Aaron S. Bayer, Kenneth D. Heath, Frederick M. Lawrence, Daniel S. Alter, and Steven M. Freeman; for the Baptist Joint Committee et al. by Douglas Laycock and K. Hollyn Hollman; for the Council for Secular Humanism by Edward Tabash; for the Freedom from Religion Foundation by James A Friedman and James D. Peterson; and for the Hindu American Foundation et al. by Henry C. Dinger, Jeffrey A Simes, Keith A Zullow, Aseem V. Mehta, and Jessica Jamieson. Briefs of amici curiae urging affirmance were filed for the State of Indiana et al. by Steve Carter, Attorney General of Indiana, Thomas M. Fisher, and Rebecca Walker, Deputy Attorney General, and by the Attorneys General for their respective States as follows: Troy King of Alabama, Terry Goddard of Arizona, Mike Beebe of Arkansas, Charles J. Crist, Jr., of Florida, Lawrence G. Wasden of Idaho, Phill Kline of Kansas, Gregory D. Stumbo of Kentucky, Charles C. Foti, Jr., of Louisiana, Jim Hood of Mississippi, Wayne Stenehjem of North Dakota, Jim Petro of Ohio, Gerald J. Pappert of Pennsylvania, Henry McMaster of South Carolina, Lawrence E. Long of South Dakota, Mark L. Shurtleff of Utah, Jerry W Kilgore of Virginia, and Patrick J. Crank of Wyoming; for the American Center for Law and Justice by Jay Alan Sekulow, Stuart J. Roth, Francis J. Manion, and Walter M. Weber; for the American Family Association Center for Law & Policy by Stephen M. Crampton, Brian Fahling, and Michael J. DePrimo; for the Becket Fund for Religious Liberty by Anthony R. Pi-carello, Jr.; for the Claremont Institute Center for Constitutional Jurisprudence by John C. Eastman and Edwin Meese III; for the Eagle Forum Education & Legal Defense Fund by Douglas G. Smith and Phyllis Schlafiy; for the Ethics and Public Policy Center by Mark A Perry; for the Foundation for Moral Law, Inc., by Benjamin D. DuPr\u00e9 and Gregory M. Jones; for the Fraternal Order of Eagles by Kelly Shackelford and George A. Miller; for the National Jewish Commission on Law and Public Affairs by Nathan Lewin, Alyza D. Lewin, Dennis Rapps, David Zwiebel",
+      "header_source": "CAP:us-545.zip/json/0677-01.json",
+      "lookup_note": "",
+      "opinion_snippets": [
+        {
+          "author": "Chief Justice Rehnquist",
+          "lead_snippet": "Chief Justice Rehnquist\nannounced the judgment of\nthe Court and delivered an opinion,\nin which Justice Scalia, Justice Kennedy, and Justice Thomas join.\nThe question here is whether the Establishment Clause of the First Amendment allows the display of a monument inscribed with the Ten Commandments on the Texas State Capitol grounds. We hold that it does.\nThe 22 acres surrounding the Texas State Capitol contain 17 monuments and 21 historical markers commemorating the \u201cpeople, ideals, and events that compose Texan identity.\u201d Tex. H. Con. Res. 38, 77th Leg., Reg. Sess. (2001). The monolith challe",
+          "type": "majority"
+        },
+        {
+          "author": "Justice Scalia,",
+          "lead_snippet": "Justice Scalia,\nconcurring.\nI join the opinion of The Chief Justice because I think it accurately reflects our current Establishment Clause jurisprudence \u2014 or at least the Establishment Clause jurisprudence we currently apply some of the time. I would prefer to reach the same result by adopting an Establishment Clause jurisprudence that is in accord with our Nation\u2019s past and present practices, and that can be consistently applied\u2014 the central relevant feature of which is that there is nothing unconstitutional in a State\u2019s favoring religion generally, honoring God through public prayer and ack",
+          "type": "concurrence"
+        },
+        {
+          "author": "Justice Thomas,",
+          "lead_snippet": "Justice Thomas,\nconcurring.\nThe Court holds that the Ten Commandments monument found on the Texas State Capitol grounds does not violate the Establishment Clause. Rather than trying to suggest meaninglessness where there is meaning, The Chief Justice rightly recognizes that the monument has \u201creligious significance.\u201d Ante, at 690. He properly recognizes the role of religion in this Nation\u2019s history and the permissibility of government displays acknowledging that history. Ante, at 686-688. For those reasons, I join The Chief Justice\u2019s opinion in full.\nThis case would be easy if the Court were wi",
+          "type": "concurrence"
+        },
+        {
+          "author": "Justice Breyer,",
+          "lead_snippet": "Justice Breyer,\nconcurring in the judgment.\nIn School Dist. of Abington Township v. Schempp, 374 U. S. 203 (1963), Justice Goldberg, joined by Justice Harlan, wrote, in respect to the First Amendment\u2019s Religion Clauses, that there is \u201cno simple and clear measure which by precise application can readily and invariably demark the permissible from the impermissible.\u201d Id., at 306 (concurring opinion). One must refer instead to the basic purposes of those Clauses. They seek to \u201cassure the fullest possible scope of religious liberty and tolerance for all.\u201d Id., at 305. They seek to avoid that divisi",
+          "type": "concurrence"
+        },
+        {
+          "author": "Justice Stevens,",
+          "lead_snippet": "Justice Stevens,\nwith whom Justice Ginsburg joins,\ndissenting.\nThe sole function of the monument on the grounds of Texas\u2019 State Capitol is to display the full text of one version of the Ten Commandments. The monument is not a work of art and does not refer to any event in the history of the State. It is significant because, and only because, it communicates the following message:\n\u201cI AM the LORD thy God.\nThou shalt have no other gods before me.\nThou shalt not make to thyself any graven images.\nThou shalt not take the Name of the Lord thy God in vain. Remember the Sabbath day, to keep it holy.\nH",
+          "type": "dissent"
+        },
+        {
+          "author": "Justice O\u2019Connor,",
+          "lead_snippet": "Justice O\u2019Connor,\ndissenting.\nFor essentially the reasons given by Justice Souter, post this page (dissenting opinion), as well as the reasons given in my concurrence in McCreary County v. American Civil Liberties Union of Ky., post, p. 881, I respectfully dissent.",
+          "type": "dissent"
+        },
+        {
+          "author": "Justice Souter,",
+          "lead_snippet": "Justice Souter,\nwith whom Justice Stevens and Justice Ginsburg join,\ndissenting.\nAlthough the First Amendment\u2019s Religion Clauses have not been read to mandate absolute governmental neutrality toward religion, cf. Sherbert v. Verner, 374 U. S. 398 (1963), the Establishment Clause requires neutrality as a general rule, e. g., Everson v. Board of Ed. of Ewing, 330 U. S. 1, 18 (1947), and thus expresses Madison\u2019s condemnation of \u201cemploy [ing] Religion as an engine of Civil policy,\u201d Memorial and Remonstrance Against Religious Assessments, 2 Writings of James Madison 183,187 (G. Hunt ed. 1901). A go",
+          "type": "dissent"
+        }
+      ],
+      "primary_cap_weight": 2.5,
+      "primary_cap_weight_exact": "5/2",
+      "rank": 14,
+      "sctCite": "125 S. Ct. 2854",
+      "term": "2004",
+      "usCite": "545 U.S. 677"
+    },
+    {
+      "P_primary_D": [
+        3
+      ],
+      "P_primary_S": [
+        4,
+        2
+      ],
+      "P_primary_regime": "A",
+      "P_primary_sub_regime": "A",
+      "caseId": "2010-082",
+      "caseName": "J. MCINTYRE MACHINERY, LTD., PETITIONER v. ROBERT NICASTRO, INDIVIDUALLY AND AS ADMINISTRATOR OF THE ESTATE OF ROSEANNE NICASTRO",
+      "dateDecision": "6/27/2011",
+      "docket": "09-1343",
+      "header_excerpt": "J. McINTYRE MACHINERY, LTD. v. NICASTRO, individually and as administrator of the ESTATE OF NICASTRO No. 09-1343. Argued January 11, 2011 Decided June 27, 2011 Arthur F. Fergenson argued the cause for petitioner. With him on the briefs were Steven F. Gooby, Robert A. Assuncao, James S. Coons, Jeffrey I Green, and Sarah O\u2019Rourke Schrup. Alexander W Ross, Jr., argued the cause for respondent. With him on the brief were Janice L. Heinold, John Vail, Andre M. Mura, and Valerie M. Nannery. Briefs of amici curiae urging reversal were filed for the Chamber of Commerce of the United States of America by Peter B. Rutledge and Robin S. Conrad; for the Organization for International Investment et al. by Carter C. Phillips and Mariim Carlson; and for the Product Liability Advisory Council, Inc., by Alan E. Untereiner. Briefs of amici curiae urging affirmance were filed for the State of Arkansas et al. by Dustin McDaniel, Attorney General of Arkansas, and Ali M. Brady, Assistant Attorney General, by Russell A Suzuki, Acting Attorney General of Hawaii, and by the Attorneys General for their respective States as follows: Terry Goddard of Arizona, Lisa Madigan of Illinois, Tom Miller of Iowa, Jack Conway of Kentucky, James D. \u201cBuddy\u201d Caldwell of Louisiana, Janet T. Mills of Maine, Douglas F. Gansler of Maryland, Michael A Co\u00bb of Michigan, Chris Foster of Missouri, Gary K. King of New Mexico, Wayne Stenehjem of North Dakota, W. A Drew Edmondson of Oklahoma, Henry McMaster of South Carolina, Robert E. Cooper, Jr., of Tennessee, Mark L. Shurtleff of Utah, and Darrell V. Mc-Graw, Jr., of West Virginia; for the American Association for Justice by Jonathan W. Miller and Gene Locks; for Law Professors by Justin T. Green and James P. Kreindler; for Public Citizen, Inc., by Scott L. Nelson and Allison M. Zieve; and for the Workers\u2019 Injury Law & Advocacy Group by Kathleen G. Sumner. Gennaro A Filice III and Paul R. Johnson filed a brief for Dow Chemical Canada ULC as amicus curiae. Justice Kennedy announced the judgment of the Court and delivered an opinion, in which The ChieF Justice, Justice Scalia, and Justice Thomas join. . Whether a person or entity is-subject to the jurisdiction of a state court despite not having been present in the State either at the time of suit or at the time of the alleged injury, and despite not having consented to the exercise of jurisdiction, is a question that arises with great frequency in the routine course of litigation. The rules and standards for determining when a State does or does not have jurisdiction over an absent party have been unclear because of decades-old questions left open in Asahi Metal Industry Co. v. Superior Court of Cal., Solano Cty., 480 U. S. 102 (1987). Here, the Supreme Court of New Jersey, relying in part on Asahi, held that New Jersey\u2019s courts can exercise jurisdiction over a foreign manufacturer of a product so long as the manufacturer \u201cknows or reasonably should know that its products are distributed through a nationwide distribution system that might lead to those products being sold in any of the fifty states.\" Nicastro v. McIntyre Machinery America, Ltd., 201 N. J. 48, 76, 77, 987 A. 2d 575, 591, 592 (2010). Applying that test, the court concluded that a British manufacturer of scrap metal machines was subject to jurisdiction in New Jersey, even though at no time had it advertised in, sent goods to, or in any relevant sense targeted the State. That decision cannot be sustained. Although the New J",
+      "header_source": "CAP:us-564.zip/json/0873-01.json",
+      "lookup_note": "",
+      "opinion_snippets": [
+        {
+          "author": "Justice Kennedy",
+          "lead_snippet": "Justice Kennedy\nannounced the judgment of the Court and delivered an opinion, in which The ChieF Justice, Justice Scalia, and Justice Thomas join.\n. Whether a person or entity is-subject to the jurisdiction of a state court despite not having been present in the State either at the time of suit or at the time of the alleged injury, and despite not having consented to the exercise of jurisdiction, is a question that arises with great frequency in the routine course of litigation. The rules and standards for determining when a State does or does not have jurisdiction over an absent party have be",
+          "type": "majority"
+        },
+        {
+          "author": "Justice Breyer,",
+          "lead_snippet": "Justice Breyer,\nwith whom Justice Alito joins,\nconcurring in the judgment.\nThe Supreme Court of New Jersey adopted a broad understanding of the scope of personal jurisdiction based on its view that \u201c[t]he increasingly fast-paced globalization of the world economy has removed national borders as barriers to trade.\u201d Nicastro v. McIntyre Machinery America, Ltd., 201 N. J. 48, 52, 987 A. 2d 575, 577 (2010). I do not doubt that there have been many recent changes in commerce and communication, many of which are not anticipated by our precedents. But this case does not present any of those issues. S",
+          "type": "concurrence"
+        },
+        {
+          "author": "Justice Ginsburg,",
+          "lead_snippet": "Justice Ginsburg,\nwith whom Justice Sotomayor and Justice Kagan join,\ndissenting.\nA foreign industrialist seeks to develop a market in the United States for machines it manufactures. It hopes to derive substantial revenue from sales it makes to United States purchasers. Where in the United States buyers reside does not matter to this manufacturer. Its goal is simply to sell as much as it can, wherever it can. It excludes no region or State from the market it wishes to reach. But, all things considered, it prefers to avoid products liability litigation in the United States. To that end, it enga",
+          "type": "dissent"
+        }
+      ],
+      "primary_cap_weight": 2.5,
+      "primary_cap_weight_exact": "5/2",
+      "rank": 15,
+      "sctCite": "131 S. Ct. 2780",
+      "term": "2010",
+      "usCite": "564 U.S. 873"
+    },
+    {
+      "P_primary_D": [
+        3
+      ],
+      "P_primary_S": [
+        3,
+        3
+      ],
+      "P_primary_regime": "A",
+      "P_primary_sub_regime": "A",
+      "caseId": "1971-155",
+      "caseName": "PETERS v. KIFF, WARDEN",
+      "dateDecision": "6/22/1972",
+      "docket": "71-5078",
+      "header_excerpt": "PETERS v. KIFF, WARDEN No. 71-5078. Argued February 22, 1972 Decided June 22, 1972 Marshall, J., announced the Court\u2019s judgment and delivered an opinion, in which Douglas and Stewart, JJ., joined. White, J., filed an opinion concurring in th\u00e9 judgment, in which BreNNAN and Powell, JJ., joined, post, p. 505.- Burger, C. J., filed a dissenting opinion, in which BlackmuN and RehNQ\u00fcist, JJ'., joined, post, p. 507. Edward T. M. Garland argued the cause and filed a brief for petitioner. Dorothy T. Beasley, Assistant Attorney General of Georgia, argued the cause for respondent. With her on the brief were Arthur K. Bolton, Attorney General, Harold N. Hill, Jr., Executive Assistant Attorney General, . and Courtney Wilder Stanton and David L. G. King, Jr., Assistant Attorneys General. Jack Greenberg, James M. Nabrit III, and Cluirles Stephen Ralston filed a brief for the NAACP Legal Defense and Educational Fund, Inc., as amicus curiae, urging reversal. Mr. Justice Marshall announced the judgment of the Court and an opinion in which Mr. Justice Douglas and Mr. Justice Stewart join. Petitioner alleges that Negroes were, systematically excluded from the grand jury that indicted him and the petit jury that convicted him of burglary in the Superior Court of Muscogee County, Georgia. In consequence he contends that his conviction is invalid under the Due Process and Equal Protection Clauses of the Fourteenth Amendment. Because he is not himself a Negro, the respondent contends that he has hot suffered any unconstitutional discrimination, and that his conviction' must stand. ' On that ground, the Court of Appeals affirmed the denial of his petition for federal habeas corpus. 441 \u2022F. 2d 370' (CA5 1971). We granted certiorari. 404 U. S. 964 (1971). We reverse. I At the- outset, we reject the contention that the only-issue before this Court is petitioner\u2019s challenge to the composition of the grand jury that indicted him. The respondent argues that the challenge to the petit jury is not before us, because it fails to appear in the list of questions presented by the petition for certiorari. We do not regard that omission as controlling, however, in light of the fact that the two claims have been treated together at every stage of the proceedings below, they are treated together in the body of the petition for certiorari, and they are treated together in the brief filed by petitioner on. the merits in this Court. Petitioner cannot fairly be said to have abandoned his challenge to the petit jury, and the State has had ample opportunity to respond to that challenge, having done so at length below. Moreover, in this case the principles governing the two claims are identical. First, it appears that the same selection process was used for both the grand jury and the petit jury. Consequently, the question whether jurors were in fact excluded on the basis of race will be answered the same way for both tribunals. Second, both the grand jury and the petit jury in this case must be measured solely by the general Fourteenth Amendment guarantees of due process and equal protection, and not by the specific constitutional provisions for the grand' jury and the petit jury. For the Fifth Amendment right to a grand jury does not apply in a state prosecution. Hurtado v. California, 110 IT. S. 516 (1884). And the Sixth Amendment right to a petit jury, made applicable to the States through the Due Process Clause of the Fourteenth Amendment in Duncan v. Louisiana, 391 U. S. 145 (",
+      "header_source": "CAP:us-407.zip/json/0493-01.json",
+      "lookup_note": "",
+      "opinion_snippets": [
+        {
+          "author": "Mr. Justice Marshall",
+          "lead_snippet": "Mr. Justice Marshall\nannounced the judgment of the Court and an opinion in which Mr. Justice Douglas and Mr. Justice Stewart join.\nPetitioner alleges that Negroes were, systematically excluded from the grand jury that indicted him and the petit jury that convicted him of burglary in the Superior Court of Muscogee County, Georgia. In consequence he contends that his conviction is invalid under the Due Process and Equal Protection Clauses of the Fourteenth Amendment. Because he is not himself a Negro, the respondent contends that he has hot suffered any unconstitutional discrimination, and that ",
+          "type": "majority"
+        },
+        {
+          "author": "Mr. Justice White,",
+          "lead_snippet": "Mr. Justice White,\nwith whom Mr. Justice Brennan and Mr. Justice Powell join, concurring in the judgment.\nSince March 1, 1875, the criminal laws of the United States have contained a proscription to the following effect:\n\u201cNo citizen possessing all other qualifications which are or may be prescribed by law shall be disqualified for service as grand or petit juror in any court of the United States, or of any State on account of race, color, or previous condition of servitude . . . .\u201d\nBy this unambiguous provision, now contained in 18 U. S. C. \u00a7 243, Congress put cases involving exclusions from j",
+          "type": "concurrence"
+        },
+        {
+          "author": ". Mr. Chief Justice Burger,",
+          "lead_snippet": ". Mr. Chief Justice Burger,\nwith whom Mr. Justice Blackmun and Mr. Justice Behhquist join, dissenting.\nThere is no longer any question, of course, that persons may not be excluded from juries on account of r\u00e1ce. Such exclusions are plainly unlawful and deserving of condemnation. That, however, is not the issue before us. The real issue is whether such illegality necessarily voids a criminal conviction, absent any demonstration of prejudice,, or basis for presuming prejudice, to the accused.\nPetitioner was indicted for the offense of burglary on June 6, 1966, and thereafter convicted. The convi",
+          "type": "dissent"
+        }
+      ],
+      "primary_cap_weight": 2.0,
+      "primary_cap_weight_exact": "2",
+      "rank": 16,
+      "sctCite": "92 S. Ct. 2163",
+      "term": "1971",
+      "usCite": "407 U.S. 493"
+    },
+    {
+      "P_primary_D": [
+        1
+      ],
+      "P_primary_S": [
+        3,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "P_primary_regime": "C",
+      "P_primary_sub_regime": "C1",
+      "caseId": "1976-071",
+      "caseName": "GARDNER v. FLORIDA",
+      "dateDecision": "3/22/1977",
+      "docket": "74-6593",
+      "header_excerpt": "GARDNER v. FLORIDA No. 74-6593. Argued November 30, 1976 Decided March 22, 1977 Stevens, J., announced the Court\u2019s judgment and filed an opinion, in which Stewart and Powell, JJ., joined. Burger, C. J., concurred in the judgment. White, J., post, p. 362, and Blackmun, J., post, p. 364, filed opinions concurring in the judgment. Brennan, J., filed a separate opinion, post, p. 364. Marshall, J., post, p. 365, and Rehnquist, J., post, p. 371, filed dissenting opinions. Charles H. Livingston argued the cause for petitioner. With him on the briefs were James A. Gardner, Jack Greenberg, James M. Nabrit III, Peggy C. Davis, and Anthony G. Amsterdam. Wallace E. Allbritton, Assistant Attorney General of Florida, argued the cause for respondent. With him on the brief was Robert L. Shevin, Attorney General. Mr. Justice Stevens announced the judgment of the Court and delivered an opinion, in which Mr. Justice Stewart and Mr. Justice Powell joined. Petitioner was convicted of first-degree murder and sentenced to death. When the trial judge imposed the death sentence he stated that he was relying in part on information in a presentence investigation report. Portions of the report were not disclosed to counsel for the parties. Without reviewing the confidential portion of the presentence report, the Supreme Court of Florida, over the dissent of two justices, affirmed the death sentence. 313 So. 2d 675 (1975). We conclude that this procedure does not satisfy the constitutional command that no person shall be deprived of life without due process of law. I On June 30, 1973, the petitioner assaulted his wife with a blunt instrument, causing her death. On January 10, 1974, after a trial in the Circuit Court of Citrus County, Fla., a jury found him guilty of first-degree murder. The separate sentencing hearing required by Florida law in capital cases was held later on the same day. The State merely introduced two photographs of the decedent, otherwise relying on the trial testimony. That testimony, if credited, was sufficient to support a finding of one of the statutory aggravating circumstances, that the felony committed by petitioner \u201cwas especially heinous, atrocious, or cruel.\u201d In mitigation petitioner testified that he had consumed a vast quantity of alcohol during a day-long drinking spree which preceded the crime, and professed to have almost no recollection of the assault itself. His testimony, if credited, was sufficient to support a finding of at least one of the statutory mitigating circumstances. After hearing this evidence the jury was instructed to determine by a majority vote (1) whether the State had proved one of the aggravating circumstances defined by statute, (2) whether mitigating circumstances outweighed any such aggravating circumstance, and (3) based on that determination, whether the defendant should be sentenced to life or death. After the jury retired to deliberate, the judge announced that he was going to order a presentence investigation of petitioner. Twenty-five minutes later the jury returned its advisory verdict. It expressly found that the mitigating circumstances outweighed the aggravating circumstances and advised the court to impose a life sentence. App. 131. The presentence investigation report was completed by the Florida Parole and Probation Commission on January 28, 1974. On January 30, 1974, the trial judge entered findings of fact and a judgment sentencing petitioner to death. His ultimate finding was that the felo",
+      "header_source": "CAP:us-430.zip/json/0349-01.json",
+      "lookup_note": "",
+      "opinion_snippets": [
+        {
+          "author": "Mr. Justice Stevens",
+          "lead_snippet": "Mr. Justice Stevens\nannounced the judgment of the Court and delivered an opinion, in which Mr. Justice Stewart and Mr. Justice Powell joined.\nPetitioner was convicted of first-degree murder and sentenced to death. When the trial judge imposed the death sentence he stated that he was relying in part on information in a presentence investigation report. Portions of the report were not disclosed to counsel for the parties. Without reviewing the confidential portion of the presentence report, the Supreme Court of Florida, over the dissent of two justices, affirmed the death sentence. 313 So. 2d 67",
+          "type": "majority"
+        },
+        {
+          "author": "Mr. Justice White,",
+          "lead_snippet": "Mr. Justice White,\nconcurring in the judgment.\nIn Woodson v. North Carolina, 428 U. S. 280 (1976), the Court addressed the question whether the mandatory death penalty imposed under the statute involved in that case was consistent with the Eighth Amendment\u2019s prohibition against cruel and unusual punishments. The plurality opinion stated:\n\u201cThe issue, like that explored in Furman, involves the procedure employed by the State to select persons for the unique and irreversible penalty of death.\u201d Id., at 287. (Emphasis added.)\nIn holding that the failure to conduct the sort of post-trial sentencing ",
+          "type": "concurrence"
+        },
+        {
+          "author": "Mr. Justice Blackmun,",
+          "lead_snippet": "Mr. Justice Blackmun,\nconcurring in the judgment.\nGiven the judgments of the Court in Woodson v. North Carolina, 428 U. S. 280 (1976), and in Roberts v. Louisiana, 428 U. S. 325 (1976), each attained by a plurality opinion of Justices Stewart, Powell, and Stevens, in combination with respective concurrences in the judgment by Justices Brennan and Marshall, I concur in the judgment the Court reaches in the present case.\nSee also Proffitt v. Florida, 428 U. S. 242 (1976); Jurek v. Texas, 428 U. S. 262 (1976); and Gregg v. Georgia, 428 U. S. 153 (1976).",
+          "type": "concurrence"
+        },
+        {
+          "author": "Mr. Justice Brennan.",
+          "lead_snippet": "Mr. Justice Brennan.\nI agree for the reasons stated in the plurality opinion that the Due Process Clause of the Fourteenth Amendment is violated when a defendant facing a death sentence is not informed of the contents of a presentence investigation report made to the sentencing judge. However, I adhere to my view that the death penalty is in all circumstances cruel and unusual punishment prohibited by the Eighth and Fourteenth Amendments, Gregg v. Georgia, 428 U. S. 153, 227 (1976) (Brennan, J., dissenting). I therefore would vacate the death sentence, and I dissent from the Court\u2019s judgment i",
+          "type": "concurrence"
+        },
+        {
+          "author": "Mr. Justice Marshall",
+          "lead_snippet": "Mr. Justice Marshall\ndissenting.\nLast Term, this Court carefully scrutinized the Florida procedures for imposing the death penalty and concluded that there were sufficient safeguards to insure that the death sentence would not be \u201cwantonly\u201d and \u201cfreakishly\u201d imposed. Proffitt v. Florida, 428 U. S. 242 (1976). This case, however, belies that hope. While I continue to believe that the death penalty is unconstitutional in all circumstances, see Furman v. Georgia, 408 U. S. 238, 314 (1972) (Marshall, J., concurring); Gregg v. Georgia, 428 U. S. 153, 231 (1976) (Marshall, J., dissenting), and theref",
+          "type": "dissent"
+        },
+        {
+          "author": "Mr. Justice Rehnquist,",
+          "lead_snippet": "Mr. Justice Rehnquist,\ndissenting.\nHad I joined the plurality opinion in last Term\u2019s Woodson v. North Carolina, 428 U. S. 280 (1976), I would join the concurring opinion of my Brother White in this case. But if capital punishment is not cruel and unusual under the Eighth and Fourteenth Amendments, as the Court held in that case, the use of particular sentencing procedures, never previously held unfair under the Due Process Clause, in a case where the death sentence is imposed cannot convert that sentence into a cruel and unusual punishment. The prohibition of the Eighth Amendment relates to th",
+          "type": "dissent"
+        }
+      ],
+      "primary_cap_weight": 2.0,
+      "primary_cap_weight_exact": "2",
+      "rank": 17,
+      "sctCite": "97 S. Ct. 1197",
+      "term": "1976",
+      "usCite": "430 U.S. 349"
+    },
+    {
+      "P_primary_D": [
+        3,
+        1
+      ],
+      "P_primary_S": [
+        4,
+        1
+      ],
+      "P_primary_regime": "B",
+      "P_primary_sub_regime": "B",
+      "caseId": "2002-080",
+      "caseName": "GREEN TREE FINANCIAL CORP., NKA CONSECO FINANCE CORP. v. LYNN W. BAZZLE et al., IN A REPRESENTATIVE CAPACITY ON BEHALF OF A CLASS AND FOR ALL OTHERS SIMILARLY SITUATED, et al.",
+      "dateDecision": "6/23/2003",
+      "docket": "02-634",
+      "header_excerpt": "GREEN TREE FINANCIAL CORP., nka CONSECO FINANCE CORP. v. BAZZLE et al., in a representative capacity on behalf of a class and for all others similarly situated, et al. No. 02-634. Argued April 22, 2003 Decided June 23, 2003 Breyer, J., announced the judgment of the Court and delivered an opinion, in which Scalia, Souter, and Ginsburg, JJ., joined. Stevens, J., filed an opinion concurring in the judgment and dissenting in part, post, p. 454. Rehnquist, C. J., filed a dissenting opinion, in which O\u2019Connor and Kennedy, JJ., joined, post, p. 455. Thomas, J., filed a dissenting opinion, post, p. 460. Carter G. Phillips argued the cause for petitioner. With him on the briefs were Paul J. Zidlicky, Alan S. Kaplinsky, Mark J. Levin, Wilburn Brewer, Jr., Robert C. Byrd, and Herbert W. Hamilton. Cornelia T. L. Pillard argued the cause for respondents. With her on the brief were Mary Leigh Arnold, Steven W. Hamm, Bradford P. Simpson, B. Randall Dong, T. Alexander Beard, Charles L. Dibble, and Charles Richard Kelly. Briefs of amici curiae urging reversal were filed for the American Bankers Association et al. by Louis R. Cohen, Christopher R. Lipsett, Eric J. Mogilnicki, and Michael D. Leffel; for the Chamber of Commerce of the United States by Evan M. Tager, Miriam R. Nemetz, Jeffrey W. Sarles, and Robin S. Conrad; for the National Council of Chain Restaurants by Robert P. Floyd III; for DirectTV, Inc., by Christopher Landau and Dale H. Oliver; for the Equal Employment Advisory Council by Ann Elizabeth Reesman and Rae T. Vann; for the New England Legal Foundation et al. by Christopher M. Mason and Michael E. Malamut; and for the Washington Legal Foundation by Daniel J. Popeo and Richard A Samp. Briefs of amici curiae urging affirmance were filed for the AARP by Stacy J. Canan, Michael R. Schuster, Deborah M. Zuckerman, Nina Simon, and Jean Constantine-Davis; for Law Professors by David S. Schwartz, Richard M. Alderman, Robert Belton, Dwight Golann, Catherine Fisk, Peter Linzer, Jeffrey W. Stempel, Clyde W. Summers, Katherine Van Wezel Stone, and Gerald J. Tkain; for the Lawyers\u2019 Committee for Civil Rights Under Law et al. by Richard T. Seymour, Paul W. Mollica, Gary T. Johnson, Stuart Meiklejohn, Norman Redlich, Barbara R. Arn-wine, Thomas J. Henderson, Dennis C. Hayes, Vincent A Eng, Elaine R. Jones, Norman J. Chachkin, Robert H. Stroup, Judith L. Lichtman, and Jocelyn C. Frye; and for Trial Lawyers for Public Justice by F. Paul Bland, Jr. Justice Breyer announced the judgment of the Court and delivered an opinion, in which Justice Scalia, Justice Souter, and Justice Ginsburg join. This case concerns contracts between a commercial lender and its customers, each of which contains a clause providing for arbitration of all contract-related disputes. The Supreme Court of South Carolina held (1) that the arbitration clauses are silent as to whether arbitration might take the form of class arbitration, and (2) that, in that circumstance, South Carolina law interprets the contracts as permitting class arbitration. 351 S. C. 244, 569 S. E. 2d 349 (2002). We granted certiorari to determine whether this holding is consistent with the Federal Arbitration Act, 9 U. S. C. \u00a7 1 et seq. We are faced at the outset with a problem concerning the contracts\u2019 silence. Are the contracts in fact silent, or do they forbid class arbitration as petitioner Green Tree Financial Corp. contends? Given the South Carolina Supreme Court\u2019s holding, it is important to resolve that q",
+      "header_source": "CAP:us-539.zip/json/0444-01.json",
+      "lookup_note": "",
+      "opinion_snippets": [
+        {
+          "author": "Justice Breyer",
+          "lead_snippet": "Justice Breyer\nannounced the judgment of the Court and delivered an opinion, in which Justice Scalia, Justice Souter, and Justice Ginsburg join.\nThis case concerns contracts between a commercial lender and its customers, each of which contains a clause providing for arbitration of all contract-related disputes. The Supreme Court of South Carolina held (1) that the arbitration clauses are silent as to whether arbitration might take the form of class arbitration, and (2) that, in that circumstance, South Carolina law interprets the contracts as permitting class arbitration. 351 S. C. 244, 569 S.",
+          "type": "majority"
+        },
+        {
+          "author": "Justice Stevens,",
+          "lead_snippet": "Justice Stevens,\nconcurring in the judgment and dissenting in part.\nThe parties agreed that South Carolina law would govern their arbitration agreement. The Supreme Court of South Carolina has held as a matter of state law that class-action arbitrations are permissible if not prohibited by the applicable arbitration agreement, and that the agreement between these parties is silent on the issue. 351 S. C. 244, 262-266, 569 S. E. 2d 349, 359-360 (2002). There is nothing in the Federal Arbitration Act that precludes either of these determinations by the Supreme Court of South Carolina. See Volt I",
+          "type": "concurring-in-part-and-dissenting-in-part"
+        },
+        {
+          "author": "Chief Justice Rehnquist,",
+          "lead_snippet": "Chief Justice Rehnquist,\nwith whom Justice O\u2019Con-nor and Justice Kennedy join, dissenting.\nThe parties entered into contracts with an arbitration clause that is governed by the Federal Arbitration Act (FAA), 9 U. S. C. \u00a7 1 et seq. The Supreme Court of South Carolina held that arbitration under the contracts could proceed as a class action even though the contracts do not by their terms permit class-action arbitration. The plurality now vacates that judgment and remands the case for the arbitrator to make this determination. I would reverse because this determination is one for the courts, not ",
+          "type": "dissent"
+        },
+        {
+          "author": "Justice Thomas,",
+          "lead_snippet": "Justice Thomas,\ndissenting.\nI continue to believe that the Federal Arbitration Act (FAA), 9 U. S. C. \u00a7 1 et seq., does not apply to proceedings in state courts. Allied-Bruce Terminix Cos. v. Dobson, 513 U. S. 265, 285-297 (1995) (Thomas, J., dissenting). See also Doctor\u2019s Associates, Inc. v. Casarotto, 517 U. S. 681, 689 (1996) (Thomas, J., dissenting). For that reason, the FAA cannot be a ground for pre-empting a state court\u2019s interpretation of a private arbitration agreement. Accordingly, I would leave undisturbed the judgment of the Supreme Court of South Carolina.",
+          "type": "dissent"
+        }
+      ],
+      "primary_cap_weight": 2.0,
+      "primary_cap_weight_exact": "2",
+      "rank": 18,
+      "sctCite": "123 S. Ct. 2402",
+      "term": "2002",
+      "usCite": "539 U.S. 444"
+    },
+    {
+      "P_primary_D": [
+        2,
+        1
+      ],
+      "P_primary_S": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "P_primary_regime": "C",
+      "P_primary_sub_regime": "C1",
+      "caseId": "2005-081",
+      "caseName": "NEIL RANDALL, et al. v. WILLIAM H. SORRELL et al.",
+      "dateDecision": "6/26/2006",
+      "docket": "04-1528",
+      "header_excerpt": "RANDALL et al. v. SORRELL et al. CERTIORARI TO THE UNITED STATES COURT OF APPEALS FOR THE SECOND CIRCUIT No. 04-1528. Argued February 28, 2006 Decided June 26, 2006 James Bopp, Jr., argued the cause for petitioners in Nos. 04-1528 and 04-1530. On the briefs for petitioners in No. 04-1528 were Peter F. Langrock, Mitchell L. Pearl, Mark J. Lopez, Steven R. Shapiro, and Joel M. Gora. Mr. Bopp filed briefs for the Vermont Republican State Committee et al., petitioners in No. 04-1530. William H. Sorrell, Attorney General of Vermont, pro se, argued the cause for respondents in Nos. 04-1528 and 04-1530 and cross-petitioners in No. 04-1697. With him on the brief were Timothy B. Tomasi, Eve Jacobs-Carnahan, and Bridget C. Asay, Assistant Attorneys General, and Carter G. Phillips. Brenda Wright argued the cause for respondents/cross-petitioners Vermont Public Interest Research Group et al. With her on the brief were Lisa J. Danetz, John C. Bonifaz, Thomas C. Goldstein, and Scott P. Lewis. Together with No. 04-1530, Vermont Republican State Committee et al. v. Sorrell et al., and No. 04-1697, Sorrell et al. v. Randall et al., also on certiorari to the same court. A brief of amicus curiae urging reversal in No. 04-1528 was filed for the American Federation of Labor and Congress of Industrial Organizations by Jonathan P. Hiatt, Laurence E. Gold, and Michael B. Trister. Briefs of amici curiae urging affirmance were filed for Heidi Behrens-Benediet by Scott N. Auby in No. 04-1528; and for Senator John F. Reed by Donald B. Verrilli, Jr., in Nos. 04-1528 and 04-1530. Briefs of amici curiae were filed in all cases for the State of Connecticut et al. by Richard Blumenthal, Attorney General of Connecticut, and Jane R. Rosenberg, Assistant Attorney General, and by the Attorneys General for their respective States as follows: Terry Goddard of Arizona, Mike Beebe of Arkansas, Bill Lockyer of California, Lisa Madigan of Illinois, Tom Miller of Iowa, Gregory D. Stumbo of Kentucky, J. Joseph Curran, Jr., of Maryland, Mike Hatch of Minnesota, Jim Hood of Mississippi, Jeremiah W. (Jay) Nixon of Missouri, Mike McGrath of Montana, Patricia A. Madrid of New Mexico, Eliot Spitzer of New York, W. A. Drew Edmond-son of Oklahoma, Patrick Lynch of Rhode Island, Peggy A. Lautenschlager of Wisconsin, and Patrick J. Crank of Wyoming; for the Secretary of State of New Hampshire et al. by Philip Allen Lacovara, Charles A. Rothfeld, and Daniel T. Brown; for the Center for Competitive Politics et al. by Erik S. Jaffe; for the Center for Democracy and Election Management at American University by llann M. Maazel; for the Democratic National Committee by Joseph E. Sandler; for the Equal Justice Society et al. by Martin R. Glick; for the Republican National Committee by Bobby R. Burchfield, M. Miller Baker, and Thomas J. Josefiak; for ReelaimDemocraey.org by Daniel J. H. Greenwood; for TheRestofUs.org et al. by Douglas R. M. Nazarian, Patricia A. Braman, and Martha M. Tierney; for Current and Former State Court Justices and Judges by Deborah Goldberg; for Bill Bradley et al. by Mark C. Alexander, John J. Gibbons, and Lawrence S. Lustberg; for Norman Dorsen et al. by Burt Neuborne and Mr. Dorsen, pro se; for Senator John McCain et al. by Seth P. Waxman, Roger M. Witten, Randolph D. Moss, Bradley S. Phillips, Donald J. Simon, Alan Morrison, J. Gerald Hebert, Trevor Potter, Paul Ryan, Charles G. Curtis, Jr., Fred Wertheimer, and Scott L. Nelson; and for Senator Mitch McConnell by Theo",
+      "header_source": "CAP:us-548.zip/json/0230-01.json",
+      "lookup_note": "",
+      "opinion_snippets": [
+        {
+          "author": "Justice Breyer",
+          "lead_snippet": "Justice Breyer\nannounced the judgment of the Court and delivered an opinion, in which The Chief Justice joins, and in which Justice Alito joins except as to Parts II-B-1 and II-B-2.\nWe here consider the constitutionality of a Vermont campaign finance statute that limits both (1) the amounts that candidates for state office may spend on their campaigns (expenditure limitations) and (2) the amounts that individuals, organizations, and political parties may contribute to those campaigns (contribution limitations). Vt. Stat. Ann., Tit. 17, \u00a7 2801 et seq. (2002). We hold that both sets of limitatio",
+          "type": "majority"
+        },
+        {
+          "author": "Justice Alito,",
+          "lead_snippet": "Justice Alito,\nconcurring in part and concurring in the judgment.\nI concur in the judgment and join in Justice Breyer\u2019s opinion except for Parts II-B-1 and II-B-2. Contrary to the suggestion of those sections, respondents\u2019 primary defense of Vermont\u2019s expenditure limits is that those limits are consistent with Buckley v. Valeo, 424 U. S. 1 (1976) (per curiam). See Brief for Respondent/Cross-Petitioner William H. Sorrell et al. 15-28 (hereinafter Sorrell Brief); Brief for Respondent/Cross-Petitioner Vermont Public Interest Research Group et al. 5-36 (hereinafter VPIRG Brief). Only as a backup a",
+          "type": "concurrence"
+        },
+        {
+          "author": "Justice Kennedy,",
+          "lead_snippet": "Justice Kennedy,\nconcurring in the judgment.\nThe Court decides the constitutionality of the limitations Vermont places on campaign expenditures and contributions. I agree that both limitations violate the First Amendment.\nAs the plurality notes, our cases hold that expenditure limitations \u201cplace substantial and direct restrictions on the ability of candidates, citizens, and associations to engage in protected political expression, restrictions that the First Amendment cannot tolerate.\u201d Buckley v. Valeo, 424 U. S. 1, 58-59 (1976) (per curiam); see also Colorado Republican Federal Campaign Comm.",
+          "type": "concurrence"
+        },
+        {
+          "author": "Justice Stevens,",
+          "lead_snippet": "Justice Stevens,\ndissenting.\nJustice Breyer and Justice Souter debate whether the per curiam decision in Buckley v. Valeo, 424 U. S. 1 (1976), forecloses any constitutional limitations on candidate expenditures. This is plainly an issue on which reasonable minds can disagree. The Buckley Court never explicitly addressed whether the pernicious effects of endless fundraising can serve as a compelling state interest that justifies expenditure limits, post, at 282 (Souter, J., dissenting), yet its silence, in light of the record before it, suggests that it implicitly treated this proposed interest",
+          "type": "dissent"
+        }
+      ],
+      "primary_cap_weight": 2.0,
+      "primary_cap_weight_exact": "2",
+      "rank": 19,
+      "sctCite": "126 S. Ct. 2479",
+      "term": "2005",
+      "usCite": "548 U.S. 230"
+    },
+    {
+      "P_primary_D": [
+        2,
+        1
+      ],
+      "P_primary_S": [
+        3,
+        2
+      ],
+      "P_primary_regime": "D",
+      "P_primary_sub_regime": "D2",
+      "caseId": "1975-158",
+      "caseName": "ELROD, SHERIFF, et al. v. BURNS et al.",
+      "dateDecision": "6/25/1976",
+      "docket": "74-1520",
+      "header_excerpt": "ELROD, SHERIFF, et al. v. BURNS et al. No. 74-1520. Argued April 19, 1976 Decided June 28, 1976 Brennan, J., announced the judgment of the Court and delivered an opinion, in which White and Marshall, JJ., joined. Stewart, J., filed an opinion concurring in the judgment, in which Blackmun, J., joined, post, p. 374. Burger, C. J., filed a dissenting opinion, post, p. 375. Powell, J., filed a dissenting opinion, in which Burger, C. J., and Rehnquist, J., joined, post, p. 376. Stevens, J., took no part in the consideration or decision of the case. Thomas A. For an argued the cause for petitioners. With him on the briefs were Bernard Carey, Paul P. Biebel, Jr., Raymond F. Simon, and Robert E. Wiss. John C. Tucker argued the cause for respondents. With him on the brief was David Goldberger. Briefs of amici curiae urging affirmance were filed by C. Richard Johnson for the Independent Voters of Illinois et al.; and by Joseph L. Rauh, Jr., John Silard, and Alan B. Morrison for Public Citizen. Mr. Justice Brennan announced the judgment of the Court and delivered an opinion in which Mr. Justice White and Mr. Justice Marshall joined. This case presents the question whether public employees who allege that they were discharged or threatened with discharge solely because of their partisan political affiliation or nonaffiliation state a claim for deprivation of constitutional rights secured by the First and Fourteenth Amendments. I Respondents brought this- suit in the United States District Court for the Northern District of Illinois against petitioners, Richard J. Elrod, Richard J. Daley, the Democratic Organization of Cook County, and the Democratic County Central Committee of Cook County. Their complaint alleged that they were discharged or threatened with discharge solely for the reason that they were not affiliated with or sponsored by the Democratic Party. They sought declaratory, injunctive, and other relief for violations of the First and Fourteenth Amendments and 42 U. S. C. \u00a7\u00a7 1983, 1985, 1986, 1988. Finding that the respondents failed to make an adequate showing of irreparable injury, the District Court denied their motion for a preliminary injunction and ultimately dismissed their complaint for failure to state a claim upon which relief could be granted. The United States Court of Appeals for the Seventh Circuit, relying on Illinois State Employees Union v. Lewis, 473 F. 2d 561 (CA7 1972), reversed and remanded, holding that respondents\u2019 complaint stated a legally cognizable claim. The Court of Appeals instructed the District Court to enter appropriate preliminary injunctive relief. 509 F. 2d 1133 (1975). We granted certiorari. 423 U. S. 821. We affirm. II In December 1970, the Sheriff of Cook County, a Republican, was replaced by Richard Elrod, a Democrat. At that time, respondents, all Republicans, were employees of the Cook County Sheriff\u2019s Office. They were non-civil-service employees and, therefore, not covered by any statute, ordinance, or regulation protecting them from arbitrary discharge. One respondent, John Bums, was Chief Deputy of the Process Division and supervised all departments of the Sheriff\u2019s Office working on the seventh floor of the building housing that office. Frank Yargas was a bailiff and security guard at the Juvenile Court of Cook County. Fred L. Buckley was employed as a process server in the office. Joseph Dennard was an employee in the office. It has been the practice of the Sheriff of Cook County, when he as",
+      "header_source": "CAP:us-427.zip/json/0347-01.json",
+      "lookup_note": "",
+      "opinion_snippets": [
+        {
+          "author": "Mr. Justice Brennan",
+          "lead_snippet": "Mr. Justice Brennan\nannounced the judgment of the Court and delivered an opinion in which Mr. Justice White and Mr. Justice Marshall joined.\nThis case presents the question whether public employees who allege that they were discharged or threatened with discharge solely because of their partisan political affiliation or nonaffiliation state a claim for deprivation of constitutional rights secured by the First and Fourteenth Amendments.\nI\nRespondents brought this- suit in the United States District Court for the Northern District of Illinois against petitioners, Richard J. Elrod, Richard J. Dal",
+          "type": "majority"
+        },
+        {
+          "author": "Mr. Justice Stewart,",
+          "lead_snippet": "Mr. Justice Stewart,\nwith whom Mr. Justice Black-mun joins, concurring in the judgment.\nAlthough I cannot join the plurality\u2019s wide-ranging opinion, I can and do concur in its judgment.\nThis case does not require us to consider the broad contours of the so-called patronage system, with all its variations and permutations. In particular, it does not require us to consider the constitutional validity of a system that confines the hiring of some governmental employees to those of a particular political party, and I would intimate no views whatever on that question.\nThe single substantive question",
+          "type": "concurrence"
+        },
+        {
+          "author": "Mr. Chief Justice Burger,",
+          "lead_snippet": "Mr. Chief Justice Burger,\ndissenting.\nThe Court\u2019s decision today represents a significant intrusion into the area of legislative and policy concerns \u2014 the sort of intrusion Mr. Justice Brennan has recently protested in other contexts. I therefore join Mr. Justice Powell\u2019s dissenting opinion, and add a few words simply to emphasize an aspect that seems particularly important to me.\nThe Illinois Legislature has pointedly decided that roughly half of the Sheriff\u2019s staff shall be made up of tenured career personnel and the balance left exclusively to the choice of the elected head of the departmen",
+          "type": "dissent"
+        },
+        {
+          "author": "Mr. Justice Powell,",
+          "lead_snippet": "Mr. Justice Powell,\nwith whom The Chief Justice and Mr. Justice Rehnquist join, dissenting.\nThe Court holds unconstitutional a practice as old as the Republic, a practice which has contributed significantly to the democratization of American politics. This decision is urged on us in the name of First Amendment rights, but in my view the judgment neither is constitutionally required nor serves the interest of a representative democracy. It also may well disserve \u2014 rather than promote \u2014 core values of the First Amendment. I therefore dissent.\nI\nThe Cook County Sheriff's Office employs approximat",
+          "type": "dissent"
+        }
+      ],
+      "primary_cap_weight": 1.5,
+      "primary_cap_weight_exact": "3/2",
+      "rank": 20,
+      "sctCite": "96 S. Ct. 2673",
+      "term": "1975",
+      "usCite": "427 U.S. 347"
+    },
+    {
+      "P_primary_D": [
+        1
+      ],
+      "P_primary_S": [
+        4,
+        1,
+        1,
+        1
+      ],
+      "P_primary_regime": "C",
+      "P_primary_sub_regime": "C1",
+      "caseId": "1977-153",
+      "caseName": "LOCKETT v. OHIO",
+      "dateDecision": "7/3/1978",
+      "docket": "76-6997",
+      "header_excerpt": "LOCKETT v. OHIO No. 76-6997. Argued January 17, 1978 Decided July 3, 1978 Burger, C. J., announced the Court\u2019s judgment and delivered an opinion of the Court with respect to Parts I and II, in which Stewart, White, BlackmuN, Powell, Rehnquist, and Stevens, JJ., joined, and an opinion with respect to Part III, in which Stewart, Powell, and Stevens, JJ., joined. Blackmun, J., filed an opinion concurring in part and concurring in the judgment, post, p. 613. Marshall, J., filed an opinion concurring in the judgment, post, p. 619. White, J., filed an opinion concurring in part, concurring in the judgment, and dissenting in part, post, p. 621. Rehnquist, J., filed an opinion concurring in part and dissenting in part, post, p. 628. Brennan, J., took no part in the consideration or decision of the case. Anthony G. Amsterdam argued the cause for petitioner. With him on the brief were Max Kravitz, Jack Greenberg, James M. Nabrit III, Joel Berger, David E. Kendall, and Peggy C. Davis. Carl M. Layman III argued the cause for respondent. With him on the brief were Stephan M. Gabalac and James A. Rudgers. Mr. Chief Justice Burger delivered the opinion of the Court with respect to the constitutionality of petitioner\u2019s conviction (Parts I and II), together with an opinion (Part III), in which Mr. Justice Stewart, Mr. Justice Powell, and Mr. Justice Stevens joined, on the constitutionality of the statute under which petitioner was sentenced to death, and announced the judgment of the Court. We granted certiorari in this case to consider, among other questions, whether Ohio violated the Eighth and Fourteenth Amendments by sentencing Sandra Lockett to death pursuant to a statute that narrowly limits the sentencer\u2019s discretion to consider the circumstances of the crime and the record and character of the offender as mitigating factors. I Lockett was charged with aggravated murder with the aggravating specifications (1) that the murder was \u201ccommitted for the purpose of escaping detection, apprehension, trial, or punishment\u201d for aggravated robbery, and (2) that the murder was \u201ccommitted while . . . committing, attempting to commit, or fleeing immediately after committing or attempting to commit . . . aggravated robbery.\u201d That offense was punishable by death in Ohio. See Ohio Rev. Code Ann. \u00a7\u00a7 2929.03, 2929.04 (1975). She was also charged with aggravated robbery. The State\u2019s case against her depended largely upon the testimony of a coparticipant, one A1 Parker, who gave the following account of her participation in the robbery and murder. Lockett became acquainted with Parker and Nathan Earl Dew while she and a friend, Joanne Baxter, were in New Jersey. Parker and Dew then accompanied Lockett, Baxter, and Lockett\u2019s brother back to Akron, Ohio, Lockett\u2019s hometown. After they arrived in Akron, Parker and Dew needed money for the trip back to New Jersey. Dew suggested that he pawn his ring. Lockett overheard his suggestion, but felt that the ring was too beautiful to pawn, and suggested instead that they could get some money by robbing a grocery store and a furniture store in the area. She warned that the grocery store\u2019s operator was a \u201cbig guy\u201d who carried a \u201c45\u201d and that they would have \u201cto get him real quick.\u201d She also volunteered to get a gun from her father\u2019s basement to aid in carrying out the robberies, but by that time, the two stores had closed and it was too late to proceed with the plan to rob them. Someone, apparently Lockett\u2019s brother, suggested a p",
+      "header_source": "CAP:us-438.zip/json/0586-01.json",
+      "lookup_note": "",
+      "opinion_snippets": [
+        {
+          "author": "Mr. Chief Justice Burger",
+          "lead_snippet": "Mr. Chief Justice Burger\ndelivered the opinion of the Court with respect to the constitutionality of petitioner\u2019s conviction (Parts I and II), together with an opinion (Part III), in which Mr. Justice Stewart, Mr. Justice Powell, and Mr. Justice Stevens joined, on the constitutionality of the statute under which petitioner was sentenced to death, and announced the judgment of the Court.\nWe granted certiorari in this case to consider, among other questions, whether Ohio violated the Eighth and Fourteenth Amendments by sentencing Sandra Lockett to death pursuant to a statute that narrowly limits",
+          "type": "majority"
+        },
+        {
+          "author": "Mr. Justice BlackmuN,",
+          "lead_snippet": "Mr. Justice BlackmuN,\nconcurring in part and concurring in the judgment.\nI join the Court\u2019s judgment, but only Parts I and II of its opinion. I, too, would reverse the judgment of the Supreme Court of Ohio insofar as it upheld the imposition of the death penalty on petitioner Sandra Lockett, but I would do so for a reason more limited than that which the plurality espouses, and for an additional reason not relied upon by the plurality.\nI\nThe first reason is that, in my view, the Ohio judgment in this case improperly provided the death sentence for a defendant who only aided and abetted a murde",
+          "type": "concurrence"
+        },
+        {
+          "author": "Mr. Justice Marshall,",
+          "lead_snippet": "Mr. Justice Marshall,\nconcurring in the judgment.\nI continue to adhere to my view that the death penalty is, under all circumstances, a cruel and unusual punishment prohibited by the Eighth Amendment. See Furman v. Georgia, 408 U. S. 238, 314 \u2014 374 (1972) (Marshall, J., concurring); Gregg v. Georgia, 428 U. S. 153, 231-241 (1976) (Marshall, J., dissenting). The cases that have come to this Cburt since its 1976 decisions permitting imposition of the death penalty have only persuaded me further of that conclusion. See, e. g., Gardner v. Florida, 430 U. S. 349, 365 (1977) (Marshall, J., dissentin",
+          "type": "concurrence"
+        },
+        {
+          "author": "Mr. Justice White.,",
+          "lead_snippet": "Mr. Justice White.,\nconcurring in part, dissenting in part, and concurring in the judgments of the Court.\nI concur in Parts I and II of the Court\u2019s opinion in Lockett v. Ohio, and Part I of the Court\u2019s opinion in Bell v. Ohio, post, p. 637 and in the judgments. I cannot, however, agree with Part III of the plurality opinion in Lockett and Part II of the plurality opinion in Bell and to that extent respectfully dissent.\nI\nThe Court has now completed its about-face since Furman v. Georgia, 408 U. S. 238 (1972). Furman held that as a result of permitting the sentencer to exercise unfettered discr",
+          "type": "concurring-in-part-and-dissenting-in-part"
+        },
+        {
+          "author": "Mb. Justice Rehnquist,",
+          "lead_snippet": "Mb. Justice Rehnquist,\nconcurring in part and dissenting in part.\nI join Parts I and II of The Chief Justice's opinion for the Court, but am unable to join Part III of his opinion or in the judgment of reversal.\nI\nWhether out of a sense of judicial responsibility or a less altruistic sense of futility, there are undoubtedly circumstances which require a Member of this Court \u201cto bow to the authority\u201d of an earlier case despite his \u201coriginal and continuing belief that the decision was constitutionally wrong.\u201d Burns v. Richardson, 384 U. S. 73, 98 (1966) (Harlan, J., concurring in result). See al",
+          "type": "concurring-in-part-and-dissenting-in-part"
+        }
+      ],
+      "primary_cap_weight": 1.5,
+      "primary_cap_weight_exact": "3/2",
+      "rank": 21,
+      "sctCite": "98 S. Ct. 2954",
+      "term": "1977",
+      "usCite": "438 U.S. 586"
+    },
+    {
+      "P_primary_D": [
+        3,
+        1
+      ],
+      "P_primary_S": [
+        4,
+        1
+      ],
+      "P_primary_regime": "B",
+      "P_primary_sub_regime": "B",
+      "caseId": "1985-136",
+      "caseName": "CITY OF RIVERSIDE et al. v. RIVERA et al.",
+      "dateDecision": "6/27/1986",
+      "docket": "85-224",
+      "header_excerpt": "CITY OF RIVERSIDE et al. v. RIVERA et al. No. 85-224. Argued March 31, 1986 Decided June 27, 1986 Brennan, J., announced the judgment of the Court and delivered an opinion, in which Marshall, Blackmun, and Stevens, JJ., joined. Powell, J., filed an opinion concurring in the judgment, post, p. 581. Burger, C. J., filed a dissenting opinion, post, p. 587. Rehnquist, J., filed a dissenting opinion, in which Burger, C. J., and White and O\u2019Con-nor, JJ., joined, post, p. 588. Jonathan Kotler argued the cause and filed briefs for petitioners. Gerald P. Lopez argued the cause and filed a brief for respondents. Briefs of amici curiae urging reversal were filed for the United States by Solicitor General Fried, Assistant Attorney General Willard, Deputy Solicitor General Geller, William Ranter, and Michael Jay Singer; for Americans for Effective Law Enforcement, Inc., et al. by Jack E. Yelverton, David Crump, Daniel B. Hales, Fred E. Inbau, Wayne W. Schmidt, and James P. Manak; for Concerned Women for American Education and Legal Defense Foundation by Michael P. Farris and Jordan W. Lorence; for the Equal Employment Advisory Council by Robert E. Williams, Douglas S. McDowell, and Thomas R. Bagby; and for Congressman Thomas J. Bliley, Jr., et al. by Daniel J. Popeo and George C. Smith. Briefs of amici curiae urging affirmance were filed for Lambda Legal Defense and Education Fund, Inc., et al. by Abby R. Rubenfeld; and for the NAACP Legal Defense and Educational Fund, Inc., by Julius LeVonne Chambers and Charles Stephen Ralston. Paul M. Smith and Joseph N. Onek filed a brief for the Washington Council of Lawyers et al. as amici curiae. Justice Brennan announced the judgment of the Court and delivered an opinion in which Justice Marshall, Justice Blackmun, and Justice Stevens join. The issue presented in this case is whether an award of attorney\u2019s fees under 42 U. S. C. \u00a7 1988 is per se \u201cunreasonable\u201d within the meaning of the statute if it exceeds the amount of damages recovered by the plaintiff in the underlying civil rights action. I Respondents, eight Chicano individuals, attended a party on the evening of August 1, 1975, at the Riverside, California, home of respondents Santos and Jennie Rivera. A large number of unidentified police officers, acting without a warrant, broke up the party using tear gas and, as found by the District Court, \u201cunnecessary physical force.\u201d Many of the guests, including four of the respondents, were arrested. The District Court later found that \u201c[t]he party was not creating a disturbance in the community at the time of the break-in.\u201d App. 188. Criminal charges against the arrest-ees were ultimately dismissed for lack of probable cause. On June 4,1976, respondents sued the city of Riverside, its Chief of Police, and 30 individual police officers under 42 U. S. C. \u00a7\u00a7 1981, 1983, 1985(3), and 1986 for allegedly violating their First, Fourth, and Fourteenth Amendment rights. The complaint, which also alleged numerous state-law claims, sought damages and declaratory and injunctive relief. On August 5, 1977, 23 of the individual police officers moved for summary judgment; the District Court granted summary judgment in favor of 17 of these officers. The case against the remaining defendants proceeded to trial in September 1980. The jury returned a total of 37 individual verdicts in favor of the respondents and against the city and five individual officers, finding 11 violations of \u00a7 1983, 4 instances of false arrest and impr",
+      "header_source": "CAP:us-477.zip/json/0561-01.json",
+      "lookup_note": "",
+      "opinion_snippets": [
+        {
+          "author": "Justice Brennan",
+          "lead_snippet": "Justice Brennan\nannounced the judgment of the Court and delivered an opinion in which Justice Marshall, Justice Blackmun, and Justice Stevens join.\nThe issue presented in this case is whether an award of attorney\u2019s fees under 42 U. S. C. \u00a7 1988 is per se \u201cunreasonable\u201d within the meaning of the statute if it exceeds the amount of damages recovered by the plaintiff in the underlying civil rights action.\nI\nRespondents, eight Chicano individuals, attended a party on the evening of August 1, 1975, at the Riverside, California, home of respondents Santos and Jennie Rivera. A large number of unident",
+          "type": "majority"
+        },
+        {
+          "author": "Justice Powell,",
+          "lead_snippet": "Justice Powell,\nconcurring in the judgment.\nI join only the Court\u2019s judgment. The plurality opinion reads our decision in Hensley v. Eckerhart, 461 U. S. 424 (1983), more expansively than I would, and more expansively than is necessary to decide this case. For me affirmance\u2014 quite simply \u2014 is required by the District Court\u2019s detailed findings of fact, which were approved by the Court of Appeals. On its face, the fee award seems unreasonable. But I find no basis for this Court to reject the findings made and approved by the courts below.\nI\nBecause the history of the case is relevant to my views",
+          "type": "concurrence"
+        },
+        {
+          "author": "Chief Justice Burger,",
+          "lead_snippet": "Chief Justice Burger,\ndissenting.\nI join Justice Rehnquist\u2019s dissenting opinion. I write only to add that it would be difficult to find a better example of legal nonsense than the fixing of attorney\u2019s fees by a judge at $245,456.25 for the recovery of $33,350 damages.\nThe two attorneys receiving this nearly quarter-million-dollar fee graduated from law school in 1973 and 1974; they brought this action in 1975, which resulted in the $33,350 jury award in 1980. Their total professional experience when this litigation began consisted of Gerald Lopez\u2019 1-year service as a law clerk to a judge and R",
+          "type": "dissent"
+        },
+        {
+          "author": "Justice Rehnquist,",
+          "lead_snippet": "Justice Rehnquist,\nwith whom The Chief Justice, Justice White, and Justice O\u2019Connor join, dissenting.\nIn Hensley v. Eckerhart, 461 U. S. 424, 433 (1983), our leading case dealing with attorney\u2019s fees awarded pursuant to 42 U. S. C. \u00a7 1988, we said that \u201c[t]he most useful starting point for determining the amount of a reasonable fee is the number of hours reasonably expended on the litigation multiplied by a reasonable hourly rate.\u201d As if we had foreseen the case now before us, we went on to emphasize that \u201c[t]he district court. . . should exclude from this initial fee calculation hours that we",
+          "type": "dissent"
+        }
+      ],
+      "primary_cap_weight": 1.5,
+      "primary_cap_weight_exact": "3/2",
+      "rank": 22,
+      "sctCite": "106 S. Ct. 2686",
+      "term": "1985",
+      "usCite": "477 U.S. 561"
+    }
+  ],
+  "k": 20
+}

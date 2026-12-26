@@ -1,0 +1,4079 @@
+{
+  "tier1_synthetic_S01_S06": [
+    {
+      "D": [
+        4
+      ],
+      "FullVotes3": {
+        "status": "certified",
+        "value": "deny"
+      },
+      "MarksSubset": {
+        "outer": "eval",
+        "result": {
+          "status": "certified",
+          "value": "deny"
+        }
+      },
+      "PlainRefusal": {
+        "status": "certified",
+        "value": "deny"
+      },
+      "S": [
+        4,
+        1
+      ],
+      "Sep_Votes_Marks": {
+        "status": "forcedAgree"
+      },
+      "Sep_Votes_Plain": {
+        "status": "forcedAgree"
+      },
+      "Sep_Votes_Shared": {
+        "status": "forcedDisagree"
+      },
+      "SharedAgreement": {
+        "status": "certified",
+        "value": "open"
+      },
+      "description": "Audit opinions.py #1 (Regime A monotone)",
+      "id": "S01a",
+      "incMin_Votes": [
+        []
+      ],
+      "minRes_Marks": [
+        []
+      ],
+      "minRes_Plain": [
+        []
+      ],
+      "minRes_Shared": [
+        []
+      ],
+      "minRes_Votes": [
+        []
+      ],
+      "mode": "monotoneFarEnd",
+      "n_consistent": 1,
+      "q": 5,
+      "rho": [
+        "G",
+        "D",
+        "D"
+      ],
+      "table_verified_cert": [
+        "certifiedNested",
+        1
+      ],
+      "witness": "S01"
+    },
+    {
+      "D": [
+        4
+      ],
+      "FullVotes3": {
+        "status": "certified",
+        "value": "deny"
+      },
+      "MarksSubset": {
+        "outer": "eval",
+        "result": {
+          "status": "certified",
+          "value": "deny"
+        }
+      },
+      "PlainRefusal": {
+        "status": "certified",
+        "value": "deny"
+      },
+      "S": [
+        4,
+        1
+      ],
+      "Sep_Votes_Marks": {
+        "status": "forcedAgree"
+      },
+      "Sep_Votes_Plain": {
+        "status": "forcedAgree"
+      },
+      "Sep_Votes_Shared": {
+        "status": "forcedDisagree"
+      },
+      "SharedAgreement": {
+        "status": "certified",
+        "value": "open"
+      },
+      "description": "Audit opinions.py #1 (Regime A monotone)",
+      "id": "S01b",
+      "incMin_Votes": [
+        []
+      ],
+      "minRes_Marks": [
+        []
+      ],
+      "minRes_Plain": [
+        []
+      ],
+      "minRes_Shared": [
+        []
+      ],
+      "minRes_Votes": [
+        []
+      ],
+      "mode": "monotoneFarEnd",
+      "n_consistent": 1,
+      "q": 5,
+      "rho": [
+        "G",
+        "D",
+        "?"
+      ],
+      "table_verified_cert": [
+        "certifiedNested",
+        1
+      ],
+      "witness": "S01"
+    },
+    {
+      "D": [
+        4
+      ],
+      "FullVotes3": {
+        "status": "ambiguous",
+        "v1": "deny",
+        "v2": "grant",
+        "w1": [
+          true,
+          false,
+          false
+        ],
+        "w2": [
+          true,
+          false,
+          true
+        ]
+      },
+      "MarksSubset": {
+        "outer": "eval",
+        "result": {
+          "status": "certified",
+          "value": "deny"
+        }
+      },
+      "PlainRefusal": {
+        "status": "certified",
+        "value": "deny"
+      },
+      "S": [
+        4,
+        1
+      ],
+      "Sep_Votes_Marks": {
+        "status": "assumptionDependent",
+        "wAgree": [
+          true,
+          false,
+          false
+        ],
+        "wDisagree": [
+          true,
+          false,
+          true
+        ]
+      },
+      "Sep_Votes_Plain": {
+        "status": "assumptionDependent",
+        "wAgree": [
+          true,
+          false,
+          false
+        ],
+        "wDisagree": [
+          true,
+          false,
+          true
+        ]
+      },
+      "Sep_Votes_Shared": {
+        "status": "forcedDisagree"
+      },
+      "SharedAgreement": {
+        "status": "certified",
+        "value": "open"
+      },
+      "description": "Audit opinions.py #1 (Regime A monotone)",
+      "id": "S01c",
+      "incMin_Votes": [
+        [
+          2
+        ]
+      ],
+      "minRes_Marks": [
+        []
+      ],
+      "minRes_Plain": [
+        []
+      ],
+      "minRes_Shared": [
+        []
+      ],
+      "minRes_Votes": [
+        [
+          2
+        ]
+      ],
+      "mode": "unconstrained",
+      "n_consistent": 2,
+      "q": 5,
+      "rho": [
+        "G",
+        "D",
+        "?"
+      ],
+      "table_verified_cert": [
+        "certifiedNested",
+        1
+      ],
+      "witness": "S01"
+    },
+    {
+      "D": [
+        4
+      ],
+      "FullVotes3": {
+        "status": "certified",
+        "value": "grant"
+      },
+      "MarksSubset": {
+        "outer": "eval",
+        "result": {
+          "status": "certified",
+          "value": "deny"
+        }
+      },
+      "PlainRefusal": {
+        "status": "certified",
+        "value": "deny"
+      },
+      "S": [
+        4,
+        1
+      ],
+      "Sep_Votes_Marks": {
+        "status": "forcedDisagree"
+      },
+      "Sep_Votes_Plain": {
+        "status": "forcedDisagree"
+      },
+      "Sep_Votes_Shared": {
+        "status": "forcedDisagree"
+      },
+      "SharedAgreement": {
+        "status": "certified",
+        "value": "open"
+      },
+      "description": "Audit opinions.py #2 (Regime A crossover dissent)",
+      "id": "S02a",
+      "incMin_Votes": [
+        []
+      ],
+      "minRes_Marks": [
+        []
+      ],
+      "minRes_Plain": [
+        []
+      ],
+      "minRes_Shared": [
+        []
+      ],
+      "minRes_Votes": [
+        []
+      ],
+      "mode": "unconstrained",
+      "n_consistent": 1,
+      "q": 5,
+      "rho": [
+        "G",
+        "D",
+        "G"
+      ],
+      "table_verified_cert": [
+        "certifiedNested",
+        1
+      ],
+      "witness": "S02"
+    },
+    {
+      "D": [
+        4
+      ],
+      "FullVotes3": {
+        "status": "inconsistent"
+      },
+      "MarksSubset": {
+        "outer": "eval",
+        "result": {
+          "status": "inconsistent"
+        }
+      },
+      "PlainRefusal": {
+        "status": "inconsistent"
+      },
+      "S": [
+        4,
+        1
+      ],
+      "Sep_Votes_Marks": {
+        "status": "inconsistent"
+      },
+      "Sep_Votes_Plain": {
+        "status": "inconsistent"
+      },
+      "Sep_Votes_Shared": {
+        "status": "inconsistent"
+      },
+      "SharedAgreement": {
+        "status": "inconsistent"
+      },
+      "description": "Audit opinions.py #2 (Regime A crossover dissent)",
+      "id": "S02b",
+      "incMin_Votes": null,
+      "minRes_Marks": null,
+      "minRes_Plain": null,
+      "minRes_Shared": null,
+      "minRes_Votes": null,
+      "mode": "monotoneFarEnd",
+      "n_consistent": 0,
+      "q": 5,
+      "rho": [
+        "G",
+        "D",
+        "G"
+      ],
+      "table_verified_cert": [
+        "certifiedNested",
+        1
+      ],
+      "witness": "S02"
+    },
+    {
+      "D": [
+        3
+      ],
+      "FullVotes3": {
+        "status": "certified",
+        "value": "grant"
+      },
+      "MarksSubset": {
+        "outer": "eval",
+        "result": {
+          "status": "certified",
+          "value": "deny"
+        }
+      },
+      "PlainRefusal": {
+        "status": "certified",
+        "value": "deny"
+      },
+      "S": [
+        3,
+        2,
+        1
+      ],
+      "Sep_Votes_Marks": {
+        "status": "forcedDisagree"
+      },
+      "Sep_Votes_Plain": {
+        "status": "forcedDisagree"
+      },
+      "Sep_Votes_Shared": {
+        "status": "forcedDisagree"
+      },
+      "SharedAgreement": {
+        "status": "certified",
+        "value": "open"
+      },
+      "description": "Audit opinions.py #3 (Regime C1 spare-vote)",
+      "id": "S03a",
+      "incMin_Votes": [
+        []
+      ],
+      "minRes_Marks": [
+        []
+      ],
+      "minRes_Plain": [
+        []
+      ],
+      "minRes_Shared": [
+        []
+      ],
+      "minRes_Votes": [
+        []
+      ],
+      "mode": "monotoneFarEnd",
+      "n_consistent": 1,
+      "q": 5,
+      "rho": [
+        "G",
+        "G",
+        "D",
+        "D"
+      ],
+      "table_verified_cert": [
+        "certifiedNested",
+        2
+      ],
+      "witness": "S03"
+    },
+    {
+      "D": [
+        3
+      ],
+      "FullVotes3": {
+        "status": "ambiguous",
+        "v1": "deny",
+        "v2": "grant",
+        "w1": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "w2": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "MarksSubset": {
+        "outer": "eval",
+        "result": {
+          "status": "certified",
+          "value": "deny"
+        }
+      },
+      "PlainRefusal": {
+        "status": "certified",
+        "value": "deny"
+      },
+      "S": [
+        3,
+        2,
+        1
+      ],
+      "Sep_Votes_Marks": {
+        "status": "assumptionDependent",
+        "wAgree": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "wDisagree": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "Sep_Votes_Plain": {
+        "status": "assumptionDependent",
+        "wAgree": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "wDisagree": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "Sep_Votes_Shared": {
+        "status": "forcedDisagree"
+      },
+      "SharedAgreement": {
+        "status": "certified",
+        "value": "open"
+      },
+      "description": "Audit opinions.py #3 (Regime C1 spare-vote)",
+      "id": "S03b",
+      "incMin_Votes": [
+        [
+          1
+        ]
+      ],
+      "minRes_Marks": [
+        []
+      ],
+      "minRes_Plain": [
+        []
+      ],
+      "minRes_Shared": [
+        []
+      ],
+      "minRes_Votes": [
+        [
+          1
+        ]
+      ],
+      "mode": "monotoneFarEnd",
+      "n_consistent": 2,
+      "q": 5,
+      "rho": [
+        "G",
+        "?",
+        "D",
+        "D"
+      ],
+      "table_verified_cert": [
+        "certifiedNested",
+        2
+      ],
+      "witness": "S03"
+    },
+    {
+      "D": [
+        3
+      ],
+      "FullVotes3": {
+        "status": "certified",
+        "value": "tie"
+      },
+      "MarksSubset": {
+        "outer": "eval",
+        "result": {
+          "status": "certified",
+          "value": "deny"
+        }
+      },
+      "PlainRefusal": {
+        "status": "certified",
+        "value": "deny"
+      },
+      "S": [
+        4,
+        1
+      ],
+      "Sep_Votes_Marks": {
+        "status": "forcedDisagree"
+      },
+      "Sep_Votes_Plain": {
+        "status": "forcedDisagree"
+      },
+      "Sep_Votes_Shared": {
+        "status": "forcedDisagree"
+      },
+      "SharedAgreement": {
+        "status": "certified",
+        "value": "open"
+      },
+      "description": "Regime D1 even-bench tie (8 seats)",
+      "id": "S04a",
+      "incMin_Votes": [
+        []
+      ],
+      "minRes_Marks": [
+        []
+      ],
+      "minRes_Plain": [
+        []
+      ],
+      "minRes_Shared": [
+        []
+      ],
+      "minRes_Votes": [
+        []
+      ],
+      "mode": "monotoneFarEnd",
+      "n_consistent": 1,
+      "q": 5,
+      "rho": [
+        "G",
+        "D",
+        "D"
+      ],
+      "table_verified_cert": [
+        "certifiedNested",
+        1
+      ],
+      "witness": "S04"
+    },
+    {
+      "D": [
+        3
+      ],
+      "FullVotes3": {
+        "status": "ambiguous",
+        "v1": "deny",
+        "v2": "tie",
+        "w1": [
+          false,
+          false,
+          false
+        ],
+        "w2": [
+          true,
+          false,
+          false
+        ]
+      },
+      "MarksSubset": {
+        "outer": "eval",
+        "result": {
+          "status": "certified",
+          "value": "deny"
+        }
+      },
+      "PlainRefusal": {
+        "status": "certified",
+        "value": "deny"
+      },
+      "S": [
+        4,
+        1
+      ],
+      "Sep_Votes_Marks": {
+        "status": "assumptionDependent",
+        "wAgree": [
+          false,
+          false,
+          false
+        ],
+        "wDisagree": [
+          true,
+          false,
+          false
+        ]
+      },
+      "Sep_Votes_Plain": {
+        "status": "assumptionDependent",
+        "wAgree": [
+          false,
+          false,
+          false
+        ],
+        "wDisagree": [
+          true,
+          false,
+          false
+        ]
+      },
+      "Sep_Votes_Shared": {
+        "status": "assumptionDependent",
+        "wAgree": [
+          false,
+          false,
+          false
+        ],
+        "wDisagree": [
+          true,
+          false,
+          false
+        ]
+      },
+      "SharedAgreement": {
+        "status": "ambiguous",
+        "v1": "deny",
+        "v2": "open",
+        "w1": [
+          false,
+          false,
+          false
+        ],
+        "w2": [
+          true,
+          false,
+          false
+        ]
+      },
+      "description": "Regime D1 even-bench tie (8 seats)",
+      "id": "S04b",
+      "incMin_Votes": [
+        [
+          0
+        ]
+      ],
+      "minRes_Marks": [
+        []
+      ],
+      "minRes_Plain": [
+        []
+      ],
+      "minRes_Shared": [
+        [
+          0
+        ]
+      ],
+      "minRes_Votes": [
+        [
+          0
+        ]
+      ],
+      "mode": "monotoneFarEnd",
+      "n_consistent": 2,
+      "q": 5,
+      "rho": [
+        "?",
+        "D",
+        "?"
+      ],
+      "table_verified_cert": [
+        "certifiedNested",
+        1
+      ],
+      "witness": "S04"
+    },
+    {
+      "D": [
+        2
+      ],
+      "FullVotes3": {
+        "status": "certified",
+        "value": "deny"
+      },
+      "MarksSubset": {
+        "outer": "eval",
+        "result": {
+          "status": "certified",
+          "value": "deny"
+        }
+      },
+      "PlainRefusal": {
+        "status": "certified",
+        "value": "deny"
+      },
+      "S": [
+        3,
+        3
+      ],
+      "Sep_Votes_Marks": {
+        "status": "forcedAgree"
+      },
+      "Sep_Votes_Plain": {
+        "status": "forcedAgree"
+      },
+      "Sep_Votes_Shared": {
+        "status": "forcedDisagree"
+      },
+      "SharedAgreement": {
+        "status": "certified",
+        "value": "open"
+      },
+      "description": "Regime D2 even-bench tie-free (8 seats)",
+      "id": "S05a",
+      "incMin_Votes": [
+        []
+      ],
+      "minRes_Marks": [
+        []
+      ],
+      "minRes_Plain": [
+        []
+      ],
+      "minRes_Shared": [
+        []
+      ],
+      "minRes_Votes": [
+        []
+      ],
+      "mode": "monotoneFarEnd",
+      "n_consistent": 1,
+      "q": 5,
+      "rho": [
+        "G",
+        "D",
+        "D"
+      ],
+      "table_verified_cert": [
+        "certifiedNested",
+        1
+      ],
+      "witness": "S05"
+    },
+    {
+      "D": [
+        2
+      ],
+      "FullVotes3": {
+        "status": "certified",
+        "value": "deny"
+      },
+      "MarksSubset": {
+        "outer": "eval",
+        "result": {
+          "status": "certified",
+          "value": "deny"
+        }
+      },
+      "PlainRefusal": {
+        "status": "certified",
+        "value": "deny"
+      },
+      "S": [
+        3,
+        3
+      ],
+      "Sep_Votes_Marks": {
+        "status": "forcedAgree"
+      },
+      "Sep_Votes_Plain": {
+        "status": "forcedAgree"
+      },
+      "Sep_Votes_Shared": {
+        "status": "assumptionDependent",
+        "wAgree": [
+          false,
+          false,
+          false
+        ],
+        "wDisagree": [
+          true,
+          false,
+          false
+        ]
+      },
+      "SharedAgreement": {
+        "status": "ambiguous",
+        "v1": "deny",
+        "v2": "open",
+        "w1": [
+          false,
+          false,
+          false
+        ],
+        "w2": [
+          true,
+          false,
+          false
+        ]
+      },
+      "description": "Regime D2 even-bench tie-free (8 seats)",
+      "id": "S05b",
+      "incMin_Votes": [
+        []
+      ],
+      "minRes_Marks": [
+        []
+      ],
+      "minRes_Plain": [
+        []
+      ],
+      "minRes_Shared": [
+        [
+          0
+        ]
+      ],
+      "minRes_Votes": [
+        []
+      ],
+      "mode": "monotoneFarEnd",
+      "n_consistent": 2,
+      "q": 5,
+      "rho": [
+        "?",
+        "D",
+        "?"
+      ],
+      "table_verified_cert": [
+        "certifiedNested",
+        1
+      ],
+      "witness": "S05"
+    },
+    {
+      "D": [
+        4
+      ],
+      "FullVotes3": {
+        "status": "certified",
+        "value": "deny"
+      },
+      "MarksSubset": {
+        "outer": "eval",
+        "result": {
+          "status": "certified",
+          "value": "noSubset"
+        }
+      },
+      "PlainRefusal": {
+        "status": "certified",
+        "value": "deny"
+      },
+      "S": [
+        4,
+        1
+      ],
+      "Sep_Votes_Marks": {
+        "status": "subsetAbstains"
+      },
+      "Sep_Votes_Plain": {
+        "status": "forcedAgree"
+      },
+      "Sep_Votes_Shared": {
+        "status": "forcedDisagree"
+      },
+      "SharedAgreement": {
+        "status": "certified",
+        "value": "open"
+      },
+      "description": "2D cross-cutting non-nesting (Bool x Bool)",
+      "id": "S06a",
+      "incMin_Votes": [
+        []
+      ],
+      "minRes_Marks": [
+        []
+      ],
+      "minRes_Plain": [
+        []
+      ],
+      "minRes_Shared": [
+        []
+      ],
+      "minRes_Votes": [
+        []
+      ],
+      "mode": "monotoneFarEnd",
+      "n_consistent": 1,
+      "q": 5,
+      "rho": [
+        "G",
+        "D",
+        "?"
+      ],
+      "table_verified_cert": [
+        "certifiedNoSubset",
+        null
+      ],
+      "witness": "S06"
+    },
+    {
+      "D": [
+        4
+      ],
+      "FullVotes3": {
+        "status": "ambiguous",
+        "v1": "deny",
+        "v2": "grant",
+        "w1": [
+          true,
+          false,
+          false
+        ],
+        "w2": [
+          true,
+          false,
+          true
+        ]
+      },
+      "MarksSubset": {
+        "outer": "eval",
+        "result": {
+          "status": "certified",
+          "value": "noSubset"
+        }
+      },
+      "PlainRefusal": {
+        "status": "certified",
+        "value": "deny"
+      },
+      "S": [
+        4,
+        1
+      ],
+      "Sep_Votes_Marks": {
+        "status": "subsetAbstains"
+      },
+      "Sep_Votes_Plain": {
+        "status": "assumptionDependent",
+        "wAgree": [
+          true,
+          false,
+          false
+        ],
+        "wDisagree": [
+          true,
+          false,
+          true
+        ]
+      },
+      "Sep_Votes_Shared": {
+        "status": "forcedDisagree"
+      },
+      "SharedAgreement": {
+        "status": "certified",
+        "value": "open"
+      },
+      "description": "2D cross-cutting non-nesting (Bool x Bool)",
+      "id": "S06b",
+      "incMin_Votes": [
+        [
+          2
+        ]
+      ],
+      "minRes_Marks": [
+        []
+      ],
+      "minRes_Plain": [
+        []
+      ],
+      "minRes_Shared": [
+        []
+      ],
+      "minRes_Votes": [
+        [
+          2
+        ]
+      ],
+      "mode": "unconstrained",
+      "n_consistent": 2,
+      "q": 5,
+      "rho": [
+        "G",
+        "D",
+        "?"
+      ],
+      "table_verified_cert": [
+        "certifiedNoSubset",
+        null
+      ],
+      "witness": "S06"
+    }
+  ],
+  "tier2_doctrinal_D01_D11_and_C01": {
+    "control_C01": {
+      "D": [
+        4
+      ],
+      "S": [
+        5
+      ],
+      "id": "C01",
+      "precedent": "Marks v. United States, 430 U.S. 188 (1977)",
+      "q": 5,
+      "rejection_reason": "max(S) = 5 >= q = 5 (majority opinion, not fractured)",
+      "valid_fractured": false
+    },
+    "illustrations": [
+      {
+        "D": [
+          4
+        ],
+        "FullVotes3": {
+          "status": "certified",
+          "value": "grant"
+        },
+        "MarksSubset": {
+          "outer": "eval",
+          "result": {
+            "status": "certified",
+            "value": "noSubset"
+          }
+        },
+        "PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "S": [
+          4,
+          1
+        ],
+        "Sep_Votes_Marks": {
+          "status": "subsetAbstains"
+        },
+        "Sep_Votes_Plain": {
+          "status": "forcedDisagree"
+        },
+        "Sep_Votes_Shared": {
+          "status": "forcedDisagree"
+        },
+        "SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "id": "D01",
+        "incMin_Votes": [
+          []
+        ],
+        "minRes_Marks": [
+          []
+        ],
+        "minRes_Plain": [
+          []
+        ],
+        "minRes_Shared": [
+          []
+        ],
+        "minRes_Votes": [
+          []
+        ],
+        "mode": "unconstrained",
+        "n_consistent": 1,
+        "precedent": "Rapanos v. United States, 547 U.S. 715 (2006)",
+        "q": 5,
+        "rho": [
+          "D",
+          "G",
+          "G"
+        ],
+        "source": "Re 2019; Williams 2017",
+        "stipulated_cert": [
+          "certifiedNoSubset",
+          null
+        ]
+      },
+      {
+        "D": [
+          4
+        ],
+        "FullVotes3": {
+          "status": "inconsistent"
+        },
+        "MarksSubset": {
+          "outer": "eval",
+          "result": {
+            "status": "inconsistent"
+          }
+        },
+        "PlainRefusal": {
+          "status": "inconsistent"
+        },
+        "S": [
+          4,
+          1
+        ],
+        "Sep_Votes_Marks": {
+          "status": "inconsistent"
+        },
+        "Sep_Votes_Plain": {
+          "status": "inconsistent"
+        },
+        "Sep_Votes_Shared": {
+          "status": "inconsistent"
+        },
+        "SharedAgreement": {
+          "status": "inconsistent"
+        },
+        "id": "D01",
+        "incMin_Votes": null,
+        "minRes_Marks": null,
+        "minRes_Plain": null,
+        "minRes_Shared": null,
+        "minRes_Votes": null,
+        "mode": "monotoneFarEnd",
+        "n_consistent": 0,
+        "precedent": "Rapanos v. United States, 547 U.S. 715 (2006)",
+        "q": 5,
+        "rho": [
+          "D",
+          "G",
+          "G"
+        ],
+        "source": "Re 2019; Williams 2017",
+        "stipulated_cert": [
+          "certifiedNoSubset",
+          null
+        ]
+      },
+      {
+        "D": [
+          4
+        ],
+        "FullVotes3": {
+          "status": "ambiguous",
+          "v1": "deny",
+          "v2": "grant",
+          "w1": [
+            false,
+            true,
+            false
+          ],
+          "w2": [
+            false,
+            true,
+            true
+          ]
+        },
+        "MarksSubset": {
+          "outer": "eval",
+          "result": {
+            "status": "certified",
+            "value": "noSubset"
+          }
+        },
+        "PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "S": [
+          4,
+          1
+        ],
+        "Sep_Votes_Marks": {
+          "status": "subsetAbstains"
+        },
+        "Sep_Votes_Plain": {
+          "status": "assumptionDependent",
+          "wAgree": [
+            false,
+            true,
+            false
+          ],
+          "wDisagree": [
+            false,
+            true,
+            true
+          ]
+        },
+        "Sep_Votes_Shared": {
+          "status": "forcedDisagree"
+        },
+        "SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "id": "D02",
+        "incMin_Votes": [
+          [
+            2
+          ]
+        ],
+        "minRes_Marks": [
+          []
+        ],
+        "minRes_Plain": [
+          []
+        ],
+        "minRes_Shared": [
+          []
+        ],
+        "minRes_Votes": [
+          [
+            2
+          ]
+        ],
+        "mode": "unconstrained",
+        "n_consistent": 2,
+        "precedent": "Rapanos (ambiguous dissent reading)",
+        "q": 5,
+        "rho": [
+          "D",
+          "G",
+          "?"
+        ],
+        "source": "Re 2019; Williams 2017",
+        "stipulated_cert": [
+          "certifiedNoSubset",
+          null
+        ]
+      },
+      {
+        "D": [
+          4
+        ],
+        "FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "MarksSubset": {
+          "outer": "eval",
+          "result": {
+            "status": "certified",
+            "value": "noSubset"
+          }
+        },
+        "PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "S": [
+          4,
+          1
+        ],
+        "Sep_Votes_Marks": {
+          "status": "subsetAbstains"
+        },
+        "Sep_Votes_Plain": {
+          "status": "forcedAgree"
+        },
+        "Sep_Votes_Shared": {
+          "status": "forcedDisagree"
+        },
+        "SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "id": "D02",
+        "incMin_Votes": [
+          []
+        ],
+        "minRes_Marks": [
+          []
+        ],
+        "minRes_Plain": [
+          []
+        ],
+        "minRes_Shared": [
+          []
+        ],
+        "minRes_Votes": [
+          []
+        ],
+        "mode": "monotoneFarEnd",
+        "n_consistent": 1,
+        "precedent": "Rapanos (ambiguous dissent reading)",
+        "q": 5,
+        "rho": [
+          "D",
+          "G",
+          "?"
+        ],
+        "source": "Re 2019; Williams 2017",
+        "stipulated_cert": [
+          "certifiedNoSubset",
+          null
+        ]
+      },
+      {
+        "D": [
+          4
+        ],
+        "FullVotes3": {
+          "status": "ambiguous",
+          "v1": "deny",
+          "v2": "grant",
+          "w1": [
+            true,
+            false,
+            false
+          ],
+          "w2": [
+            true,
+            false,
+            true
+          ]
+        },
+        "MarksSubset": {
+          "outer": "unavailable"
+        },
+        "PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "S": [
+          4,
+          1
+        ],
+        "Sep_Votes_Marks": {
+          "status": "subsetUncertified"
+        },
+        "Sep_Votes_Plain": {
+          "status": "assumptionDependent",
+          "wAgree": [
+            true,
+            false,
+            false
+          ],
+          "wDisagree": [
+            true,
+            false,
+            true
+          ]
+        },
+        "Sep_Votes_Shared": {
+          "status": "forcedDisagree"
+        },
+        "SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "id": "D03",
+        "incMin_Votes": [
+          [
+            2
+          ]
+        ],
+        "minRes_Marks": null,
+        "minRes_Plain": [
+          []
+        ],
+        "minRes_Shared": [
+          []
+        ],
+        "minRes_Votes": [
+          [
+            2
+          ]
+        ],
+        "mode": "unconstrained",
+        "n_consistent": 2,
+        "precedent": "Freeman v. United States, 564 U.S. 522 (2011)",
+        "q": 5,
+        "rho": [
+          "G",
+          "D",
+          "?"
+        ],
+        "source": "Re 2019; Hughes 2018",
+        "stipulated_cert": [
+          "uncertified",
+          null
+        ]
+      },
+      {
+        "D": [
+          4
+        ],
+        "FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "MarksSubset": {
+          "outer": "unavailable"
+        },
+        "PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "S": [
+          4,
+          1
+        ],
+        "Sep_Votes_Marks": {
+          "status": "subsetUncertified"
+        },
+        "Sep_Votes_Plain": {
+          "status": "forcedAgree"
+        },
+        "Sep_Votes_Shared": {
+          "status": "forcedDisagree"
+        },
+        "SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "id": "D03",
+        "incMin_Votes": [
+          []
+        ],
+        "minRes_Marks": null,
+        "minRes_Plain": [
+          []
+        ],
+        "minRes_Shared": [
+          []
+        ],
+        "minRes_Votes": [
+          []
+        ],
+        "mode": "monotoneFarEnd",
+        "n_consistent": 1,
+        "precedent": "Freeman v. United States, 564 U.S. 522 (2011)",
+        "q": 5,
+        "rho": [
+          "G",
+          "D",
+          "?"
+        ],
+        "source": "Re 2019; Hughes 2018",
+        "stipulated_cert": [
+          "uncertified",
+          null
+        ]
+      },
+      {
+        "D": [
+          3
+        ],
+        "FullVotes3": {
+          "status": "certified",
+          "value": "grant"
+        },
+        "MarksSubset": {
+          "outer": "eval",
+          "result": {
+            "status": "certified",
+            "value": "deny"
+          }
+        },
+        "PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "S": [
+          3,
+          2,
+          1
+        ],
+        "Sep_Votes_Marks": {
+          "status": "forcedDisagree"
+        },
+        "Sep_Votes_Plain": {
+          "status": "forcedDisagree"
+        },
+        "Sep_Votes_Shared": {
+          "status": "forcedDisagree"
+        },
+        "SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "id": "D04",
+        "incMin_Votes": [
+          []
+        ],
+        "minRes_Marks": [
+          []
+        ],
+        "minRes_Plain": [
+          []
+        ],
+        "minRes_Shared": [
+          []
+        ],
+        "minRes_Votes": [
+          []
+        ],
+        "mode": "monotoneFarEnd",
+        "n_consistent": 1,
+        "precedent": "Fullilove v. Klutznick, 448 U.S. 448 (1980) [stylized]",
+        "q": 5,
+        "rho": [
+          "G",
+          "G",
+          "D",
+          "D"
+        ],
+        "source": "Stearns 2021 \u00a7II.B.1.a",
+        "stipulated_cert": [
+          "certifiedNested",
+          2
+        ]
+      },
+      {
+        "D": [
+          3
+        ],
+        "FullVotes3": {
+          "status": "certified",
+          "value": "grant"
+        },
+        "MarksSubset": {
+          "outer": "eval",
+          "result": {
+            "status": "certified",
+            "value": "deny"
+          }
+        },
+        "PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "S": [
+          3,
+          2,
+          1
+        ],
+        "Sep_Votes_Marks": {
+          "status": "forcedDisagree"
+        },
+        "Sep_Votes_Plain": {
+          "status": "forcedDisagree"
+        },
+        "Sep_Votes_Shared": {
+          "status": "forcedDisagree"
+        },
+        "SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "id": "D04",
+        "incMin_Votes": [
+          []
+        ],
+        "minRes_Marks": [
+          []
+        ],
+        "minRes_Plain": [
+          []
+        ],
+        "minRes_Shared": [
+          []
+        ],
+        "minRes_Votes": [
+          []
+        ],
+        "mode": "unconstrained",
+        "n_consistent": 1,
+        "precedent": "Fullilove v. Klutznick, 448 U.S. 448 (1980) [stylized]",
+        "q": 5,
+        "rho": [
+          "G",
+          "G",
+          "D",
+          "D"
+        ],
+        "source": "Stearns 2021 \u00a7II.B.1.a",
+        "stipulated_cert": [
+          "certifiedNested",
+          2
+        ]
+      },
+      {
+        "D": [
+          3
+        ],
+        "FullVotes3": {
+          "status": "ambiguous",
+          "v1": "deny",
+          "v2": "grant",
+          "w1": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "w2": [
+            true,
+            true,
+            false,
+            false
+          ]
+        },
+        "MarksSubset": {
+          "outer": "eval",
+          "result": {
+            "status": "certified",
+            "value": "deny"
+          }
+        },
+        "PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "S": [
+          3,
+          2,
+          1
+        ],
+        "Sep_Votes_Marks": {
+          "status": "assumptionDependent",
+          "wAgree": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "wDisagree": [
+            true,
+            true,
+            false,
+            false
+          ]
+        },
+        "Sep_Votes_Plain": {
+          "status": "assumptionDependent",
+          "wAgree": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "wDisagree": [
+            true,
+            true,
+            false,
+            false
+          ]
+        },
+        "Sep_Votes_Shared": {
+          "status": "forcedDisagree"
+        },
+        "SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "id": "D05",
+        "incMin_Votes": [
+          [
+            1
+          ]
+        ],
+        "minRes_Marks": [
+          []
+        ],
+        "minRes_Plain": [
+          []
+        ],
+        "minRes_Shared": [
+          []
+        ],
+        "minRes_Votes": [
+          [
+            1
+          ]
+        ],
+        "mode": "monotoneFarEnd",
+        "n_consistent": 2,
+        "precedent": "Fullilove (uncertain intermediate bloc) [stylized]",
+        "q": 5,
+        "rho": [
+          "G",
+          "?",
+          "D",
+          "D"
+        ],
+        "source": "Stearns 2021 \u00a7II.B.1.a",
+        "stipulated_cert": [
+          "certifiedNested",
+          2
+        ]
+      },
+      {
+        "D": [
+          3
+        ],
+        "FullVotes3": {
+          "status": "ambiguous",
+          "v1": "deny",
+          "v2": "grant",
+          "w1": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "w2": [
+            true,
+            true,
+            false,
+            false
+          ]
+        },
+        "MarksSubset": {
+          "outer": "eval",
+          "result": {
+            "status": "certified",
+            "value": "deny"
+          }
+        },
+        "PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "S": [
+          3,
+          2,
+          1
+        ],
+        "Sep_Votes_Marks": {
+          "status": "assumptionDependent",
+          "wAgree": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "wDisagree": [
+            true,
+            true,
+            false,
+            false
+          ]
+        },
+        "Sep_Votes_Plain": {
+          "status": "assumptionDependent",
+          "wAgree": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "wDisagree": [
+            true,
+            true,
+            false,
+            false
+          ]
+        },
+        "Sep_Votes_Shared": {
+          "status": "forcedDisagree"
+        },
+        "SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "id": "D05",
+        "incMin_Votes": [
+          [
+            1
+          ]
+        ],
+        "minRes_Marks": [
+          []
+        ],
+        "minRes_Plain": [
+          []
+        ],
+        "minRes_Shared": [
+          []
+        ],
+        "minRes_Votes": [
+          [
+            1
+          ]
+        ],
+        "mode": "unconstrained",
+        "n_consistent": 2,
+        "precedent": "Fullilove (uncertain intermediate bloc) [stylized]",
+        "q": 5,
+        "rho": [
+          "G",
+          "?",
+          "D",
+          "D"
+        ],
+        "source": "Stearns 2021 \u00a7II.B.1.a",
+        "stipulated_cert": [
+          "certifiedNested",
+          2
+        ]
+      },
+      {
+        "D": [
+          4
+        ],
+        "FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "MarksSubset": {
+          "outer": "eval",
+          "result": {
+            "status": "certified",
+            "value": "deny"
+          }
+        },
+        "PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "S": [
+          4,
+          1
+        ],
+        "Sep_Votes_Marks": {
+          "status": "forcedAgree"
+        },
+        "Sep_Votes_Plain": {
+          "status": "forcedAgree"
+        },
+        "Sep_Votes_Shared": {
+          "status": "forcedDisagree"
+        },
+        "SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "id": "D06",
+        "incMin_Votes": [
+          []
+        ],
+        "minRes_Marks": [
+          []
+        ],
+        "minRes_Plain": [
+          []
+        ],
+        "minRes_Shared": [
+          []
+        ],
+        "minRes_Votes": [
+          []
+        ],
+        "mode": "monotoneFarEnd",
+        "n_consistent": 1,
+        "precedent": "United States v. Santos, 553 U.S. 507 (2008)",
+        "q": 5,
+        "rho": [
+          "G",
+          "D",
+          "D"
+        ],
+        "source": "Re 2019",
+        "stipulated_cert": [
+          "certifiedNested",
+          1
+        ]
+      },
+      {
+        "D": [
+          4
+        ],
+        "FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "MarksSubset": {
+          "outer": "eval",
+          "result": {
+            "status": "certified",
+            "value": "deny"
+          }
+        },
+        "PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "S": [
+          4,
+          1
+        ],
+        "Sep_Votes_Marks": {
+          "status": "forcedAgree"
+        },
+        "Sep_Votes_Plain": {
+          "status": "forcedAgree"
+        },
+        "Sep_Votes_Shared": {
+          "status": "forcedDisagree"
+        },
+        "SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "id": "D06",
+        "incMin_Votes": [
+          []
+        ],
+        "minRes_Marks": [
+          []
+        ],
+        "minRes_Plain": [
+          []
+        ],
+        "minRes_Shared": [
+          []
+        ],
+        "minRes_Votes": [
+          []
+        ],
+        "mode": "unconstrained",
+        "n_consistent": 1,
+        "precedent": "United States v. Santos, 553 U.S. 507 (2008)",
+        "q": 5,
+        "rho": [
+          "G",
+          "D",
+          "D"
+        ],
+        "source": "Re 2019",
+        "stipulated_cert": [
+          "certifiedNested",
+          1
+        ]
+      },
+      {
+        "D": [
+          4
+        ],
+        "FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "MarksSubset": {
+          "outer": "unavailable"
+        },
+        "PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "S": [
+          4,
+          1
+        ],
+        "Sep_Votes_Marks": {
+          "status": "subsetUncertified"
+        },
+        "Sep_Votes_Plain": {
+          "status": "forcedAgree"
+        },
+        "Sep_Votes_Shared": {
+          "status": "assumptionDependent",
+          "wAgree": [
+            false,
+            false,
+            false
+          ],
+          "wDisagree": [
+            true,
+            false,
+            false
+          ]
+        },
+        "SharedAgreement": {
+          "status": "ambiguous",
+          "v1": "deny",
+          "v2": "open",
+          "w1": [
+            false,
+            false,
+            false
+          ],
+          "w2": [
+            true,
+            false,
+            false
+          ]
+        },
+        "id": "D07",
+        "incMin_Votes": [
+          []
+        ],
+        "minRes_Marks": null,
+        "minRes_Plain": [
+          []
+        ],
+        "minRes_Shared": [
+          [
+            0
+          ]
+        ],
+        "minRes_Votes": [
+          []
+        ],
+        "mode": "monotoneFarEnd",
+        "n_consistent": 2,
+        "precedent": "Shady Grove Orthopedic, 559 U.S. 393 (2010)",
+        "q": 5,
+        "rho": [
+          "?",
+          "D",
+          "?"
+        ],
+        "source": "Williams 2017",
+        "stipulated_cert": [
+          "uncertified",
+          null
+        ]
+      },
+      {
+        "D": [
+          4
+        ],
+        "FullVotes3": {
+          "status": "ambiguous",
+          "v1": "deny",
+          "v2": "grant",
+          "w1": [
+            false,
+            false,
+            false
+          ],
+          "w2": [
+            true,
+            false,
+            true
+          ]
+        },
+        "MarksSubset": {
+          "outer": "unavailable"
+        },
+        "PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "S": [
+          4,
+          1
+        ],
+        "Sep_Votes_Marks": {
+          "status": "subsetUncertified"
+        },
+        "Sep_Votes_Plain": {
+          "status": "assumptionDependent",
+          "wAgree": [
+            false,
+            false,
+            false
+          ],
+          "wDisagree": [
+            true,
+            false,
+            true
+          ]
+        },
+        "Sep_Votes_Shared": {
+          "status": "assumptionDependent",
+          "wAgree": [
+            false,
+            false,
+            false
+          ],
+          "wDisagree": [
+            true,
+            false,
+            false
+          ]
+        },
+        "SharedAgreement": {
+          "status": "ambiguous",
+          "v1": "deny",
+          "v2": "open",
+          "w1": [
+            false,
+            false,
+            false
+          ],
+          "w2": [
+            true,
+            false,
+            false
+          ]
+        },
+        "id": "D07",
+        "incMin_Votes": [
+          [
+            0,
+            2
+          ]
+        ],
+        "minRes_Marks": null,
+        "minRes_Plain": [
+          []
+        ],
+        "minRes_Shared": [
+          [
+            0
+          ]
+        ],
+        "minRes_Votes": [
+          [
+            0,
+            2
+          ]
+        ],
+        "mode": "unconstrained",
+        "n_consistent": 4,
+        "precedent": "Shady Grove Orthopedic, 559 U.S. 393 (2010)",
+        "q": 5,
+        "rho": [
+          "?",
+          "D",
+          "?"
+        ],
+        "source": "Williams 2017",
+        "stipulated_cert": [
+          "uncertified",
+          null
+        ]
+      },
+      {
+        "D": [
+          4
+        ],
+        "FullVotes3": {
+          "status": "inconsistent"
+        },
+        "MarksSubset": {
+          "outer": "eval",
+          "result": {
+            "status": "inconsistent"
+          }
+        },
+        "PlainRefusal": {
+          "status": "inconsistent"
+        },
+        "S": [
+          4,
+          1
+        ],
+        "Sep_Votes_Marks": {
+          "status": "inconsistent"
+        },
+        "Sep_Votes_Plain": {
+          "status": "inconsistent"
+        },
+        "Sep_Votes_Shared": {
+          "status": "inconsistent"
+        },
+        "SharedAgreement": {
+          "status": "inconsistent"
+        },
+        "id": "D08",
+        "incMin_Votes": null,
+        "minRes_Marks": null,
+        "minRes_Plain": null,
+        "minRes_Shared": null,
+        "minRes_Votes": null,
+        "mode": "monotoneFarEnd",
+        "n_consistent": 0,
+        "precedent": "Apodaca v. Oregon, 406 U.S. 404 (1972)",
+        "q": 5,
+        "rho": [
+          "D",
+          "G",
+          "D"
+        ],
+        "source": "Re 2019",
+        "stipulated_cert": [
+          "certifiedNested",
+          1
+        ]
+      },
+      {
+        "D": [
+          4
+        ],
+        "FullVotes3": {
+          "status": "inconsistent"
+        },
+        "MarksSubset": {
+          "outer": "eval",
+          "result": {
+            "status": "inconsistent"
+          }
+        },
+        "PlainRefusal": {
+          "status": "inconsistent"
+        },
+        "S": [
+          4,
+          1
+        ],
+        "Sep_Votes_Marks": {
+          "status": "inconsistent"
+        },
+        "Sep_Votes_Plain": {
+          "status": "inconsistent"
+        },
+        "Sep_Votes_Shared": {
+          "status": "inconsistent"
+        },
+        "SharedAgreement": {
+          "status": "inconsistent"
+        },
+        "id": "D08",
+        "incMin_Votes": null,
+        "minRes_Marks": null,
+        "minRes_Plain": null,
+        "minRes_Shared": null,
+        "minRes_Votes": null,
+        "mode": "unconstrained",
+        "n_consistent": 0,
+        "precedent": "Apodaca v. Oregon, 406 U.S. 404 (1972)",
+        "q": 5,
+        "rho": [
+          "D",
+          "G",
+          "D"
+        ],
+        "source": "Re 2019",
+        "stipulated_cert": [
+          "certifiedNested",
+          1
+        ]
+      },
+      {
+        "D": [
+          4
+        ],
+        "FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "MarksSubset": {
+          "outer": "eval",
+          "result": {
+            "status": "certified",
+            "value": "noSubset"
+          }
+        },
+        "PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "S": [
+          3,
+          2
+        ],
+        "Sep_Votes_Marks": {
+          "status": "subsetAbstains"
+        },
+        "Sep_Votes_Plain": {
+          "status": "forcedAgree"
+        },
+        "Sep_Votes_Shared": {
+          "status": "forcedDisagree"
+        },
+        "SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "id": "D09",
+        "incMin_Votes": [
+          []
+        ],
+        "minRes_Marks": [
+          []
+        ],
+        "minRes_Plain": [
+          []
+        ],
+        "minRes_Shared": [
+          []
+        ],
+        "minRes_Votes": [
+          []
+        ],
+        "mode": "monotoneFarEnd",
+        "n_consistent": 1,
+        "precedent": "National Mutual v. Tidewater, 337 U.S. 582 (1949)",
+        "q": 5,
+        "rho": [
+          "G",
+          "D",
+          "D"
+        ],
+        "source": "Kornhauser & Sager 1993",
+        "stipulated_cert": [
+          "certifiedNoSubset",
+          null
+        ]
+      },
+      {
+        "D": [
+          4
+        ],
+        "FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "MarksSubset": {
+          "outer": "eval",
+          "result": {
+            "status": "certified",
+            "value": "noSubset"
+          }
+        },
+        "PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "S": [
+          3,
+          2
+        ],
+        "Sep_Votes_Marks": {
+          "status": "subsetAbstains"
+        },
+        "Sep_Votes_Plain": {
+          "status": "forcedAgree"
+        },
+        "Sep_Votes_Shared": {
+          "status": "forcedDisagree"
+        },
+        "SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "id": "D09",
+        "incMin_Votes": [
+          []
+        ],
+        "minRes_Marks": [
+          []
+        ],
+        "minRes_Plain": [
+          []
+        ],
+        "minRes_Shared": [
+          []
+        ],
+        "minRes_Votes": [
+          []
+        ],
+        "mode": "unconstrained",
+        "n_consistent": 1,
+        "precedent": "National Mutual v. Tidewater, 337 U.S. 582 (1949)",
+        "q": 5,
+        "rho": [
+          "G",
+          "D",
+          "D"
+        ],
+        "source": "Kornhauser & Sager 1993",
+        "stipulated_cert": [
+          "certifiedNoSubset",
+          null
+        ]
+      },
+      {
+        "D": [],
+        "FullVotes3": {
+          "status": "ambiguous",
+          "v1": "deny",
+          "v2": "grant",
+          "w1": [
+            true,
+            false,
+            false
+          ],
+          "w2": [
+            true,
+            true,
+            false
+          ]
+        },
+        "MarksSubset": {
+          "outer": "eval",
+          "result": {
+            "status": "certified",
+            "value": "noSubset"
+          }
+        },
+        "PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "S": [
+          4,
+          4,
+          1
+        ],
+        "Sep_Votes_Marks": {
+          "status": "subsetAbstains"
+        },
+        "Sep_Votes_Plain": {
+          "status": "assumptionDependent",
+          "wAgree": [
+            true,
+            false,
+            false
+          ],
+          "wDisagree": [
+            true,
+            true,
+            false
+          ]
+        },
+        "Sep_Votes_Shared": {
+          "status": "forcedDisagree"
+        },
+        "SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "id": "D10",
+        "incMin_Votes": [
+          [
+            1
+          ]
+        ],
+        "minRes_Marks": [
+          []
+        ],
+        "minRes_Plain": [
+          []
+        ],
+        "minRes_Shared": [
+          []
+        ],
+        "minRes_Votes": [
+          [
+            1
+          ]
+        ],
+        "mode": "monotoneFarEnd",
+        "n_consistent": 2,
+        "precedent": "Asahi Metal Industry, 480 U.S. 102 (1987)",
+        "q": 5,
+        "rho": [
+          "G",
+          "?",
+          "D"
+        ],
+        "source": "Unanimous 9-0 judgment",
+        "stipulated_cert": [
+          "certifiedNoSubset",
+          null
+        ]
+      },
+      {
+        "D": [],
+        "FullVotes3": {
+          "status": "ambiguous",
+          "v1": "deny",
+          "v2": "grant",
+          "w1": [
+            true,
+            false,
+            false
+          ],
+          "w2": [
+            true,
+            true,
+            false
+          ]
+        },
+        "MarksSubset": {
+          "outer": "eval",
+          "result": {
+            "status": "certified",
+            "value": "noSubset"
+          }
+        },
+        "PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "S": [
+          4,
+          4,
+          1
+        ],
+        "Sep_Votes_Marks": {
+          "status": "subsetAbstains"
+        },
+        "Sep_Votes_Plain": {
+          "status": "assumptionDependent",
+          "wAgree": [
+            true,
+            false,
+            false
+          ],
+          "wDisagree": [
+            true,
+            true,
+            false
+          ]
+        },
+        "Sep_Votes_Shared": {
+          "status": "forcedDisagree"
+        },
+        "SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "id": "D10",
+        "incMin_Votes": [
+          [
+            1
+          ]
+        ],
+        "minRes_Marks": [
+          []
+        ],
+        "minRes_Plain": [
+          []
+        ],
+        "minRes_Shared": [
+          []
+        ],
+        "minRes_Votes": [
+          [
+            1
+          ]
+        ],
+        "mode": "unconstrained",
+        "n_consistent": 2,
+        "precedent": "Asahi Metal Industry, 480 U.S. 102 (1987)",
+        "q": 5,
+        "rho": [
+          "G",
+          "?",
+          "D"
+        ],
+        "source": "Unanimous 9-0 judgment",
+        "stipulated_cert": [
+          "certifiedNoSubset",
+          null
+        ]
+      },
+      {
+        "D": [
+          4
+        ],
+        "FullVotes3": {
+          "status": "ambiguous",
+          "v1": "deny",
+          "v2": "grant",
+          "w1": [
+            true,
+            false,
+            false
+          ],
+          "w2": [
+            true,
+            true,
+            false
+          ]
+        },
+        "MarksSubset": {
+          "outer": "eval",
+          "result": {
+            "status": "certified",
+            "value": "noSubset"
+          }
+        },
+        "PlainRefusal": {
+          "status": "ambiguous",
+          "v1": "deny",
+          "v2": "grant",
+          "w1": [
+            true,
+            false,
+            false
+          ],
+          "w2": [
+            true,
+            true,
+            false
+          ]
+        },
+        "S": [
+          4,
+          1
+        ],
+        "Sep_Votes_Marks": {
+          "status": "subsetAbstains"
+        },
+        "Sep_Votes_Plain": {
+          "status": "forcedAgree"
+        },
+        "Sep_Votes_Shared": {
+          "status": "assumptionDependent",
+          "wAgree": [
+            true,
+            true,
+            false
+          ],
+          "wDisagree": [
+            true,
+            false,
+            false
+          ]
+        },
+        "SharedAgreement": {
+          "status": "ambiguous",
+          "v1": "open",
+          "v2": "grant",
+          "w1": [
+            true,
+            false,
+            false
+          ],
+          "w2": [
+            true,
+            true,
+            false
+          ]
+        },
+        "id": "D11",
+        "incMin_Votes": [
+          [
+            1
+          ]
+        ],
+        "minRes_Marks": [
+          []
+        ],
+        "minRes_Plain": [
+          [
+            1
+          ]
+        ],
+        "minRes_Shared": [
+          [
+            1
+          ]
+        ],
+        "minRes_Votes": [
+          [
+            1
+          ]
+        ],
+        "mode": "monotoneFarEnd",
+        "n_consistent": 2,
+        "precedent": "McDonald v. City of Chicago, 561 U.S. 742 (2010)",
+        "q": 5,
+        "rho": [
+          "G",
+          "?",
+          "D"
+        ],
+        "source": "Re 2019",
+        "stipulated_cert": [
+          "certifiedNoSubset",
+          null
+        ]
+      },
+      {
+        "D": [
+          4
+        ],
+        "FullVotes3": {
+          "status": "ambiguous",
+          "v1": "deny",
+          "v2": "grant",
+          "w1": [
+            true,
+            false,
+            false
+          ],
+          "w2": [
+            true,
+            true,
+            false
+          ]
+        },
+        "MarksSubset": {
+          "outer": "eval",
+          "result": {
+            "status": "certified",
+            "value": "noSubset"
+          }
+        },
+        "PlainRefusal": {
+          "status": "ambiguous",
+          "v1": "deny",
+          "v2": "grant",
+          "w1": [
+            true,
+            false,
+            false
+          ],
+          "w2": [
+            true,
+            true,
+            false
+          ]
+        },
+        "S": [
+          4,
+          1
+        ],
+        "Sep_Votes_Marks": {
+          "status": "subsetAbstains"
+        },
+        "Sep_Votes_Plain": {
+          "status": "forcedAgree"
+        },
+        "Sep_Votes_Shared": {
+          "status": "assumptionDependent",
+          "wAgree": [
+            true,
+            true,
+            false
+          ],
+          "wDisagree": [
+            true,
+            false,
+            false
+          ]
+        },
+        "SharedAgreement": {
+          "status": "ambiguous",
+          "v1": "open",
+          "v2": "grant",
+          "w1": [
+            true,
+            false,
+            false
+          ],
+          "w2": [
+            true,
+            true,
+            false
+          ]
+        },
+        "id": "D11",
+        "incMin_Votes": [
+          [
+            1
+          ]
+        ],
+        "minRes_Marks": [
+          []
+        ],
+        "minRes_Plain": [
+          [
+            1
+          ]
+        ],
+        "minRes_Shared": [
+          [
+            1
+          ]
+        ],
+        "minRes_Votes": [
+          [
+            1
+          ]
+        ],
+        "mode": "unconstrained",
+        "n_consistent": 2,
+        "precedent": "McDonald v. City of Chicago, 561 U.S. 742 (2010)",
+        "q": 5,
+        "rho": [
+          "G",
+          "?",
+          "D"
+        ],
+        "source": "Re 2019",
+        "stipulated_cert": [
+          "certifiedNoSubset",
+          null
+        ]
+      }
+    ],
+    "note": "SubsetCert flags in Tier 2 are stipulated doctrinal-literature assumptions; evaluations test conditional pointwise certification."
+  },
+  "tier3_segregated_batch02_diagnostic": {
+    "applies_supporters_counts": {
+      "agree_inferred": 10,
+      "agree_stated": 10,
+      "cannot_tell": 10,
+      "not_reached": 5,
+      "split_inferred": 10,
+      "split_stated": 5
+    },
+    "archived_monotoneFarEnd_FullVotes3": {
+      "certified:deny": 15
+    },
+    "archived_unconstrained_FullVotes3": {
+      "certified:deny": 15
+    },
+    "archived_unconstrained_Sep_Votes_Plain": {
+      "forcedAgree": 15
+    },
+    "counterfactual_dissent_unobserved_monotoneFarEnd_FullVotes3": {
+      "certified": 15
+    },
+    "counterfactual_dissent_unobserved_unconstrained_FullVotes3": {
+      "ambiguous": 15
+    },
+    "n1_unconstrained_FullVotes3": {
+      "ambiguous": 1,
+      "certified": 14
+    },
+    "n1_unconstrained_PlainRefusal": {
+      "ambiguous": 1,
+      "certified": 14
+    },
+    "n1_unconstrained_SharedAgreement": {
+      "ambiguous": 3,
+      "certified": 12
+    },
+    "n_splits": 15,
+    "n_splits_in_V_primary": 14,
+    "segregation_notice": "EXPLORATORY DIAGNOSTIC AUDIT ONLY (AI-coded Batch 02 archive; never combined with confirmatory H1-H6).",
+    "splits": [
+      {
+        "archived_D": [
+          4
+        ],
+        "archived_S": [
+          4,
+          1
+        ],
+        "archived_far_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_Sep_Votes_Plain": {
+          "status": "forcedAgree"
+        },
+        "archived_unconstrained_SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "archived_unconstrained_minRes_Votes": [
+          []
+        ],
+        "cite": "623 F.3d 901",
+        "counterfactual_no_dissent_far_Votes": "certified",
+        "counterfactual_no_dissent_unc_Votes": "ambiguous",
+        "decision": "United States v. Santos, 553 U.S. 507 (2008)",
+        "direction": "opposite",
+        "in_V_primary": true,
+        "n": 3,
+        "n1_far_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_flagged": false,
+        "n1_unconstrained_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_unconstrained_PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_unconstrained_SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "n1_unconstrained_minRes_Shared": [
+          []
+        ],
+        "n1_unconstrained_minRes_Votes": [
+          []
+        ],
+        "q": 5,
+        "rho_archived": [
+          "G",
+          "D",
+          "D"
+        ],
+        "rho_n1": [
+          "G",
+          "D",
+          "D"
+        ],
+        "scdb_sub_regime": "B",
+        "supporters": "split_stated"
+      },
+      {
+        "archived_D": [
+          4
+        ],
+        "archived_S": [
+          4,
+          1
+        ],
+        "archived_far_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_Sep_Votes_Plain": {
+          "status": "forcedAgree"
+        },
+        "archived_unconstrained_SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "archived_unconstrained_minRes_Votes": [
+          []
+        ],
+        "cite": "930 F.3d 264",
+        "counterfactual_no_dissent_far_Votes": "certified",
+        "counterfactual_no_dissent_unc_Votes": "ambiguous",
+        "decision": "Powell v. Texas, 392 U.S. 514 (1968)",
+        "direction": "opposite",
+        "in_V_primary": true,
+        "n": 5,
+        "n1_far_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_flagged": false,
+        "n1_unconstrained_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_unconstrained_PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_unconstrained_SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "n1_unconstrained_minRes_Shared": [
+          []
+        ],
+        "n1_unconstrained_minRes_Votes": [
+          []
+        ],
+        "q": 5,
+        "rho_archived": [
+          "G",
+          "D",
+          "D"
+        ],
+        "rho_n1": [
+          "G",
+          "D",
+          "D"
+        ],
+        "scdb_sub_regime": "A",
+        "supporters": "split_stated"
+      },
+      {
+        "archived_D": [
+          4
+        ],
+        "archived_S": [
+          4,
+          1
+        ],
+        "archived_far_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_Sep_Votes_Plain": {
+          "status": "forcedAgree"
+        },
+        "archived_unconstrained_SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "archived_unconstrained_minRes_Votes": [
+          []
+        ],
+        "cite": "505 F.3d 1208",
+        "counterfactual_no_dissent_far_Votes": "certified",
+        "counterfactual_no_dissent_unc_Votes": "ambiguous",
+        "decision": "Rapanos v. United States, 547 U.S. 715 (2006)",
+        "direction": "same",
+        "in_V_primary": true,
+        "n": 10,
+        "n1_far_FullVotes3": {
+          "status": "ambiguous",
+          "v1": "deny",
+          "v2": "grant",
+          "w1": [
+            false,
+            true,
+            false
+          ],
+          "w2": [
+            true,
+            true,
+            false
+          ]
+        },
+        "n1_flagged": true,
+        "n1_unconstrained_FullVotes3": {
+          "status": "ambiguous",
+          "v1": "deny",
+          "v2": "grant",
+          "w1": [
+            false,
+            true,
+            false
+          ],
+          "w2": [
+            true,
+            true,
+            false
+          ]
+        },
+        "n1_unconstrained_PlainRefusal": {
+          "status": "ambiguous",
+          "v1": "deny",
+          "v2": "grant",
+          "w1": [
+            false,
+            true,
+            false
+          ],
+          "w2": [
+            true,
+            true,
+            false
+          ]
+        },
+        "n1_unconstrained_SharedAgreement": {
+          "status": "ambiguous",
+          "v1": "open",
+          "v2": "grant",
+          "w1": [
+            false,
+            true,
+            false
+          ],
+          "w2": [
+            true,
+            true,
+            false
+          ]
+        },
+        "n1_unconstrained_minRes_Shared": [
+          [
+            0
+          ]
+        ],
+        "n1_unconstrained_minRes_Votes": [
+          [
+            0
+          ]
+        ],
+        "q": 5,
+        "rho_archived": [
+          "D",
+          "G",
+          "D"
+        ],
+        "rho_n1": [
+          "?",
+          "G",
+          "D"
+        ],
+        "scdb_sub_regime": "A",
+        "supporters": "split_inferred"
+      },
+      {
+        "archived_D": [
+          3
+        ],
+        "archived_S": [
+          3,
+          1,
+          2
+        ],
+        "archived_far_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_Sep_Votes_Plain": {
+          "status": "forcedAgree"
+        },
+        "archived_unconstrained_SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "archived_unconstrained_minRes_Votes": [
+          []
+        ],
+        "cite": "697 F.3d 1200",
+        "counterfactual_no_dissent_far_Votes": "certified",
+        "counterfactual_no_dissent_unc_Votes": "ambiguous",
+        "decision": "Randall v. Sorrell, 548 U.S. 230 (2006)",
+        "direction": "opposite",
+        "in_V_primary": true,
+        "n": 14,
+        "n1_far_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_flagged": true,
+        "n1_unconstrained_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_unconstrained_PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_unconstrained_SharedAgreement": {
+          "status": "ambiguous",
+          "v1": "deny",
+          "v2": "open",
+          "w1": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "w2": [
+            false,
+            false,
+            true,
+            false
+          ]
+        },
+        "n1_unconstrained_minRes_Shared": [
+          [
+            1,
+            2
+          ]
+        ],
+        "n1_unconstrained_minRes_Votes": [
+          []
+        ],
+        "q": 5,
+        "rho_archived": [
+          "D",
+          "?",
+          "G",
+          "D"
+        ],
+        "rho_n1": [
+          "D",
+          "?",
+          "?",
+          "D"
+        ],
+        "scdb_sub_regime": "C1",
+        "supporters": "split_inferred"
+      },
+      {
+        "archived_D": [
+          3
+        ],
+        "archived_S": [
+          4,
+          2
+        ],
+        "archived_far_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_Sep_Votes_Plain": {
+          "status": "forcedAgree"
+        },
+        "archived_unconstrained_SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "archived_unconstrained_minRes_Votes": [
+          []
+        ],
+        "cite": "905 F.3d 1",
+        "counterfactual_no_dissent_far_Votes": "certified",
+        "counterfactual_no_dissent_unc_Votes": "ambiguous",
+        "decision": "J. McIntyre Machinery, Ltd. v. Nicastro, 564 U.S. 873 (2011)",
+        "direction": "opposite",
+        "in_V_primary": true,
+        "n": 16,
+        "n1_far_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_flagged": false,
+        "n1_unconstrained_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_unconstrained_PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_unconstrained_SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "n1_unconstrained_minRes_Shared": [
+          []
+        ],
+        "n1_unconstrained_minRes_Votes": [
+          []
+        ],
+        "q": 5,
+        "rho_archived": [
+          "G",
+          "D",
+          "D"
+        ],
+        "rho_n1": [
+          "G",
+          "D",
+          "D"
+        ],
+        "scdb_sub_regime": "A",
+        "supporters": "split_inferred"
+      },
+      {
+        "archived_D": [
+          4
+        ],
+        "archived_S": [
+          1,
+          4
+        ],
+        "archived_far_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_Sep_Votes_Plain": {
+          "status": "forcedAgree"
+        },
+        "archived_unconstrained_SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "archived_unconstrained_minRes_Votes": [
+          []
+        ],
+        "cite": "236 F.3d 256",
+        "counterfactual_no_dissent_far_Votes": "certified",
+        "counterfactual_no_dissent_unc_Votes": "ambiguous",
+        "decision": "Regents of the University of California v. Bakke, 438 U.S. 265 (1978)",
+        "direction": "opposite",
+        "in_V_primary": true,
+        "n": 18,
+        "n1_far_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_flagged": false,
+        "n1_unconstrained_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_unconstrained_PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_unconstrained_SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "n1_unconstrained_minRes_Shared": [
+          []
+        ],
+        "n1_unconstrained_minRes_Votes": [
+          []
+        ],
+        "q": 5,
+        "rho_archived": [
+          "G",
+          "D",
+          "D"
+        ],
+        "rho_n1": [
+          "G",
+          "D",
+          "D"
+        ],
+        "scdb_sub_regime": "B",
+        "supporters": "split_stated"
+      },
+      {
+        "archived_D": [
+          3
+        ],
+        "archived_S": [
+          4,
+          1,
+          1
+        ],
+        "archived_far_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_Sep_Votes_Plain": {
+          "status": "forcedAgree"
+        },
+        "archived_unconstrained_SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "archived_unconstrained_minRes_Votes": [
+          []
+        ],
+        "cite": "827 F.3d 359",
+        "counterfactual_no_dissent_far_Votes": "certified",
+        "counterfactual_no_dissent_unc_Votes": "ambiguous",
+        "decision": "Attorney General of New York v. Soto-Lopez, 476 U.S. 898 (1986)",
+        "direction": "opposite",
+        "in_V_primary": true,
+        "n": 22,
+        "n1_far_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_flagged": true,
+        "n1_unconstrained_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_unconstrained_PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_unconstrained_SharedAgreement": {
+          "status": "ambiguous",
+          "v1": "deny",
+          "v2": "open",
+          "w1": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "w2": [
+            true,
+            false,
+            false,
+            false
+          ]
+        },
+        "n1_unconstrained_minRes_Shared": [
+          [
+            0
+          ]
+        ],
+        "n1_unconstrained_minRes_Votes": [
+          []
+        ],
+        "q": 5,
+        "rho_archived": [
+          "G",
+          "D",
+          "D",
+          "D"
+        ],
+        "rho_n1": [
+          "?",
+          "D",
+          "D",
+          "D"
+        ],
+        "scdb_sub_regime": "C1",
+        "supporters": "split_inferred"
+      },
+      {
+        "archived_D": [
+          4
+        ],
+        "archived_S": [
+          4,
+          1
+        ],
+        "archived_far_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_Sep_Votes_Plain": {
+          "status": "forcedAgree"
+        },
+        "archived_unconstrained_SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "archived_unconstrained_minRes_Votes": [
+          []
+        ],
+        "cite": "635 F.3d 590",
+        "counterfactual_no_dissent_far_Votes": "certified",
+        "counterfactual_no_dissent_unc_Votes": "ambiguous",
+        "decision": "United States v. Santos, 553 U.S. 507 (2008)",
+        "direction": "opposite",
+        "in_V_primary": true,
+        "n": 30,
+        "n1_far_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_flagged": false,
+        "n1_unconstrained_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_unconstrained_PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_unconstrained_SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "n1_unconstrained_minRes_Shared": [
+          []
+        ],
+        "n1_unconstrained_minRes_Votes": [
+          []
+        ],
+        "q": 5,
+        "rho_archived": [
+          "G",
+          "D",
+          "D"
+        ],
+        "rho_n1": [
+          "G",
+          "D",
+          "D"
+        ],
+        "scdb_sub_regime": "B",
+        "supporters": "split_stated"
+      },
+      {
+        "archived_D": [
+          4
+        ],
+        "archived_S": [
+          2,
+          3
+        ],
+        "archived_far_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_Sep_Votes_Plain": {
+          "status": "forcedAgree"
+        },
+        "archived_unconstrained_SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "archived_unconstrained_minRes_Votes": [
+          []
+        ],
+        "cite": "551 F.3d 875",
+        "counterfactual_no_dissent_far_Votes": "certified",
+        "counterfactual_no_dissent_unc_Votes": "ambiguous",
+        "decision": "Harmelin v. Michigan, 501 U.S. 957 (1991)",
+        "direction": "opposite",
+        "in_V_primary": false,
+        "n": 43,
+        "n1_far_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_flagged": false,
+        "n1_unconstrained_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_unconstrained_PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_unconstrained_SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "n1_unconstrained_minRes_Shared": [
+          []
+        ],
+        "n1_unconstrained_minRes_Votes": [
+          []
+        ],
+        "q": 5,
+        "rho_archived": [
+          "G",
+          "D",
+          "D"
+        ],
+        "rho_n1": [
+          "G",
+          "D",
+          "D"
+        ],
+        "scdb_sub_regime": "NOT_IN_V_PRIMARY",
+        "supporters": "split_inferred"
+      },
+      {
+        "archived_D": [
+          4
+        ],
+        "archived_S": [
+          4,
+          1
+        ],
+        "archived_far_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_Sep_Votes_Plain": {
+          "status": "forcedAgree"
+        },
+        "archived_unconstrained_SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "archived_unconstrained_minRes_Votes": [
+          []
+        ],
+        "cite": "457 F.3d 1023",
+        "counterfactual_no_dissent_far_Votes": "certified",
+        "counterfactual_no_dissent_unc_Votes": "ambiguous",
+        "decision": "Rapanos v. United States, 547 U.S. 715 (2006)",
+        "direction": "opposite",
+        "in_V_primary": true,
+        "n": 44,
+        "n1_far_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_flagged": false,
+        "n1_unconstrained_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_unconstrained_PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_unconstrained_SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "n1_unconstrained_minRes_Shared": [
+          []
+        ],
+        "n1_unconstrained_minRes_Votes": [
+          []
+        ],
+        "q": 5,
+        "rho_archived": [
+          "G",
+          "D",
+          "D"
+        ],
+        "rho_n1": [
+          "G",
+          "D",
+          "D"
+        ],
+        "scdb_sub_regime": "A",
+        "supporters": "split_inferred"
+      },
+      {
+        "archived_D": [
+          4
+        ],
+        "archived_S": [
+          4,
+          1
+        ],
+        "archived_far_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_Sep_Votes_Plain": {
+          "status": "forcedAgree"
+        },
+        "archived_unconstrained_SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "archived_unconstrained_minRes_Votes": [
+          []
+        ],
+        "cite": "704 F.3d 1275",
+        "counterfactual_no_dissent_far_Votes": "certified",
+        "counterfactual_no_dissent_unc_Votes": "ambiguous",
+        "decision": "Freeman v. United States, 564 U.S. 522 (2011)",
+        "direction": "opposite",
+        "in_V_primary": true,
+        "n": 45,
+        "n1_far_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_flagged": false,
+        "n1_unconstrained_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_unconstrained_PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_unconstrained_SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "n1_unconstrained_minRes_Shared": [
+          []
+        ],
+        "n1_unconstrained_minRes_Votes": [
+          []
+        ],
+        "q": 5,
+        "rho_archived": [
+          "G",
+          "D",
+          "D"
+        ],
+        "rho_n1": [
+          "G",
+          "D",
+          "D"
+        ],
+        "scdb_sub_regime": "A",
+        "supporters": "split_inferred"
+      },
+      {
+        "archived_D": [
+          4
+        ],
+        "archived_S": [
+          4,
+          1
+        ],
+        "archived_far_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_Sep_Votes_Plain": {
+          "status": "forcedAgree"
+        },
+        "archived_unconstrained_SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "archived_unconstrained_minRes_Votes": [
+          []
+        ],
+        "cite": "663 F.3d 634",
+        "counterfactual_no_dissent_far_Votes": "certified",
+        "counterfactual_no_dissent_unc_Votes": "ambiguous",
+        "decision": "United States v. Santos, 553 U.S. 507 (2008)",
+        "direction": "opposite",
+        "in_V_primary": true,
+        "n": 46,
+        "n1_far_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_flagged": false,
+        "n1_unconstrained_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_unconstrained_PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_unconstrained_SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "n1_unconstrained_minRes_Shared": [
+          []
+        ],
+        "n1_unconstrained_minRes_Votes": [
+          []
+        ],
+        "q": 5,
+        "rho_archived": [
+          "G",
+          "D",
+          "D"
+        ],
+        "rho_n1": [
+          "G",
+          "D",
+          "D"
+        ],
+        "scdb_sub_regime": "B",
+        "supporters": "split_inferred"
+      },
+      {
+        "archived_D": [
+          4
+        ],
+        "archived_S": [
+          4,
+          1
+        ],
+        "archived_far_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_Sep_Votes_Plain": {
+          "status": "forcedAgree"
+        },
+        "archived_unconstrained_SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "archived_unconstrained_minRes_Votes": [
+          []
+        ],
+        "cite": "444 F.3d 1118",
+        "counterfactual_no_dissent_far_Votes": "certified",
+        "counterfactual_no_dissent_unc_Votes": "ambiguous",
+        "decision": "Powell v. Texas, 392 U.S. 514 (1968)",
+        "direction": "opposite",
+        "in_V_primary": true,
+        "n": 48,
+        "n1_far_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_flagged": false,
+        "n1_unconstrained_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_unconstrained_PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_unconstrained_SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "n1_unconstrained_minRes_Shared": [
+          []
+        ],
+        "n1_unconstrained_minRes_Votes": [
+          []
+        ],
+        "q": 5,
+        "rho_archived": [
+          "G",
+          "D",
+          "D"
+        ],
+        "rho_n1": [
+          "G",
+          "D",
+          "D"
+        ],
+        "scdb_sub_regime": "A",
+        "supporters": "split_stated"
+      },
+      {
+        "archived_D": [
+          3
+        ],
+        "archived_S": [
+          4,
+          2
+        ],
+        "archived_far_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_Sep_Votes_Plain": {
+          "status": "forcedAgree"
+        },
+        "archived_unconstrained_SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "archived_unconstrained_minRes_Votes": [
+          []
+        ],
+        "cite": "468 F.3d 1118",
+        "counterfactual_no_dissent_far_Votes": "certified",
+        "counterfactual_no_dissent_unc_Votes": "ambiguous",
+        "decision": "Mitchell v. Helms, 530 U.S. 793 (2000)",
+        "direction": "opposite",
+        "in_V_primary": true,
+        "n": 57,
+        "n1_far_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_flagged": false,
+        "n1_unconstrained_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_unconstrained_PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_unconstrained_SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "n1_unconstrained_minRes_Shared": [
+          []
+        ],
+        "n1_unconstrained_minRes_Votes": [
+          []
+        ],
+        "q": 5,
+        "rho_archived": [
+          "G",
+          "D",
+          "D"
+        ],
+        "rho_n1": [
+          "G",
+          "D",
+          "D"
+        ],
+        "scdb_sub_regime": "A",
+        "supporters": "split_inferred"
+      },
+      {
+        "archived_D": [
+          4
+        ],
+        "archived_S": [
+          4,
+          1
+        ],
+        "archived_far_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "archived_unconstrained_Sep_Votes_Plain": {
+          "status": "forcedAgree"
+        },
+        "archived_unconstrained_SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "archived_unconstrained_minRes_Votes": [
+          []
+        ],
+        "cite": "687 F.3d 356",
+        "counterfactual_no_dissent_far_Votes": "certified",
+        "counterfactual_no_dissent_unc_Votes": "ambiguous",
+        "decision": "Freeman v. United States, 564 U.S. 522 (2011)",
+        "direction": "opposite",
+        "in_V_primary": true,
+        "n": 58,
+        "n1_far_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_flagged": false,
+        "n1_unconstrained_FullVotes3": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_unconstrained_PlainRefusal": {
+          "status": "certified",
+          "value": "deny"
+        },
+        "n1_unconstrained_SharedAgreement": {
+          "status": "certified",
+          "value": "open"
+        },
+        "n1_unconstrained_minRes_Shared": [
+          []
+        ],
+        "n1_unconstrained_minRes_Votes": [
+          []
+        ],
+        "q": 5,
+        "rho_archived": [
+          "G",
+          "D",
+          "D"
+        ],
+        "rho_n1": [
+          "G",
+          "D",
+          "D"
+        ],
+        "scdb_sub_regime": "A",
+        "supporters": "split_inferred"
+      }
+    ],
+    "total_cases": 60,
+    "use_counts": {
+      "applies": 50,
+      "mentions": 6,
+      "other_court": 4
+    }
+  }
+}

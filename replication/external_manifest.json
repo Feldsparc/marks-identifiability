@@ -1,0 +1,84 @@
+{
+  "cap_corpus_manifest": {
+    "corpora": {
+      "cap_f2d": {
+        "missing_count": 0,
+        "range": [
+          540,
+          999
+        ],
+        "total_bytes": 2474719251,
+        "volume_count": 460
+      },
+      "cap_f3d": {
+        "missing_count": 0,
+        "range": [
+          1,
+          935
+        ],
+        "total_bytes": 3996989409,
+        "volume_count": 935
+      },
+      "cap_us": {
+        "missing_count": 0,
+        "range": [
+          329,
+          572
+        ],
+        "total_bytes": 776613242,
+        "volume_count": 244
+      }
+    },
+    "file": "corpus_manifest.tsv",
+    "sha256": "2ed4337edda6ee9eb476dc3e376e2317cc612745d24994f5305910145eb92bcf",
+    "source_url": "https://static.case.law",
+    "zip_count": 1639
+  },
+  "courtlistener_reconstruction": {
+    "builder_script": "build_courtlistener_sqlite.py",
+    "canonical_content_sha256": "050655f0a39f3f91eec8b92c92af7df1fe0538799243e59bcd5c26a7b3351735",
+    "federal_appellate_marks_rows": 1161,
+    "schema": "CREATE TABLE opinion(cluster integer, id integer, type text, author text, per_curiam text, court text, day integer, why text, field text, text text); CREATE INDEX c ON opinion(cluster);",
+    "scotus_rows": 177750,
+    "source_bulk_files": {
+      "courts-2026-09-30.csv.bz2": {
+        "bytes": 81226,
+        "url": "https://com-courtlistener-storage.s3-us-west-2.amazonaws.com/bulk-data/courts-2026-09-30.csv.bz2"
+      },
+      "dockets-2026-09-30.csv.bz2": {
+        "bytes": 5144011100,
+        "url": "https://com-courtlistener-storage.s3-us-west-2.amazonaws.com/bulk-data/dockets-2026-09-30.csv.bz2"
+      },
+      "opinion-clusters-2026-09-30.csv.bz2": {
+        "bytes": 2467613433,
+        "url": "https://com-courtlistener-storage.s3-us-west-2.amazonaws.com/bulk-data/opinion-clusters-2026-09-30.csv.bz2"
+      },
+      "opinions-2026-09-30.csv.bz2": {
+        "bytes": 55252643429,
+        "url": "https://com-courtlistener-storage.s3-us-west-2.amazonaws.com/bulk-data/opinions-2026-09-30.csv.bz2"
+      }
+    },
+    "verification_note": "replay.py accepts either an exact SQLite file SHA-256 match against single_archives['courtlistener_opinions.sqlite'] or an exact canonical row-content SHA-256 match over all SCOTUS and federal-appellate Marks rows ordered by (cluster, id, type, field), making reconstruction from the 4 public 2026-09-30 .csv.bz2 files via build_courtlistener_sqlite.py independent of SQLite page layout."
+  },
+  "description": "Pinned SHA-256 digests, relative paths, and deterministic reconstruction specs for public external archives (not redistributed in replication.zip).",
+  "single_archives": {
+    "SCDB_2026_01_caseCentered_Citation.csv.zip": {
+      "bytes": 714240,
+      "cache_rel": "scdb-2026r1/SCDB_2026_01_caseCentered_Citation.csv.zip",
+      "sha256": "4d8f34d56363f8c140917bb556c530ee120aaaed6ed564a27866c0e5155e73f7",
+      "source_url": "https://scdb.la.psu.edu/?jet_download=69e2a3e7da8f9782e65de282ff4742e4116bae7e"
+    },
+    "SCDB_2026_01_justiceCentered_Citation.csv.zip": {
+      "bytes": 1703885,
+      "cache_rel": "scdb-2026r1/SCDB_2026_01_justiceCentered_Citation.csv.zip",
+      "sha256": "c2298a2672068ad6edefe0132224e85378d2b35b0729781004bedb14186d8c12",
+      "source_url": "https://scdb.la.psu.edu/?jet_download=c99e5d5b7131dda1f6d1c06a5e7c4dda58c38c88"
+    },
+    "courtlistener_opinions.sqlite": {
+      "bytes": 1432735744,
+      "cache_rel": "courtlistener/opinions.sqlite",
+      "sha256": "f70521839191a37a47ceca740fa6a111238db9580a8568a9c7515923d7643578",
+      "source_url": "https://com-courtlistener-storage.s3-us-west-2.amazonaws.com/bulk-data/opinions-2026-09-30.csv.bz2 (indexed locally)"
+    }
+  }
+}

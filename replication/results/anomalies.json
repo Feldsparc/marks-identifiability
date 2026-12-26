@@ -1,0 +1,224 @@
+[
+  {
+    "caseId": "1952-072",
+    "caseName": "IN RE DISBARMENT OF ISSERMAN",
+    "code": "BELOW_QUORUM",
+    "detail": {
+      "D": [
+        4
+      ],
+      "N": 8,
+      "S": [
+        4
+      ],
+      "q": 5
+    },
+    "term": "1952",
+    "usCite": "345 U.S. 286"
+  },
+  {
+    "caseId": "1952-107",
+    "caseName": "BURNS ET AL. v. WILSON, SECRETARY OF DEFENSE, ET AL.",
+    "code": "VOTE_COUNT_MISMATCH",
+    "detail": {
+      "D": 2,
+      "S": 6,
+      "majVotes": 6,
+      "minVotes": 3
+    },
+    "usCite": "346 U.S. 137"
+  },
+  {
+    "caseId": "1956-048",
+    "caseName": "FERGUSON v. MOORE-MCCORMACK LINES, INC.",
+    "code": "VOTE_COUNT_MISMATCH",
+    "detail": {
+      "D": 2,
+      "S": 5,
+      "majVotes": 5,
+      "minVotes": 3
+    },
+    "usCite": "352 U.S. 521"
+  },
+  {
+    "caseId": "1979-080",
+    "caseName": "AMERICAN EXPORT LINES, INC. v. ALVEZ et al.",
+    "code": "VOTE_COUNT_MISMATCH",
+    "detail": {
+      "D": 0,
+      "S": 6,
+      "majVotes": 6,
+      "minVotes": 3
+    },
+    "usCite": "446 U.S. 274"
+  },
+  {
+    "caseId": "2009-046",
+    "caseName": "SALLY L. CONKRIGHT, et al. v. PAUL J. FROMMERT et al.",
+    "code": "SINGLE_BLOC_MAJORITY",
+    "detail": {
+      "D": [
+        3
+      ],
+      "N": 8,
+      "S": [
+        5
+      ],
+      "q": 5
+    },
+    "term": "2009",
+    "usCite": "559 U.S. 506"
+  },
+  {
+    "caseId": "2009-088",
+    "caseName": "FREE ENTERPRISE FUND AND BECKSTEAD AND WATTS, LLP v. PUBLIC COMPANY ACCOUNTING OVERSIGHT BOARD et al.",
+    "code": "SINGLE_BLOC_MAJORITY",
+    "detail": {
+      "D": [
+        4
+      ],
+      "N": 9,
+      "S": [
+        5
+      ],
+      "q": 5
+    },
+    "term": "2009",
+    "usCite": "561 U.S. 477"
+  },
+  {
+    "caseId": "2017-010",
+    "caseName": "JESNER v. ARAB BANK, PLC",
+    "code": "SINGLE_BLOC_MAJORITY",
+    "detail": {
+      "D": [
+        4
+      ],
+      "N": 9,
+      "S": [
+        5
+      ],
+      "q": 5
+    },
+    "term": "2017",
+    "usCite": ""
+  },
+  {
+    "caseId": "2017-042",
+    "caseName": "CURRIER v. VIRGINIA",
+    "code": "SINGLE_BLOC_MAJORITY",
+    "detail": {
+      "D": [
+        4
+      ],
+      "N": 9,
+      "S": [
+        5
+      ],
+      "q": 5
+    },
+    "term": "2017",
+    "usCite": ""
+  },
+  {
+    "caseId": "2018-067",
+    "caseName": "MITCHELL v. WISCONSIN",
+    "code": "VOTE_COUNT_MISMATCH",
+    "detail": {
+      "D": 3,
+      "S": 5,
+      "majVotes": 5,
+      "minVotes": 4
+    },
+    "usCite": ""
+  },
+  {
+    "caseId": "2019-002",
+    "caseName": "RAMOS v. LOUISIANA",
+    "code": "SINGLE_BLOC_MAJORITY",
+    "detail": {
+      "D": [
+        3
+      ],
+      "N": 9,
+      "S": [
+        5,
+        1
+      ],
+      "q": 5
+    },
+    "term": "2019",
+    "usCite": ""
+  },
+  {
+    "caseId": "2020-021",
+    "caseName": "NESTLE USA v. DOE I",
+    "code": "SINGLE_BLOC_MAJORITY",
+    "detail": {
+      "D": [
+        1
+      ],
+      "N": 9,
+      "S": [
+        5,
+        3
+      ],
+      "q": 5
+    },
+    "term": "2020",
+    "usCite": ""
+  },
+  {
+    "caseId": "2021-033",
+    "caseName": "WHOLE WOMAN'S HEALTH v. JACKSON",
+    "code": "SINGLE_BLOC_MAJORITY",
+    "detail": {
+      "D": [
+        3,
+        1
+      ],
+      "N": 9,
+      "S": [
+        5
+      ],
+      "q": 5
+    },
+    "term": "2021",
+    "usCite": ""
+  },
+  {
+    "caseId": "2023-010",
+    "caseName": "VIDAL v. ELSTER",
+    "code": "SINGLE_BLOC_MAJORITY",
+    "detail": {
+      "D": [],
+      "N": 9,
+      "S": [
+        8,
+        1
+      ],
+      "q": 5
+    },
+    "term": "2023",
+    "usCite": "602 U.S. 286"
+  },
+  {
+    "caseId": "2024-026",
+    "caseName": "STANLEY v. CITY OF SANFORD, FLORIDA",
+    "code": "SINGLE_BLOC_MAJORITY",
+    "detail": {
+      "D": [
+        1,
+        1
+      ],
+      "N": 9,
+      "S": [
+        5,
+        2
+      ],
+      "q": 5
+    },
+    "term": "2024",
+    "usCite": ""
+  }
+]

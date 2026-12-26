@@ -1,0 +1,55 @@
+{
+  "cap": {
+    "dedup_cap_marks_opinions": 344,
+    "dedup_f2d_marks_opinions": 57,
+    "dedup_f3d_marks_opinions": 287,
+    "f2d_zips_scanned": 460,
+    "f3d_zips_scanned": 935,
+    "marks_discussion_duplicate_canonical_cites": [],
+    "marks_discussion_records_pre_dedup": 344,
+    "marks_regex_hits_before_divided": 498,
+    "n_marks_discussion_duplicate_canonical_cites": 0,
+    "skipped_date_out_of_range_among_raw_candidates": 519,
+    "skipped_empty_opinions_among_raw_candidates": 2,
+    "skipped_missing_canonical_cite": 0,
+    "skipped_non_circuit_courts_among_raw_candidates": {
+      "1th Cir.": 1,
+      "9th Cir. Jud. Council": 2,
+      "C.C.D.C.": 3,
+      "C.C.P.A.": 74,
+      "Cl. Ct.": 1,
+      "Ct. Cl.": 189,
+      "Cust. Ct.": 1,
+      "D.D.C.": 49,
+      "Temp. Emer. Ct. App.": 49,
+      "U.S. Foreign Intelligence Surveillance Ct. Review": 1,
+      "U.S. Judicial Conference Committee on Judicial Conduct & Disability": 1
+    },
+    "total_json_records": 250406,
+    "total_skipped_non_circuit_among_raw_candidates": 371
+  },
+  "cap_us": {
+    "multi_record_us_keys_sample": [
+      {
+        "candidate": "us-332.zip/json/0804-01.json",
+        "existing": "us-332.zip/json/0019-01.json",
+        "kept": "us-332.zip/json/0019-01.json",
+        "us_key": "332 U.S. 19"
+      }
+    ],
+    "n_G_part_screen": 98,
+    "n_G_whole": 226,
+    "n_L_H6_audit_neg": 6874,
+    "n_L_H6_primary": 324,
+    "n_U_H6": 7198,
+    "n_multi_record_us_keys": 1,
+    "skipped_nonunique_us_keys_in_329_572": 24,
+    "stub_records_discarded_le_3000": 284
+  },
+  "courtlistener": {
+    "dedup_clusters": 940,
+    "marks_discussion_full_1977_2026": 627,
+    "marks_discussion_post_cap_20190901_20260930": 121,
+    "raw_query_rows": 1052
+  }
+}

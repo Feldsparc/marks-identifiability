@@ -1,0 +1,93 @@
+{
+  "CAP_W1500_excl_Gregg_Memoirs": {
+    "H5_cite_binary_float": 0.06241643789573813,
+    "H5_cite_reduction_pct": 83.30575050343838,
+    "cluster_boot_AB": {
+      "hi": 0.9313537069414113,
+      "lo": 0.7371211710030869,
+      "point": 0.855072463768116
+    },
+    "cluster_boot_C": {
+      "hi": 0.23076923076923073,
+      "lo": 0.05376242741175397,
+      "point": 0.12318840579710146
+    },
+    "concentration": {
+      "K": 53,
+      "gini": 0.5171360860450276,
+      "gini_boot_ci": [
+        0.41406791967087075,
+        0.5637790485520839
+      ],
+      "top10": 0.5942028985507245,
+      "top10_boot_ci": [
+        0.486392503861448,
+        0.646919807019829
+      ],
+      "top20": 0.7644927536231882,
+      "top5": 0.40217391304347816,
+      "total_weight": 138.00000000000003
+    },
+    "n_distinct_leads": 53,
+    "n_matched_opinions": 138,
+    "regime_shares": {
+      "A": 0.5785024154589372,
+      "B": 0.27657004830917875,
+      "C": 0.12318840579710146,
+      "D": 0.021739130434782608
+    },
+    "share_AB": 0.855072463768116,
+    "share_C": 0.12318840579710146
+  },
+  "CourtListener_full_excl_Gregg_Memoirs": {
+    "H5_cite_binary_float": 0.06478739096241393,
+    "H5_cite_reduction_pct": 82.67160213845412,
+    "cluster_boot_AB": {
+      "hi": 0.9361713072410474,
+      "lo": 0.7570977917981074,
+      "point": 0.8647959183673469
+    },
+    "cluster_boot_C": {
+      "hi": 0.22071793163274284,
+      "lo": 0.05247069363249414,
+      "point": 0.11989795918367346
+    },
+    "concentration": {
+      "K": 61,
+      "gini": 0.5398405263744841,
+      "gini_boot_ci": [
+        0.44786279342083746,
+        0.5859704009016444
+      ],
+      "top10": 0.5603741496598639,
+      "top10_boot_ci": [
+        0.45512079678031536,
+        0.6194918746507729
+      ],
+      "top20": 0.7346938775510203,
+      "top5": 0.3801020408163265,
+      "total_weight": 196.00000000000003
+    },
+    "n_distinct_leads": 61,
+    "n_matched_opinions": 196,
+    "regime_shares": {
+      "A": 0.58843537414966,
+      "B": 0.2763605442176871,
+      "C": 0.11989795918367346,
+      "D": 0.015306122448979591
+    },
+    "share_AB": 0.8647959183673469,
+    "share_C": 0.11989795918367346
+  },
+  "direct_gregg_169n15_proof": {
+    "cap_w1500_gregg_hits": 76,
+    "verbatim_169_n15_count": 68,
+    "verbatim_169_n15_share": 0.8947368421052632
+  },
+  "excluded_boilerplate_caseIds": [
+    "1965-068",
+    "1975-173"
+  ],
+  "notice": "Strictly segregated from untouched pre-frozen Stage 1 verdicts (H2/H3/H5_cite remain NotJudged under primary CAP W_1500).",
+  "status": "EXPLORATORY_POST_AUDIT_DIAGNOSTIC"
+}
